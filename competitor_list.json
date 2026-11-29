@@ -55576,6 +55576,7 @@
             "au",
             "br",
             "ca",
+            "gb",
             "id",
             "mx",
             "ph",
@@ -58264,6 +58265,7 @@
             "mx",
             "ph",
             "tr",
+            "us",
             "vn"
         ]
     },
@@ -59185,11 +59187,11 @@
         "regions": [
             "au",
             "ca",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "mx",
-            "us",
-            "id"
+            "us"
         ]
     },
     "6832553936": {
@@ -59220,15 +59222,15 @@
         "name": "Merge Games 2048 - M2 Bubbles",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "vn",
-            "mx",
             "us",
-            "id",
-            "br"
+            "vn"
         ]
     },
     "com.puzzle.bubble.shot.aos": {
@@ -59241,13 +59243,13 @@
         "name": "Find The Difference 3D",
         "regions": [
             "au",
+            "br",
             "ca",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "mx",
-            "vn",
-            "id",
-            "br"
+            "vn"
         ]
     }
 }
