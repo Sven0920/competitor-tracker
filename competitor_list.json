@@ -58615,6 +58615,7 @@
     "6816987854": {
         "name": "Say Games",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -58887,8 +58888,15 @@
         "name": "Car Loop - Sort Puzzle",
         "regions": [
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.tycoon3.idle.cat.miner": {
@@ -59250,6 +59258,73 @@
             "ph",
             "tr",
             "vn"
+        ]
+    },
+    "com.fc.electronic.repair.shop.simulator": {
+        "name": "Cozy Repair",
+        "regions": [
+            "vn",
+            "ca",
+            "au",
+            "ph",
+            "id",
+            "tr",
+            "br",
+            "mx",
+            "us",
+            "gb"
+        ]
+    },
+    "com.hitappsgames.dmc": {
+        "name": "Dream Merge Cards",
+        "regions": [
+            "us",
+            "gb",
+            "au",
+            "ca"
+        ]
+    },
+    "com.gurupuzzle.bus.riders": {
+        "name": "Bus Riders - Pixel Color Sort",
+        "regions": [
+            "vn",
+            "ca",
+            "au",
+            "ph",
+            "id",
+            "tr",
+            "br",
+            "mx",
+            "us",
+            "gb"
+        ]
+    },
+    "com.gimica.microdrama": {
+        "name": "BingeDrops",
+        "regions": [
+            "vn",
+            "ca",
+            "au",
+            "ph",
+            "id",
+            "tr",
+            "mx",
+            "us",
+            "gb"
+        ]
+    },
+    "com.nebula.mahjonglite": {
+        "name": "Mahjong Lite",
+        "regions": [
+            "ca",
+            "au",
+            "ph",
+            "id",
+            "tr",
+            "br",
+            "mx",
+            "us",
+            "gb"
         ]
     }
 }
