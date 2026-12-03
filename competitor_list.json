@@ -30030,16 +30030,16 @@
     "6749930364": {
         "name": "Zendoku-Sudoku Game",
         "regions": [
-            "ca",
-            "tr",
-            "ph",
-            "gb",
-            "us",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
-            "vn",
-            "br"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6749531088": {
@@ -58881,8 +58881,14 @@
         "name": "CuBee Flow",
         "regions": [
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.tripledot.sortflow": {
@@ -58923,8 +58929,14 @@
         "name": "CuBee Flow",
         "regions": [
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6827537638": {
@@ -58996,7 +59008,16 @@
     "com.playstrom.keycap": {
         "name": "My KeyCap — ASMR Clicker",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.hitappsgames.pixelfill": {
@@ -59332,116 +59353,120 @@
     "6759901982": {
         "name": "Shredder Jam",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "6838257039": {
         "name": "Pix-Pax",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "tr",
-            "br",
             "ph",
-            "gb",
-            "au",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "6824474482": {
         "name": "Rushy Bus",
         "regions": [
-            "id",
-            "vn",
-            "mx",
-            "tr",
-            "br",
-            "ph",
-            "gb",
             "au",
-            "ca"
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6836226494": {
         "name": "Fish Tidy",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "tr",
-            "br",
             "ph",
-            "gb",
-            "au",
-            "ca"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6824832810": {
         "name": "Liquid Rings!",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "6814678196": {
         "name": "Sort Parade!",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "6802175076": {
         "name": "Escape To Love : Merge Cat",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "and.lhhpub.unwind.cube.arrow": {
         "name": "Unwind Cube – Arrow Puzzle 3D",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.whitesharx.vela": {
@@ -59453,119 +59478,275 @@
     "com.tripledot.jiglayer": {
         "name": "Jiglayer",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.playrix.cafescapes": {
         "name": "Cafescapes: Match & Story",
         "regions": [
+            "au",
+            "ca",
             "id",
             "mx",
-            "tr",
-            "us",
             "ph",
-            "au",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "com.tcrmerge.global": {
         "name": "Revenge Coast: Merge & Story",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.lostmanor.global": {
         "name": "Lily Manor: Merge & Story",
         "regions": [
-            "us",
-            "ph",
-            "gb",
             "au",
-            "ca"
+            "ca",
+            "gb",
+            "ph",
+            "us"
         ]
     },
     "com.nep.tr.puzzle.antloop": {
         "name": "Ant Loop : Color Sort",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.playgames.ballshotgame": {
         "name": "Astro Blast: Brick Breaker",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.playgames.tilecollectpuzzle": {
         "name": "Sweets Match: Tile Puzzle",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.sort.gp.game": {
         "name": "Fish Tidy",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
-            "au",
-            "ca"
+            "vn"
         ]
     },
     "com.sand.gp.game": {
         "name": "Sandy Scoop",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "vn",
             "mx",
+            "ph",
             "tr",
             "us",
-            "br",
-            "ph",
-            "gb",
+            "vn"
+        ]
+    },
+    "6836148866": {
+        "name": "Cozy Sort: Tidy Room",
+        "regions": [
+            "ca",
+            "mx",
             "au",
-            "ca"
+            "id",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "6835790624": {
+        "name": "Neatopia",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "ph",
+            "us",
+            "br",
+            "gb"
+        ]
+    },
+    "6818064533": {
+        "name": "Car Loop - Sort Puzzle",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "6803387354": {
+        "name": "Sand Out - Drop Puzzle",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "6819249729": {
+        "name": "Toy Pairing Match",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "6836194658": {
+        "name": "Sand Loop Bus",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "com.game.bonfiresurvivors": {
+        "name": "Bonfire Survivors: Roguelike",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.tripledot.MythosAlpaca": {
+        "name": "Bump & Park: Car Sort Puzzle",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "com.tripledot.dotdotflow": {
+        "name": "Dot Dot Flow",
+        "regions": [
+            "ca",
+            "mx",
+            "au",
+            "id",
+            "vn",
+            "ph",
+            "us",
+            "br",
+            "gb",
+            "tr"
+        ]
+    },
+    "com.easybrain.arrow.match.puzzle": {
+        "name": "Arrow Match - Color Pop Puzzle",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.sandreveal": {
+        "name": "Sand Reveal",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.peb.sortparade": {
+        "name": "Sort Parade!",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.actionfit.cat.farm.aos": {
+        "name": "Farm Cat",
+        "regions": [
+            "us"
         ]
     }
 }
