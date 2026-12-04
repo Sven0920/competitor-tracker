@@ -59227,12 +59227,14 @@
     "6832553936": {
         "name": "Slinky Kitty",
         "regions": [
+            "gb",
             "us"
         ]
     },
     "6818012389": {
         "name": "Sand Gecko!",
         "regions": [
+            "gb",
             "us"
         ]
     },
@@ -59605,88 +59607,88 @@
     "6836148866": {
         "name": "Cozy Sort: Tidy Room",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6835790624": {
         "name": "Neatopia",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "ph",
-            "us",
             "br",
-            "gb"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "us"
         ]
     },
     "6818064533": {
         "name": "Car Loop - Sort Puzzle",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6803387354": {
         "name": "Sand Out - Drop Puzzle",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6819249729": {
         "name": "Toy Pairing Match",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6836194658": {
         "name": "Sand Loop Bus",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.game.bonfiresurvivors": {
@@ -59698,31 +59700,31 @@
     "com.tripledot.MythosAlpaca": {
         "name": "Bump & Park: Car Sort Puzzle",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.tripledot.dotdotflow": {
         "name": "Dot Dot Flow",
         "regions": [
-            "ca",
-            "mx",
             "au",
-            "id",
-            "vn",
-            "ph",
-            "us",
             "br",
+            "ca",
             "gb",
-            "tr"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.easybrain.arrow.match.puzzle": {
@@ -59747,6 +59749,186 @@
         "name": "Farm Cat",
         "regions": [
             "us"
+        ]
+    },
+    "6836322700": {
+        "name": "Boom Busters: Island Battles",
+        "regions": [
+            "us",
+            "br"
+        ]
+    },
+    "6824911394": {
+        "name": "Detonate It - Destroy Puzzle",
+        "regions": [
+            "us",
+            "br"
+        ]
+    },
+    "6818457242": {
+        "name": "Block Shift: Tap Out Puzzle",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "6818147605": {
+        "name": "Amaze Ring - Rotate Puzzle",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "6806326880": {
+        "name": "Pop Fest",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "6807072540": {
+        "name": "Bingo Associations",
+        "regions": [
+            "id",
+            "ph"
+        ]
+    },
+    "com.kadka.counter.forge": {
+        "name": "Counter Forge",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.zm.fdef": {
+        "name": "Farm Defense: Wolf Siege",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "com.mf.cheese": {
+        "name": "Harvest Valley : Merge & Farm",
+        "regions": [
+            "au",
+            "ca"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.stacktoorder": {
+        "name": "Stack To Order!",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.woodtuck2": {
+        "name": "Wood Tuck:Shape Puzzle",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.nep.tr.hybrid.drilldrop": {
+        "name": "Drill Drop",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "com.nep.tr.hybrid.luckyveggie": {
+        "name": "Veggies vs Ants",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "com.nep.tr.puzzle.spinnride": {
+        "name": "Spin & Ride : Bus Jam Puzzle",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "com.nep.tr.hybrid.armycraft": {
+        "name": "Army Craft",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
+        ]
+    },
+    "com.nep.tr.idle.trucktown": {
+        "name": "Truck Town: Idle Cargo Tycoon",
+        "regions": [
+            "tr",
+            "gb",
+            "ph",
+            "ca",
+            "vn",
+            "id",
+            "au",
+            "mx",
+            "us",
+            "br"
         ]
     }
 }
