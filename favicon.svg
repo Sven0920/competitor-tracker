@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img">
+  <title>New Game Radar</title>
+  <rect width="32" height="32" rx="7" fill="#0071e3"/>
+  <path d="M5.8 19.4c2.2-7.6 5.8-11 10.2-11s8 3.4 10.2 11" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M16 18.6v6.2M11 24.8h10" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/>
+  <circle cx="16" cy="12.2" r="2.15" fill="#fff"/>
+  <path d="M16 14.3v4.2" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/>
+</svg>
