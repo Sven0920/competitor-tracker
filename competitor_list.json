@@ -55624,6 +55624,7 @@
     "io.whitesharx.nebula": {
         "name": "Ratfall — Plague Survival",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -59754,66 +59755,69 @@
     "6836322700": {
         "name": "Boom Busters: Island Battles",
         "regions": [
-            "us",
-            "br"
+            "br",
+            "us"
         ]
     },
     "6824911394": {
         "name": "Detonate It - Destroy Puzzle",
         "regions": [
-            "us",
-            "br"
+            "br",
+            "us"
         ]
     },
     "6818457242": {
         "name": "Block Shift: Tap Out Puzzle",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
-            "us",
-            "br"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6818147605": {
         "name": "Amaze Ring - Rotate Puzzle",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "6806326880": {
         "name": "Pop Fest",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "6807072540": {
         "name": "Bingo Associations",
         "regions": [
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "ph",
+            "us"
         ]
     },
     "com.kadka.counter.forge": {
@@ -59825,16 +59829,16 @@
     "com.zm.fdef": {
         "name": "Farm Defense: Wolf Siege",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "com.mf.cheese": {
@@ -59859,76 +59863,284 @@
     "com.nep.tr.hybrid.drilldrop": {
         "name": "Drill Drop",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.luckyveggie": {
         "name": "Veggies vs Ants",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "com.nep.tr.puzzle.spinnride": {
         "name": "Spin & Ride : Bus Jam Puzzle",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.armycraft": {
         "name": "Army Craft",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "com.nep.tr.idle.trucktown": {
         "name": "Truck Town: Idle Cargo Tycoon",
         "regions": [
-            "tr",
-            "gb",
-            "ph",
-            "ca",
-            "vn",
-            "id",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6825213666": {
+        "name": "Color Fever!",
+        "regions": [
+            "gb",
+            "br"
+        ]
+    },
+    "6813527844": {
+        "name": "Hidden Match City: Find It All",
+        "regions": [
             "us",
             "br"
+        ]
+    },
+    "6801065637": {
+        "name": "Word Shuffle - Tile Puzzle",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "6749366069": {
+        "name": "Harvest Valley: Merge & Farm",
+        "regions": [
+            "ca",
+            "au"
+        ]
+    },
+    "6825232430": {
+        "name": "Rope Sort！",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "6810955333": {
+        "name": "Drop the Sand",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.abi.plushie.sort": {
+        "name": "Plushie Sort!",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.cooperative.misteryscoop": {
+        "name": "Mystery Scoop: DIY Lucky Order",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "and.lhhpub.duck.loop": {
+        "name": "Duck Loop: Color Sort Puzzle",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "and.lhhpub.vora.flow": {
+        "name": "Vora Flow - Snake Pixel Puzzle",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.playstrom.shikblock": {
+        "name": "ShikaBlocks — Number Puzzle",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.tripledot.tilepop": {
+        "name": "Triple Match Island",
+        "regions": [
+            "id",
+            "au",
+            "ph"
+        ]
+    },
+    "com.easybrain.hexa.number.puzzle": {
+        "name": "Hexa Flow - Number Logic Game",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.swarmpeople": {
+        "name": "Swarm People",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.gurupuzzle.tidy.room.sort.find": {
+        "name": "Tidy Room: Find & Sort Puzzle",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.NewFolderGames.IAmCatVacation": {
+        "name": "I Am Cat: Vacation",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.tangle.go": {
+        "name": "Tangle Go: Line Puzzle",
+        "regions": [
+            "us",
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
+        ]
+    },
+    "com.actionfit.cat.flow": {
+        "name": "Cat Flow! : Color Puzzle",
+        "regions": [
+            "ca",
+            "gb",
+            "tr",
+            "br",
+            "ph",
+            "vn",
+            "id",
+            "mx",
+            "au"
         ]
     }
 }
