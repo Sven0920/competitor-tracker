@@ -58475,6 +58475,7 @@
             "au",
             "br",
             "ca",
+            "gb",
             "id",
             "mx",
             "ph",
@@ -59823,6 +59824,7 @@
     "com.kadka.counter.forge": {
         "name": "Counter Forge",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -59938,124 +59940,124 @@
     "6825213666": {
         "name": "Color Fever!",
         "regions": [
-            "gb",
-            "br"
+            "br",
+            "gb"
         ]
     },
     "6813527844": {
         "name": "Hidden Match City: Find It All",
         "regions": [
-            "us",
-            "br"
+            "br",
+            "us"
         ]
     },
     "6801065637": {
         "name": "Word Shuffle - Tile Puzzle",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6749366069": {
         "name": "Harvest Valley: Merge & Farm",
         "regions": [
-            "ca",
-            "au"
+            "au",
+            "ca"
         ]
     },
     "6825232430": {
         "name": "Rope Sort！",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6810955333": {
         "name": "Drop the Sand",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.abi.plushie.sort": {
         "name": "Plushie Sort!",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.cooperative.misteryscoop": {
         "name": "Mystery Scoop: DIY Lucky Order",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "and.lhhpub.duck.loop": {
         "name": "Duck Loop: Color Sort Puzzle",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "and.lhhpub.vora.flow": {
         "name": "Vora Flow - Snake Pixel Puzzle",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.playstrom.shikblock": {
@@ -60067,8 +60069,8 @@
     "com.tripledot.tilepop": {
         "name": "Triple Match Island",
         "regions": [
-            "id",
             "au",
+            "id",
             "ph"
         ]
     },
@@ -60087,60 +60089,103 @@
     "com.gurupuzzle.tidy.room.sort.find": {
         "name": "Tidy Room: Find & Sort Puzzle",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.NewFolderGames.IAmCatVacation": {
         "name": "I Am Cat: Vacation",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.tangle.go": {
         "name": "Tangle Go: Line Puzzle",
         "regions": [
-            "us",
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.actionfit.cat.flow": {
         "name": "Cat Flow! : Color Puzzle",
         "regions": [
+            "au",
+            "br",
             "ca",
             "gb",
-            "tr",
-            "br",
-            "ph",
-            "vn",
             "id",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "vn"
+        ]
+    },
+    "com.abi.block.jam": {
+        "name": "Block Jam: Color Shot",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "mx",
+            "ca",
+            "gb",
+            "au",
+            "us",
+            "tr",
+            "ph"
+        ]
+    },
+    "com.tripledot.mythoscyclops": {
+        "name": "Bears in Jars",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "mx",
+            "ca",
+            "gb",
+            "au",
+            "us",
+            "tr",
+            "ph"
+        ]
+    },
+    "com.puzzle.drop.the.packman.aos": {
+        "name": "Drop the Thief",
+        "regions": [
+            "vn",
+            "ca",
+            "tr",
+            "id",
+            "au",
+            "mx",
+            "br",
+            "ph"
         ]
     }
 }
