@@ -18480,10 +18480,15 @@
         "name": "Dune!",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
+            "id",
+            "mx",
             "ph",
-            "us"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.havystudio.siegearena": {
@@ -37584,6 +37589,7 @@
         "name": "Paper.io 4",
         "regions": [
             "br",
+            "tr",
             "vn"
         ]
     },
@@ -51904,14 +51910,24 @@
             "br",
             "ca",
             "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "com.CharityRun.game": {
         "name": "Destiny Run",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
             "tr",
             "vn"
         ]
@@ -54572,8 +54588,12 @@
         "name": "Take Your Line",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
+            "id",
+            "mx",
+            "ph",
             "tr",
             "us",
             "vn"
@@ -54731,8 +54751,15 @@
     "com.hypnocatstudio.fashionuniverse": {
         "name": "Fashion Universe",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
             "id",
+            "mx",
+            "ph",
             "tr",
+            "us",
             "vn"
         ]
     },
@@ -58749,7 +58776,15 @@
     "com.fm3.global": {
         "name": "Farmland Match",
         "regions": [
-            "ph"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "io.supercent.audioreels": {
@@ -60148,44 +60183,177 @@
     "com.abi.block.jam": {
         "name": "Block Jam: Color Shot",
         "regions": [
-            "vn",
+            "au",
             "br",
-            "id",
-            "mx",
             "ca",
             "gb",
-            "au",
-            "us",
+            "id",
+            "mx",
+            "ph",
             "tr",
-            "ph"
+            "us",
+            "vn"
         ]
     },
     "com.tripledot.mythoscyclops": {
         "name": "Bears in Jars",
         "regions": [
-            "vn",
+            "au",
             "br",
-            "id",
-            "mx",
             "ca",
             "gb",
-            "au",
-            "us",
+            "id",
+            "mx",
+            "ph",
             "tr",
-            "ph"
+            "us",
+            "vn"
         ]
     },
     "com.puzzle.drop.the.packman.aos": {
         "name": "Drop the Thief",
         "regions": [
-            "vn",
-            "ca",
-            "tr",
-            "id",
             "au",
-            "mx",
             "br",
+            "ca",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "vn"
+        ]
+    },
+    "6812955055": {
+        "name": "BaBaa Bye!",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "ca",
+            "vn",
+            "mx",
+            "gb",
+            "au",
+            "ph",
+            "tr"
+        ]
+    },
+    "6831693385": {
+        "name": "Pachinko RPG - Tower Defense",
+        "regions": [
+            "us",
+            "br"
+        ]
+    },
+    "6824460055": {
+        "name": "Ratfall — Plague Survival",
+        "regions": [
+            "us",
+            "br"
+        ]
+    },
+    "6836589026": {
+        "name": "TapTap Harvest! Idle Farm",
+        "regions": [
+            "us"
+        ]
+    },
+    "6784592347": {
+        "name": "Granny's Egg Farm",
+        "regions": [
+            "us",
+            "ca"
+        ]
+    },
+    "com.h8games.handicraft": {
+        "name": "Handy Craft",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "ca",
+            "vn",
+            "mx",
+            "gb",
+            "au",
+            "ph",
+            "tr"
+        ]
+    },
+    "dats.games.cardbattle": {
+        "name": "Card Battle",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "ca",
+            "vn",
+            "au",
+            "ph",
+            "tr"
+        ]
+    },
+    "com.lightneer.goodslice": {
+        "name": "Good Slice",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "vn",
+            "mx",
+            "gb",
             "ph"
+        ]
+    },
+    "com.cassette.ballsgohigh": {
+        "name": "Balls Go High",
+        "regions": [
+            "us",
+            "gb",
+            "au",
+            "ca"
+        ]
+    },
+    "com.ksenastranger.moneyx2": {
+        "name": "Double Money",
+        "regions": [
+            "vn"
+        ]
+    },
+    "com.TrofyGames.DroneAttackSRP": {
+        "name": "Drone Strike Military War 3D",
+        "regions": [
+            "mx"
+        ]
+    },
+    "com.nep.tr.puzzle.findafriend": {
+        "name": "Hug Away : Color Pair Puzzle",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "ca",
+            "vn",
+            "mx",
+            "gb",
+            "au",
+            "ph",
+            "tr"
+        ]
+    },
+    "com.nep.tr.hybrid.notedefense": {
+        "name": "Scribble Squad: Pencil Defense",
+        "regions": [
+            "us",
+            "br",
+            "id",
+            "ca",
+            "vn",
+            "mx",
+            "gb",
+            "au",
+            "ph",
+            "tr"
         ]
     }
 }
