@@ -55807,6 +55807,9 @@
         "name": "War Factory: Merge & Battle",
         "regions": [
             "br",
+            "ca",
+            "gb",
+            "tr",
             "us"
         ]
     },
@@ -58958,8 +58961,16 @@
     "6836779550": {
         "name": "Skyscraper Simulator",
         "regions": [
+            "au",
             "br",
-            "us"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6818188230": {
@@ -59882,7 +59893,8 @@
         "name": "Harvest Valley : Merge & Farm",
         "regions": [
             "au",
-            "ca"
+            "ca",
+            "tr"
         ]
     },
     "jp.co.goodroid.hyper.puzzle.stacktoorder": {
@@ -60005,7 +60017,8 @@
         "name": "Harvest Valley: Merge & Farm",
         "regions": [
             "au",
-            "ca"
+            "ca",
+            "tr"
         ]
     },
     "6825232430": {
@@ -60226,30 +60239,38 @@
     "6812955055": {
         "name": "BaBaa Bye!",
         "regions": [
-            "us",
-            "br",
-            "id",
-            "ca",
-            "vn",
-            "mx",
-            "gb",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
-            "tr"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6831693385": {
         "name": "Pachinko RPG - Tower Defense",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
             "us",
-            "br"
+            "vn"
         ]
     },
     "6824460055": {
         "name": "Ratfall — Plague Survival",
         "regions": [
-            "us",
-            "br"
+            "br",
+            "us"
         ]
     },
     "6836589026": {
@@ -60261,8 +60282,8 @@
     "6784592347": {
         "name": "Granny's Egg Farm",
         "regions": [
-            "us",
-            "ca"
+            "ca",
+            "us"
         ]
     },
     "com.h8games.handicraft": {
@@ -60329,31 +60350,92 @@
     "com.nep.tr.puzzle.findafriend": {
         "name": "Hug Away : Color Pair Puzzle",
         "regions": [
-            "us",
-            "br",
-            "id",
-            "ca",
-            "vn",
-            "mx",
-            "gb",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
-            "tr"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.notedefense": {
         "name": "Scribble Squad: Pencil Defense",
         "regions": [
-            "us",
+            "au",
             "br",
+            "ca",
+            "gb",
             "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6788638134": {
+        "name": "Block Reveal!",
+        "regions": [
+            "us",
+            "tr",
+            "mx",
+            "id",
+            "au",
             "ca",
             "vn",
-            "mx",
             "gb",
+            "br",
+            "ph"
+        ]
+    },
+    "6827642491": {
+        "name": "Pixel Divers",
+        "regions": [
+            "us"
+        ]
+    },
+    "6775901857": {
+        "name": "Dream Merge Cards",
+        "regions": [
+            "gb"
+        ]
+    },
+    "6838266144": {
+        "name": "Capydoku - Puzzle Game",
+        "regions": [
+            "us",
+            "tr",
+            "mx",
+            "id",
             "au",
-            "ph",
-            "tr"
+            "ca",
+            "vn",
+            "gb",
+            "br",
+            "ph"
+        ]
+    },
+    "com.say.games": {
+        "name": "Say Games",
+        "regions": [
+            "br"
+        ]
+    },
+    "com.hitappsgames.uc3d": {
+        "name": "Unravel Cube 3D",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.WoosikSoft.grannyseggfarm": {
+        "name": "Granny's Egg Farm",
+        "regions": [
+            "us",
+            "ca"
         ]
     }
 }
