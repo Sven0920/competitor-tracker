@@ -55806,11 +55806,16 @@
     "6826344584": {
         "name": "War Factory: Merge & Battle",
         "regions": [
+            "au",
             "br",
             "ca",
             "gb",
+            "id",
+            "mx",
+            "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "com.abi.bustopia": {
@@ -57879,7 +57884,16 @@
     "com.puzzle.sushi.order.aos": {
         "name": "Sushi Loop: Order up!",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.puzzle.color.block.gecko.aos": {
@@ -58743,6 +58757,7 @@
         "regions": [
             "au",
             "ca",
+            "gb",
             "id",
             "mx",
             "ph",
@@ -58769,6 +58784,7 @@
         "regions": [
             "au",
             "ca",
+            "gb",
             "id",
             "mx",
             "ph",
@@ -58893,7 +58909,16 @@
     "6828776437": {
         "name": "Sushi Loop: Order up!",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.Konsordo.MissileEvolve": {
@@ -59988,7 +60013,8 @@
         "name": "Color Fever!",
         "regions": [
             "br",
-            "gb"
+            "gb",
+            "us"
         ]
     },
     "6813527844": {
@@ -60380,16 +60406,16 @@
     "6788638134": {
         "name": "Block Reveal!",
         "regions": [
-            "us",
-            "tr",
-            "mx",
-            "id",
             "au",
-            "ca",
-            "vn",
-            "gb",
             "br",
-            "ph"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6827642491": {
@@ -60401,28 +60427,30 @@
     "6775901857": {
         "name": "Dream Merge Cards",
         "regions": [
-            "gb"
+            "gb",
+            "us"
         ]
     },
     "6838266144": {
         "name": "Capydoku - Puzzle Game",
         "regions": [
-            "us",
-            "tr",
-            "mx",
-            "id",
             "au",
-            "ca",
-            "vn",
-            "gb",
             "br",
-            "ph"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.say.games": {
         "name": "Say Games",
         "regions": [
-            "br"
+            "br",
+            "us"
         ]
     },
     "com.hitappsgames.uc3d": {
@@ -60434,8 +60462,188 @@
     "com.WoosikSoft.grannyseggfarm": {
         "name": "Granny's Egg Farm",
         "regions": [
+            "ca",
+            "us"
+        ]
+    },
+    "6827449894": {
+        "name": "Sandrow",
+        "regions": [
+            "tr",
             "us",
-            "ca"
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "6818143682": {
+        "name": "ShikaBlocks: Puzzle Game",
+        "regions": [
+            "br",
+            "us"
+        ]
+    },
+    "6820913986": {
+        "name": "Ricochet Grove",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "ca",
+            "ph",
+            "au",
+            "mx"
+        ]
+    },
+    "6838753465": {
+        "name": "I Am Cat: Vacation",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "6827131835": {
+        "name": "Otter Out",
+        "regions": [
+            "tr",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "6811154249": {
+        "name": "Sifty Sands: No Timer",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "6801619610": {
+        "name": "Book Solitaire Associations",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "com.hitappsgames.pixelload": {
+        "name": "Pixel Load",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.tripledot.cansvscannons": {
+        "name": "Cans vs Cannons",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "jp.co.goodroid.hyper.wordcubepuzzle": {
+        "name": "Word Cube Puzzle",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.gurupuzzle.mahjong.sorting.games": {
+        "name": "Mahjong Puzzle - Sorting Games",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "com.nep.tr.hybrid.forgeclash": {
+        "name": "Block Clash : Forge",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "com.nep.tr.tycoon4.idle.axolotl": {
+        "name": "Idle Axolotl Gunner",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
+        ]
+    },
+    "com.nep.tr.hybrid.spincolor": {
+        "name": "Spin Color Battle: Paint Arena",
+        "regions": [
+            "tr",
+            "us",
+            "gb",
+            "vn",
+            "id",
+            "ca",
+            "ph",
+            "au",
+            "br",
+            "mx"
         ]
     }
 }
