@@ -52666,6 +52666,7 @@
             "id",
             "mx",
             "ph",
+            "tr",
             "vn"
         ]
     },
@@ -55393,10 +55394,13 @@
     "com.cedargames.merge2focus": {
         "name": "Star Returns: Merge & Story",
         "regions": [
+            "au",
             "br",
             "ca",
             "gb",
-            "ph"
+            "mx",
+            "ph",
+            "tr"
         ]
     },
     "com.tripledot.wordstreak": {
@@ -56926,11 +56930,15 @@
         "name": "HypeReels - Short Drama & TV",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
             "id",
+            "mx",
             "ph",
-            "us"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.dazzlstudio.okisquad": {
@@ -59168,7 +59176,12 @@
     "com.alexb.skyscraper": {
         "name": "Skyscraper Simulator",
         "regions": [
-            "us"
+            "br",
+            "id",
+            "mx",
+            "ph",
+            "us",
+            "vn"
         ]
     },
     "com.easybrain.dice.merge.puzzle": {
@@ -59834,8 +59847,16 @@
     "6824911394": {
         "name": "Detonate It - Destroy Puzzle",
         "regions": [
+            "au",
             "br",
-            "us"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6818457242": {
@@ -60144,8 +60165,14 @@
         "name": "Triple Match Island",
         "regions": [
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.easybrain.hexa.number.puzzle": {
@@ -60469,16 +60496,16 @@
     "6827449894": {
         "name": "Sandrow",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6818143682": {
@@ -60491,72 +60518,73 @@
     "6820913986": {
         "name": "Ricochet Grove",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "ca",
-            "ph",
             "au",
-            "mx"
+            "ca",
+            "gb",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6838753465": {
         "name": "I Am Cat: Vacation",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6827131835": {
         "name": "Otter Out",
         "regions": [
-            "tr",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6811154249": {
         "name": "Sifty Sands: No Timer",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6801619610": {
         "name": "Book Solitaire Associations",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.hitappsgames.pixelload": {
@@ -60568,16 +60596,16 @@
     "com.tripledot.cansvscannons": {
         "name": "Cans vs Cannons",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "jp.co.goodroid.hyper.wordcubepuzzle": {
@@ -60589,61 +60617,309 @@
     "com.gurupuzzle.mahjong.sorting.games": {
         "name": "Mahjong Puzzle - Sorting Games",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.forgeclash": {
         "name": "Block Clash : Forge",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.tycoon4.idle.axolotl": {
         "name": "Idle Axolotl Gunner",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.spincolor": {
         "name": "Spin Color Battle: Paint Arena",
         "regions": [
-            "tr",
-            "us",
-            "gb",
-            "vn",
-            "id",
-            "ca",
-            "ph",
             "au",
             "br",
-            "mx"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6797715356": {
+        "name": "Base Demolish",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "6840908708": {
+        "name": "Pourmark",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "6819578477": {
+        "name": "Fish Up Puzzle!",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "6817977142": {
+        "name": "Cat Landlord: Idle Sim Tycoon",
+        "regions": [
+            "us"
+        ]
+    },
+    "6812767063": {
+        "name": "Angry Birds Smash!",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.puffer.basedemolish": {
+        "name": "Base Demolish",
+        "regions": [
+            "ca",
+            "au",
+            "us",
+            "gb"
+        ]
+    },
+    "com.oakever.watersudoku": {
+        "name": "Water Sudoku",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "io.madhook.globalobj": {
+        "name": "Battle Loop: Idle Defense",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.hitappsgames.railblast": {
+        "name": "Rail Blast",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.nep.tr.tycoon1.idle.cat.apt": {
+        "name": "Cat Landlord: Idle Sim Tycoon",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.nep.tr.hybrid.catguard": {
+        "name": "Valley Rush : Castle Defense",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.hybrid.baseballclub": {
+        "name": "Idle Baseball GOAT",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.idle.mergepickaxe": {
+        "name": "Idle Pickaxe : Drop Auto Merge",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.defense.wallkeeper": {
+        "name": "Beaver Squad : Idle Defense",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.idle.aquarium": {
+        "name": "Idle Merge Aquarium",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.idle.orbslayer": {
+        "name": "Idle Orb Slayer",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.nep.tr.hybrid.chompchomp": {
+        "name": "Chomp Chomp",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.gimica.reels": {
+        "name": "PocketClips",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.thrivegames.sandsift": {
+        "name": "Sifty Sands: No Timer",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.thrivegames.hungryshelves": {
+        "name": "Book Solitaire: Associations",
+        "regions": [
+            "au",
+            "us",
+            "ph",
+            "mx",
+            "id",
+            "br",
+            "gb",
+            "vn",
+            "ca",
+            "tr"
         ]
     }
 }
