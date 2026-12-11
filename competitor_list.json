@@ -59176,10 +59176,14 @@
     "com.alexb.skyscraper": {
         "name": "Skyscraper Simulator",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
             "id",
             "mx",
             "ph",
+            "tr",
             "us",
             "vn"
         ]
@@ -59320,8 +59324,16 @@
     "6818012389": {
         "name": "Sand Gecko!",
         "regions": [
+            "au",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.hitappsgames.blockdown": {
@@ -60448,6 +60460,9 @@
     "6827642491": {
         "name": "Pixel Divers",
         "regions": [
+            "au",
+            "ca",
+            "gb",
             "us"
         ]
     },
@@ -60483,6 +60498,9 @@
     "com.hitappsgames.uc3d": {
         "name": "Unravel Cube 3D",
         "regions": [
+            "au",
+            "ca",
+            "gb",
             "us"
         ]
     },
@@ -60678,45 +60696,45 @@
         "name": "Base Demolish",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6840908708": {
         "name": "Pourmark",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6819578477": {
         "name": "Fish Up Puzzle!",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6817977142": {
@@ -60734,25 +60752,25 @@
     "com.puffer.basedemolish": {
         "name": "Base Demolish",
         "regions": [
-            "ca",
             "au",
-            "us",
-            "gb"
+            "ca",
+            "gb",
+            "us"
         ]
     },
     "com.oakever.watersudoku": {
         "name": "Water Sudoku",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "io.madhook.globalobj": {
@@ -60777,149 +60795,317 @@
         "name": "Valley Rush : Castle Defense",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.baseballclub": {
         "name": "Idle Baseball GOAT",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.idle.mergepickaxe": {
         "name": "Idle Pickaxe : Drop Auto Merge",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.defense.wallkeeper": {
         "name": "Beaver Squad : Idle Defense",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.idle.aquarium": {
         "name": "Idle Merge Aquarium",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.idle.orbslayer": {
         "name": "Idle Orb Slayer",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.chompchomp": {
         "name": "Chomp Chomp",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.gimica.reels": {
         "name": "PocketClips",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.thrivegames.sandsift": {
         "name": "Sifty Sands: No Timer",
         "regions": [
             "au",
-            "us",
-            "ph",
-            "mx",
-            "id",
             "br",
-            "gb",
-            "vn",
             "ca",
-            "tr"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.thrivegames.hungryshelves": {
         "name": "Book Solitaire: Associations",
         "regions": [
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
             "us",
+            "vn"
+        ]
+    },
+    "6779047337": {
+        "name": "Isles Clash",
+        "regions": [
+            "ca",
+            "us"
+        ]
+    },
+    "6835874150": {
+        "name": "Ellie’s Crazy: New Room Puzzle",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
             "ph",
             "mx",
-            "id",
-            "br",
+            "au",
+            "tr",
             "gb",
+            "us"
+        ]
+    },
+    "6806900879": {
+        "name": "PicFall Go: Pics Blast",
+        "regions": [
             "vn",
+            "br",
+            "id",
             "ca",
-            "tr"
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "6834032187": {
+        "name": "Cash & Ammo: Card Battle CCG",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "6839585946": {
+        "name": "Bears in Jars",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "com.abi.food3d.ant.color.sort": {
+        "name": "Food Ant: 3D Color Sort",
+        "regions": [
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "com.oakever.sortobject": {
+        "name": "Tidy Fever: Room Sort Puzzle",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "games.war.factory": {
+        "name": "War Factory - Merge & Battle",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.categoryloop": {
+        "name": "Category Loop",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.gurupuzzle.pixel.color.sort": {
+        "name": "Pixel Color Match: Gem Crew",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "com.nep.tr.hybrid.luckyslothero": {
+        "name": "Lucky Slot Hero: Merge Defense",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "com.nep.tr.puzzle.spinarrow": {
+        "name": "Spin Arrow: Fish Escape Puzzle",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
+        ]
+    },
+    "com.mahjong.sort.match.jam": {
+        "name": "Mahjong Sorting: Match Puzzle",
+        "regions": [
+            "vn",
+            "br",
+            "id",
+            "ca",
+            "ph",
+            "mx",
+            "au",
+            "tr",
+            "gb",
+            "us"
         ]
     }
 }
