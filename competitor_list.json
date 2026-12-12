@@ -60753,9 +60753,15 @@
         "name": "Base Demolish",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.oakever.watersudoku": {
@@ -60950,90 +60956,90 @@
     "6835874150": {
         "name": "Ellie’s Crazy: New Room Puzzle",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6806900879": {
         "name": "PicFall Go: Pics Blast",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6834032187": {
         "name": "Cash & Ammo: Card Battle CCG",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6839585946": {
         "name": "Bears in Jars",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.abi.food3d.ant.color.sort": {
         "name": "Food Ant: 3D Color Sort",
         "regions": [
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
             "us"
         ]
     },
     "com.oakever.sortobject": {
         "name": "Tidy Fever: Room Sort Puzzle",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "games.war.factory": {
@@ -61051,61 +61057,110 @@
     "com.gurupuzzle.pixel.color.sort": {
         "name": "Pixel Color Match: Gem Crew",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.luckyslothero": {
         "name": "Lucky Slot Hero: Merge Defense",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.puzzle.spinarrow": {
         "name": "Spin Arrow: Fish Escape Puzzle",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.mahjong.sort.match.jam": {
         "name": "Mahjong Sorting: Match Puzzle",
         "regions": [
-            "vn",
-            "br",
-            "id",
-            "ca",
-            "ph",
-            "mx",
             "au",
-            "tr",
+            "br",
+            "ca",
             "gb",
-            "us"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6830455072": {
+        "name": "Bustopia!",
+        "regions": [
+            "br",
+            "tr",
+            "ca",
+            "au",
+            "mx",
+            "gb",
+            "ph",
+            "us",
+            "id"
+        ]
+    },
+    "com.abi.thatismybus": {
+        "name": "That's My Bus!",
+        "regions": [
+            "br",
+            "tr",
+            "ca",
+            "au",
+            "mx",
+            "gb",
+            "ph",
+            "vn",
+            "us",
+            "id"
+        ]
+    },
+    "fr.two4tea.fightlist": {
+        "name": "Fight List - Categories Game",
+        "regions": [
+            "gb"
+        ]
+    },
+    "com.mahjong.tile.match3.puzzle": {
+        "name": "Mahjong Smash: Triple Tiles",
+        "regions": [
+            "br",
+            "tr",
+            "ca",
+            "au",
+            "mx",
+            "gb",
+            "ph",
+            "us",
+            "id"
         ]
     }
 }
