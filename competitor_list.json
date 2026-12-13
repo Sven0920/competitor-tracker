@@ -61045,7 +61045,16 @@
     "games.war.factory": {
         "name": "War Factory - Merge & Battle",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "jp.co.goodroid.hyper.puzzle.categoryloop": {
@@ -61117,30 +61126,30 @@
     "6830455072": {
         "name": "Bustopia!",
         "regions": [
-            "br",
-            "tr",
-            "ca",
             "au",
-            "mx",
+            "br",
+            "ca",
             "gb",
+            "id",
+            "mx",
             "ph",
-            "us",
-            "id"
+            "tr",
+            "us"
         ]
     },
     "com.abi.thatismybus": {
         "name": "That's My Bus!",
         "regions": [
-            "br",
-            "tr",
-            "ca",
             "au",
-            "mx",
+            "br",
+            "ca",
             "gb",
+            "id",
+            "mx",
             "ph",
-            "vn",
+            "tr",
             "us",
-            "id"
+            "vn"
         ]
     },
     "fr.two4tea.fightlist": {
@@ -61152,15 +61161,72 @@
     "com.mahjong.tile.match3.puzzle": {
         "name": "Mahjong Smash: Triple Tiles",
         "regions": [
-            "br",
-            "tr",
-            "ca",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
+        ]
+    },
+    "6818461982": {
+        "name": "Food Ninja - Slice 3D",
+        "regions": [
+            "au",
+            "id",
+            "ph"
+        ]
+    },
+    "com.abi.perfect.packing": {
+        "name": "Perfect Packing!",
+        "regions": [
             "mx",
             "gb",
+            "id",
             "ph",
+            "au",
+            "tr",
+            "br",
             "us",
-            "id"
+            "ca"
+        ]
+    },
+    "com.game.killtheloop": {
+        "name": "Kill The Loop - TD Survival",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.tripledot.mythosbasilisk": {
+        "name": "Emoji Evolve",
+        "regions": [
+            "mx",
+            "gb",
+            "id",
+            "vn",
+            "ph",
+            "au",
+            "tr",
+            "br",
+            "us",
+            "ca"
+        ]
+    },
+    "com.tripledot.matchblast": {
+        "name": "Bounce Blast: Aim & Smash",
+        "regions": [
+            "mx",
+            "gb",
+            "id",
+            "ph",
+            "au",
+            "tr",
+            "br",
+            "us",
+            "ca"
         ]
     }
 }
