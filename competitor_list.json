@@ -60782,6 +60782,7 @@
     "io.madhook.globalobj": {
         "name": "Battle Loop: Idle Defense",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -61183,15 +61184,15 @@
     "com.abi.perfect.packing": {
         "name": "Perfect Packing!",
         "regions": [
-            "mx",
+            "au",
+            "br",
+            "ca",
             "gb",
             "id",
+            "mx",
             "ph",
-            "au",
             "tr",
-            "br",
-            "us",
-            "ca"
+            "us"
         ]
     },
     "com.game.killtheloop": {
@@ -61203,30 +61204,117 @@
     "com.tripledot.mythosbasilisk": {
         "name": "Emoji Evolve",
         "regions": [
-            "mx",
+            "au",
+            "br",
+            "ca",
             "gb",
             "id",
-            "vn",
+            "mx",
             "ph",
-            "au",
             "tr",
-            "br",
             "us",
-            "ca"
+            "vn"
         ]
     },
     "com.tripledot.matchblast": {
         "name": "Bounce Blast: Aim & Smash",
         "regions": [
-            "mx",
+            "au",
+            "br",
+            "ca",
             "gb",
             "id",
+            "mx",
             "ph",
-            "au",
             "tr",
+            "us"
+        ]
+    },
+    "6762199968": {
+        "name": "Greed Dungeon: FPS RPG",
+        "regions": [
             "br",
+            "vn",
+            "ca",
             "us",
-            "ca"
+            "mx",
+            "gb",
+            "ph",
+            "tr",
+            "au",
+            "id"
+        ]
+    },
+    "com.goomgame.yummyscoop": {
+        "name": "Yummy Scoop: Mukbang ASMR",
+        "regions": [
+            "br",
+            "ca",
+            "us",
+            "mx",
+            "gb",
+            "ph",
+            "tr",
+            "au",
+            "id"
+        ]
+    },
+    "com.playstrom.detonateit": {
+        "name": "Detonate It - Destroy Puzzle",
+        "regions": [
+            "ca",
+            "gb"
+        ]
+    },
+    "com.nep.tr.hybrid.armyrush": {
+        "name": "Army Rush",
+        "regions": [
+            "br",
+            "vn",
+            "ca",
+            "us",
+            "mx",
+            "gb",
+            "ph",
+            "tr",
+            "au",
+            "id"
+        ]
+    },
+    "com.nep.tr.hybrid.roofraid": {
+        "name": "Roof Raid : Zombie Shooter",
+        "regions": [
+            "br",
+            "vn",
+            "ca",
+            "us",
+            "mx",
+            "gb",
+            "ph",
+            "tr",
+            "au",
+            "id"
+        ]
+    },
+    "com.gege.cityidle": {
+        "name": "My Little City",
+        "regions": [
+            "br",
+            "vn",
+            "ca",
+            "us",
+            "mx",
+            "gb",
+            "ph",
+            "tr",
+            "au",
+            "id"
+        ]
+    },
+    "com.cyphergames.absmash": {
+        "name": "Angry Birds Smash",
+        "regions": [
+            "us"
         ]
     }
 }
