@@ -52661,12 +52661,14 @@
         "name": "Brain Wash - Thinking Game",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
             "id",
             "mx",
             "ph",
             "tr",
+            "us",
             "vn"
         ]
     },
@@ -60347,8 +60349,15 @@
     "6784592347": {
         "name": "Granny's Egg Farm",
         "regions": [
+            "au",
+            "br",
             "ca",
-            "us"
+            "gb",
+            "id",
+            "mx",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.h8games.handicraft": {
@@ -60507,8 +60516,16 @@
     "com.WoosikSoft.grannyseggfarm": {
         "name": "Granny's Egg Farm",
         "regions": [
+            "au",
+            "br",
             "ca",
-            "us"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6827449894": {
@@ -61233,35 +61250,36 @@
     "6762199968": {
         "name": "Greed Dungeon: FPS RPG",
         "regions": [
+            "au",
             "br",
-            "vn",
             "ca",
-            "us",
-            "mx",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "au",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.goomgame.yummyscoop": {
         "name": "Yummy Scoop: Mukbang ASMR",
         "regions": [
+            "au",
             "br",
             "ca",
-            "us",
-            "mx",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "au",
-            "id"
+            "us"
         ]
     },
     "com.playstrom.detonateit": {
         "name": "Detonate It - Destroy Puzzle",
         "regions": [
+            "au",
             "ca",
             "gb"
         ]
@@ -61269,52 +61287,194 @@
     "com.nep.tr.hybrid.armyrush": {
         "name": "Army Rush",
         "regions": [
+            "au",
             "br",
-            "vn",
             "ca",
-            "us",
-            "mx",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "au",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.roofraid": {
         "name": "Roof Raid : Zombie Shooter",
         "regions": [
+            "au",
             "br",
-            "vn",
             "ca",
-            "us",
-            "mx",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "au",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.gege.cityidle": {
         "name": "My Little City",
         "regions": [
+            "au",
             "br",
-            "vn",
             "ca",
-            "us",
-            "mx",
             "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "au",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.cyphergames.absmash": {
         "name": "Angry Birds Smash",
         "regions": [
             "us"
+        ]
+    },
+    "6756030804": {
+        "name": "Quit drinking app: Drylendar",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "br",
+            "au",
+            "id",
+            "mx",
+            "ca"
+        ]
+    },
+    "6818206610": {
+        "name": "Triple Match Island - Find It!",
+        "regions": [
+            "ph",
+            "tr",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.gameatom.islesclash": {
+        "name": "Isles Clash",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.dopify.word.up": {
+        "name": "Word Up",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.categorygoods": {
+        "name": "Category Goods",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.nep.tr.isekaiminercat": {
+        "name": "Isekai Miner Cat!",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.nep.tr.hybrid.toytrack": {
+        "name": "Toy Track",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.nep.tr.hybrid.rocketup": {
+        "name": "Rocket Up!",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.nep.tr.beansquad": {
+        "name": "Bean Squad : Tower Defense",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.bubble.word.pop.jam": {
+        "name": "Word Pop: Bubble Sort Jam",
+        "regions": [
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
+        ]
+    },
+    "com.fishsort.gp.game": {
+        "name": "Fish Tidy",
+        "regions": [
+            "vn",
+            "ph",
+            "tr",
+            "us",
+            "au",
+            "br",
+            "id",
+            "gb",
+            "mx",
+            "ca"
         ]
     }
 }
