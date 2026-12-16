@@ -35006,7 +35006,15 @@
     "6763179756": {
         "name": "Hunter Evolution : Idle Game",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6792969650": {
@@ -60355,6 +60363,7 @@
             "gb",
             "id",
             "mx",
+            "ph",
             "tr",
             "us",
             "vn"
@@ -60363,16 +60372,16 @@
     "com.h8games.handicraft": {
         "name": "Handy Craft",
         "regions": [
-            "us",
-            "br",
-            "id",
-            "ca",
-            "vn",
-            "mx",
-            "gb",
             "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
-            "tr"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "dats.games.cardbattle": {
@@ -61338,27 +61347,30 @@
     "6756030804": {
         "name": "Quit drinking app: Drylendar",
         "regions": [
-            "vn",
-            "ph",
-            "tr",
-            "br",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6818206610": {
         "name": "Triple Match Island - Find It!",
         "regions": [
-            "ph",
-            "tr",
             "au",
             "br",
-            "id",
+            "ca",
             "gb",
+            "id",
             "mx",
-            "ca"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.gameatom.islesclash": {
@@ -61370,16 +61382,16 @@
     "com.dopify.word.up": {
         "name": "Word Up",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
-            "gb",
-            "mx",
-            "ca"
+            "vn"
         ]
     },
     "jp.co.goodroid.hyper.puzzle.categorygoods": {
@@ -61391,90 +61403,111 @@
     "com.nep.tr.isekaiminercat": {
         "name": "Isekai Miner Cat!",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
-            "gb",
-            "mx",
-            "ca"
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.toytrack": {
         "name": "Toy Track",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
-            "gb",
-            "mx",
-            "ca"
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.rocketup": {
         "name": "Rocket Up!",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
-            "gb",
-            "mx",
-            "ca"
+            "vn"
         ]
     },
     "com.nep.tr.beansquad": {
         "name": "Bean Squad : Tower Defense",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
-            "gb",
-            "mx",
-            "ca"
+            "vn"
         ]
     },
     "com.bubble.word.pop.jam": {
         "name": "Word Pop: Bubble Sort Jam",
         "regions": [
-            "ph",
-            "tr",
-            "us",
             "au",
             "br",
-            "id",
+            "ca",
             "gb",
+            "id",
             "mx",
-            "ca"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.fishsort.gp.game": {
         "name": "Fish Tidy",
         "regions": [
-            "vn",
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
             "tr",
             "us",
-            "au",
-            "br",
-            "id",
+            "vn"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.sandflowing3d": {
+        "name": "Sand Flowing 3D",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.nep.tr.hybrid.plinkoparty": {
+        "name": "City Lights Up!",
+        "regions": [
             "gb",
-            "mx",
-            "ca"
+            "id",
+            "us",
+            "tr",
+            "au",
+            "vn",
+            "ph",
+            "ca",
+            "br",
+            "mx"
         ]
     }
 }
