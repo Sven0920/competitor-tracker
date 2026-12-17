@@ -1,6 +1,164 @@
 {
-  "updated_at": "2026-12-16 21:44",
+  "updated_at": "2026-12-17 16:47",
   "games": [
+    {
+      "app_id": "6833852360",
+      "developer": "Tripledot",
+      "platform": "iOS",
+      "name": "Emoji Evolve",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/bf/f2/ddbff24f-b0b6-39ca-85c1-7b49f0b507e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ratings": 0,
+      "genre": "Games",
+      "shots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/c3/0b/ecc30b21-d716-bddb-1945-5ecbb5f6f106/001_EMJ_Initial_Screenshot_EN_1242x2688_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/64/6e/30646ed6-752f-0f42-129d-268d29b96a62/001_EMJ_Initial_Screenshot_EN_1242x2688_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/62/1d/42621d88-8685-3cbd-382b-1cb1917f5eef/001_EMJ_Initial_Screenshot_EN_1242x2688_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/f5/b0/64f5b077-f5da-08b3-caaf-44c1fecfe64e/001_EMJ_Initial_Screenshot_EN_1242x2688_4.png/320x480bb.jpg"
+      ],
+      "regions": [
+        "br",
+        "tr",
+        "id",
+        "ca",
+        "us",
+        "au",
+        "mx",
+        "vn",
+        "gb",
+        "ph"
+      ],
+      "size": "442.3 MB",
+      "iap_info": "Unknown",
+      "release_date": "2026-12-16",
+      "url": "https://apps.apple.com/us/app/emoji-evolve/id6833852360?uo=4",
+      "backfill": false,
+      "found_date": "2026-12-17"
+    },
+    {
+      "app_id": "6758296166",
+      "developer": "Tripledot",
+      "platform": "iOS",
+      "name": "Math Crossword Number Puzzle +",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/58/dc/3058dc17-289f-19a5-2710-97ceb62c1481/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "ratings": 0,
+      "genre": "Puzzle",
+      "shots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/b9/0e/27b90e84-d09a-795c-3d74-36cbb571b425/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/a5/7a/daa57a26-2807-2b58-e810-84116410602d/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/12/11/6e12116b-8b8a-30e5-3b87-9ed247d0083d/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/f7/1c/1af71c0b-dbbd-3490-40b4-19d4c6c3576b/04.png/320x480bb.jpg"
+      ],
+      "regions": [
+        "br",
+        "tr",
+        "id",
+        "ca",
+        "us",
+        "au",
+        "mx",
+        "vn",
+        "gb",
+        "ph"
+      ],
+      "size": "305.2 MB",
+      "iap_info": "Unknown",
+      "release_date": "2026-12-16",
+      "url": "https://apps.apple.com/us/app/math-crossword-number-puzzle/id6758296166?uo=4",
+      "backfill": false,
+      "found_date": "2026-12-17"
+    },
+    {
+      "app_id": "6819987305",
+      "developer": "GOODROID",
+      "platform": "iOS",
+      "name": "Chainsaw Man Devil Crush",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/67/9d/f4679d72-c382-dbfd-e70d-a846f8fa99bd/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+      "ratings": 0,
+      "genre": "Puzzle",
+      "shots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/ec/a5/1beca5bb-291c-6e24-f762-fe3ac28c4007/screenshot_1242x2208_01_en.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/39/d3/d439d382-98b9-8b68-6f92-078efa3eeca0/screenshot_1242x2208_02_en.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/54/67/ca5467ed-c57e-8700-0bd0-e7ab5a4667f7/screenshot_1242x2208_03_en.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/18/35/0d18354f-97a0-e136-3003-26db71211399/screenshot_1242x2208_04_en.png/392x696bb.png"
+      ],
+      "regions": [
+        "br",
+        "tr",
+        "id",
+        "ca",
+        "us",
+        "au",
+        "mx",
+        "vn",
+        "gb",
+        "ph"
+      ],
+      "size": "1721.1 MB",
+      "iap_info": "Unknown",
+      "release_date": "2027-07-13",
+      "url": "https://apps.apple.com/us/app/chainsaw-man-devil-crush/id6819987305?uo=4",
+      "backfill": false,
+      "found_date": "2026-12-17"
+    },
+    {
+      "app_id": "jp.co.goodroid.chaincrush",
+      "developer": "GOODROID",
+      "platform": "Android",
+      "name": "Chainsaw Man Devil Crush",
+      "icon": "https://play-lh.googleusercontent.com/a-XsTXNPvusF2VY9xQhHfm2Do9d3Boe7N8INOOK_rPWxa9JhMGDaEnmAvv3MWtEsSoq-T-7nwCk1q_r-ktIDTQ",
+      "installs": null,
+      "real_installs": 0,
+      "genre": "Puzzle",
+      "shots": [
+        "https://play-lh.googleusercontent.com/-yF81VLnoo3xib8geIpXny0K00mVeQ8hxCFM6QA1E9XYz-jf24RD5JTmhXMTVcQGcsQDWd2uHMhtCAROPElgjw",
+        "https://play-lh.googleusercontent.com/HO9zEFEcHx7qdR0lXFPpTFawGVguXIGCYssCKxKW7EXqyaBWCSNFxhzKVrUpX4OG5CfRuOE7sAFJmMHkoJekOQ",
+        "https://play-lh.googleusercontent.com/djkzdAwQLMWwit7OiuRY-8qWjbyoZtGSRZ53hqtIJl-sDIyMoGqmLU8f7aB5seHzdgJdHvOUMeVxIHMAY9I0hA",
+        "https://play-lh.googleusercontent.com/SnMkcO8ag1pQbcTke6bMvbVEG0CHgr83lWgiI0goVgf4sFQvbXPC-1yV9fK7XCHzSWhUPjufmSJBDNGj0ZefLw"
+      ],
+      "regions": [
+        "br",
+        "tr",
+        "id",
+        "ca",
+        "us",
+        "au",
+        "mx",
+        "vn",
+        "gb",
+        "ph"
+      ],
+      "size": "Varies with device",
+      "iap_info": "No IAP",
+      "release_date": null,
+      "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.chaincrush",
+      "backfill": true,
+      "found_date": "2026-12-17"
+    },
+    {
+      "app_id": "jp.co.goodroid.hyper.puzzle.yarncatch2",
+      "developer": "GOODROID",
+      "platform": "Android",
+      "name": "Unravel the Yarn",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZqgZy4ghyV4UaY5sQ-kCHJPnEY3Wkgx0kzNaw8u5A2tZm3KRDN2GGgSu50vzjxAsmAFjgIeeLnj036-LAXSkxwb6ebwS8",
+      "installs": "0+",
+      "real_installs": 0,
+      "genre": "Puzzle",
+      "shots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY_WD_EEQUgHW7bGp1i0eGGPCBP_VXlyxyHXurOf_ZsHxzgTGH0rIqzzVKeRLihwSJTV1MAmiz4KfwhyjqbBg8qJ9yLRw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaXOktlb6P6X3Tpera-p-4lhBYPkSqO9v0iffNFSD_whN-9Id9DzcCtrGZZEcX07pE26UGj1C_W_lxAwCepSNsJwJfzTTfg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbxTIvzOZz7wk9hxWS2uheQV0L-_vl22pqlUb01SojRvbs9YIE0_n6juYMo3xjCbUYyuNo-d-PzrXl1upuCstx4UnvlNoy3",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbxTIvzOZz7wk9hxWS2uheQV0L-_vl22pqlUb01SojRvbs9YIE0_n6juYMo3xjCbUYyuNo-d-PzrXl1upuCstx4UnvlNoy3"
+      ],
+      "regions": [
+        "us"
+      ],
+      "size": "Varies with device",
+      "iap_info": "No IAP",
+      "release_date": "2026-12-15",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.yarncatch2",
+      "backfill": false,
+      "found_date": "2026-12-17"
+    },
     {
       "app_id": "6818206610",
       "developer": "Tripledot",
@@ -40,7 +198,7 @@
       "name": "Word Up",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYmHl7WTecAcS2klyXaAS9rUc5lphZWSlFPOXntRij5jlbxFW5tqX9SbmwKFu9f0XTQaIFWiYcedQfDKRTpKlWEPvl8KQE",
       "installs": "100+",
-      "real_installs": 125,
+      "real_installs": 135,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ3y3YpwlbDNPid44EzjFaPZqabaLfbCDEHeUNm3ygNDwGwj5vRgSO70nbEVfYbtNBO8GwRmU4TNCZF346UAipz59rvyQ",
@@ -66,7 +224,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.dopify.word.up",
       "backfill": false,
       "found_date": "2026-12-16",
-      "velocity": 0
+      "velocity": 10
     },
     {
       "app_id": "jp.co.goodroid.hyper.puzzle.categorygoods",
@@ -74,8 +232,8 @@
       "platform": "Android",
       "name": "Category Goods",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZkuoUVTlfw05XAzuTlX7R-T_W_6O-El7CbJvbQ0ALTWcjWzYlC7ywdEXTduB_Xmmv9FPz2h3XKKFB4hayyMubxuJugQb0",
-      "installs": "0+",
-      "real_installs": 0,
+      "installs": "1+",
+      "real_installs": 2,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphY3HVJgH9lfr2QIKcCgF99KGvbkxzTcIm_QkNSgha4VWGwgUng_xpNWuiy7Jn0BqfncYZ28xsHuQkx8f773FYZrSiw5hjI",
@@ -90,7 +248,8 @@
       "release_date": "2026-12-14",
       "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.categorygoods",
       "backfill": false,
-      "found_date": "2026-12-16"
+      "found_date": "2026-12-16",
+      "velocity": 0
     },
     {
       "app_id": "com.nep.tr.isekaiminercat",
@@ -98,8 +257,8 @@
       "platform": "Android",
       "name": "Isekai Miner Cat!",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYKO5mn2OR-n3diabZ5xCA6U6MCb3G6Yq-U0wBR2mphNFJKpuBtantsO477J_uGrpKkaHKTGnrgq8TDFjfWqMBKaSo-s9Yn",
-      "installs": "5+",
-      "real_installs": 5,
+      "installs": "50+",
+      "real_installs": 59,
       "genre": "Adventure",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbXqS9wSAvcccZEJwxcEMPoqRxXRaa1zIM4Hh_T-nVj7ImMdxTD_NONOuh4FABBS5pRSKS6tcMNODJvbb5atcBoySshzw",
@@ -125,7 +284,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.isekaiminercat",
       "backfill": false,
       "found_date": "2026-12-16",
-      "velocity": 0
+      "velocity": 54
     },
     {
       "app_id": "com.nep.tr.hybrid.toytrack",
@@ -133,8 +292,8 @@
       "platform": "Android",
       "name": "Toy Track",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbts3vS0Po-sJnuujnZRA4mLczWhvwxpRKvt9NOGrvrsnxawPochXvXvTxEcBnThIvYJfsRDrv18d8VC0d90T3AY1QaMw",
-      "installs": "1+",
-      "real_installs": 3,
+      "installs": "100+",
+      "real_installs": 117,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphaUd17SCxWskGkz9FILQ9-1cwiZthYmM--1rceHI3Tly9eYoNCEPeRs6hU3fLBhNrVkQu-SM_I8hHLpzWrWOOL91j59mw",
@@ -160,7 +319,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.toytrack",
       "backfill": false,
       "found_date": "2026-12-16",
-      "velocity": 0
+      "velocity": 114
     },
     {
       "app_id": "com.nep.tr.hybrid.rocketup",
@@ -168,8 +327,8 @@
       "platform": "Android",
       "name": "Rocket Up!",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYWhWmys65W54_GTr9U-r8oDD-2valJRO20xJNeoCf_ecGAvSgH4l1OzBe2vub22YTi7jDyrRr1_bT2Gpug3guIERvGZMSI",
-      "installs": "0+",
-      "real_installs": 0,
+      "installs": "5+",
+      "real_installs": 9,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbagsKf399gD1OM4iqCnGiGtAcHVnNZRskTqtoX7zdobGiwHJXKGuom_y0IL2Eng5qaeFqoFljVld36tXG6bSHrqrLibTs",
@@ -194,7 +353,8 @@
       "release_date": "2026-12-15",
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.rocketup",
       "backfill": false,
-      "found_date": "2026-12-16"
+      "found_date": "2026-12-16",
+      "velocity": 0
     },
     {
       "app_id": "com.nep.tr.beansquad",
@@ -202,8 +362,8 @@
       "platform": "Android",
       "name": "Bean Squad : Tower Defense",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYg6KZQqUyesE_l8fVPRBaual6p78tqYT6tH6pvWeDxQZw4Dwm-gkSW7_omuw8pQo-LEEcqmNiMe56TZ3j-JFbU3Jn-dQ",
-      "installs": "0+",
-      "real_installs": 0,
+      "installs": "10+",
+      "real_installs": 12,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZw5au-nR1Xil3EgRSnhwSHoo1viFC7HUBEb8YravS9rf5EUIh21oUp0UTK_NJFHiosKKastzIwft3Yd0-J1f0Yc06Rq2vo",
@@ -228,7 +388,8 @@
       "release_date": "2026-12-15",
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.beansquad",
       "backfill": false,
-      "found_date": "2026-12-16"
+      "found_date": "2026-12-16",
+      "velocity": 0
     },
     {
       "app_id": "com.bubble.word.pop.jam",
@@ -237,7 +398,7 @@
       "name": "Word Pop: Bubble Sort Jam",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaNI14_tbLvZAeJQTuBsNv0MuOrYZIO1itIvhPjgVXwxh9ZIda2atO_YLZo8TeHx-M8gaNJkRWf0Fa6ND9DLxcXX8QKi8E",
       "installs": "1+",
-      "real_installs": 1,
+      "real_installs": 2,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZjEZNw5ZaOwlRYxBQFiX0cNYs4K6jmTeYr0ou_IaLLPpCVSEdfYjrGWOcZd_opzQpwZfG1-tmbJoQmnNJyXpRYJDDo50L7",
@@ -262,7 +423,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.bubble.word.pop.jam",
       "backfill": false,
       "found_date": "2026-12-16",
-      "velocity": 0
+      "velocity": 1
     },
     {
       "app_id": "com.fishsort.gp.game",
@@ -270,8 +431,8 @@
       "platform": "Android",
       "name": "Fish Tidy",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbzoVu8PAWnkaUGY5ekkJrVors0qqZEjVrv4rlUD7vCy12SDmQ5Zsz-fdwYGBuijtJ0pUjTsBeNnVuONVNFKtFRvWVA0pQ",
-      "installs": "0+",
-      "real_installs": 0,
+      "installs": "5+",
+      "real_installs": 8,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbSas_CovccgXtduSrAKTx-WMxxKvJi_bTHaibcBsb-og3spz9XLdYXL2xyFMEXOzzlx1NHrLY973ChsLY6oqf37j1sbM6p",
@@ -296,7 +457,8 @@
       "release_date": "2026-12-08",
       "url": "https://play.google.com/store/apps/details?id=com.fishsort.gp.game",
       "backfill": false,
-      "found_date": "2026-12-16"
+      "found_date": "2026-12-16",
+      "velocity": 0
     },
     {
       "app_id": "jp.co.goodroid.hyper.puzzle.sandflowing3d",
@@ -339,16 +501,16 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphZwpj4ZrR8HwYZYbo8V7nHGos54NJopR5mvUpjGyoTN9PJR-Tmbp5W9gpdttg5Hy5k4bU3yKBBYK1b06klkgxNAGGS3Rq6O"
       ],
       "regions": [
+        "au",
+        "br",
+        "ca",
         "gb",
         "id",
-        "us",
-        "tr",
-        "au",
-        "vn",
+        "mx",
         "ph",
-        "ca",
-        "br",
-        "mx"
+        "tr",
+        "us",
+        "vn"
       ],
       "size": "Varies with device",
       "iap_info": "No IAP",
@@ -396,8 +558,8 @@
       "platform": "Android",
       "name": "Yummy Scoop: Mukbang ASMR",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaDTG1z85kuYrSrS4WQs6tnqcIzHl_LiITVgCRibtjvB3YsOfBlqtGu80Yd6_ZlIj8U1hdeCv_lyaCDk5DEyqzfZT8CDjc",
-      "installs": "1+",
-      "real_installs": 4,
+      "installs": "50+",
+      "real_installs": 78,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZvt0eXB9JQHrisJH9EmaRiLEJqMjeBp4GibCzd18p9-zarYQSfAJ0xuTjHjX_bI32E7l86UGsz1gTXYgcSNOORwRSigyvb",
@@ -422,7 +584,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.goomgame.yummyscoop",
       "backfill": true,
       "found_date": "2026-12-15",
-      "velocity": 0
+      "velocity": 74
     },
     {
       "app_id": "com.playstrom.detonateit",
@@ -458,8 +620,8 @@
       "platform": "Android",
       "name": "Army Rush",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaiK3eAwhrrz84oCE4hG9jPJ91PyrqNShRXzXHAW04Tey2WNexWrCchPfd1lqkjpKzGA_aFlm8ywmhkbNEx8Kj0wJVbgNQ",
-      "installs": "10+",
-      "real_installs": 34,
+      "installs": "50+",
+      "real_installs": 52,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbkh-Z1_y_DgM7-JyJD9-tIMvgX1u4RzZwyfV3i1b4-aEAt7qRAIK_8wW62cmHf-q0w9nymnanrprx6sJAD7Kx4BVDDtRE",
@@ -485,7 +647,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.armyrush",
       "backfill": false,
       "found_date": "2026-12-15",
-      "velocity": 0
+      "velocity": 18
     },
     {
       "app_id": "com.nep.tr.hybrid.roofraid",
@@ -493,8 +655,8 @@
       "platform": "Android",
       "name": "Roof Raid : Zombie Shooter",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbk-cRzKA-kop_Uc2b6zXA68yMSceJOm0xnWKR-RCxVVUSXEbtKsKY9FLbFTYgb0LvramNeBBj0QSWERCpOnBUAGuZFqsg4",
-      "installs": "10+",
-      "real_installs": 13,
+      "installs": "50+",
+      "real_installs": 99,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbslnBm-5J25bqsUnGjovjtSNY7zU4FHFi6iBwjX0GcYnIxF-QOTUQOcvcJaL5reajmiU9V4v4dZDcs2hP8BoS43Apxsp8",
@@ -520,7 +682,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.roofraid",
       "backfill": false,
       "found_date": "2026-12-15",
-      "velocity": 0
+      "velocity": 86
     },
     {
       "app_id": "com.gege.cityidle",
@@ -563,8 +725,8 @@
       "platform": "Android",
       "name": "Angry Birds Smash",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZzWK8YG7CDWo4G026yXttt7sngQulwI6xes60zad6J4oBCqUya1sTZYIV-Ro9cpbOTv0IgiGwdSvirGe4Uock_6TwYGmxG",
-      "installs": "10+",
-      "real_installs": 40,
+      "installs": "500+",
+      "real_installs": 767,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYLj6_xrGhiiPz-7QK1MVBvea3KV5wFxDOoGB0ODs3sLfEpW8UzWh1B0eBBjJxRtV5GHkdFHV-YM-yxP5b_6ReUTKhW5jU",
@@ -581,7 +743,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cyphergames.absmash",
       "backfill": false,
       "found_date": "2026-12-15",
-      "velocity": 0
+      "velocity": 727
     },
     {
       "app_id": "6818461982",
@@ -676,7 +838,7 @@
       "name": "Emoji Evolve",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY-llYgttsXKBwbXR2B4fEBkwLgRhbMbNbjTn6bY218EFOV6JpJAekWpfBPUnrVtVIFdXt8U5WxmIi1C4Paasufp4p-LQ",
       "installs": "1,000+",
-      "real_installs": 2299,
+      "real_installs": 4947,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbtPTOOJVaktvtuFTgyUt5NrsqUkVuK3-yDi6uEi0sjFissIWEmn7azz9g4YdkN0h7TDNka4wucHRPsjk5COYfTJdJBEBY",
@@ -702,7 +864,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.mythosbasilisk",
       "backfill": false,
       "found_date": "2026-12-14",
-      "velocity": 2298
+      "velocity": 4946
     },
     {
       "app_id": "com.tripledot.matchblast",
@@ -811,8 +973,8 @@
       "platform": "Android",
       "name": "Mahjong Smash: Triple Tiles",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha_gnrw0UUMBBbA9SLm3mmFviYP-RewsKeEkraLj6_0oUYBdN9NUIPNjflVG9FWkFDRhERM9Ll9Az3tfDAJiSiDEBU_V5xM",
-      "installs": "1+",
-      "real_installs": 2,
+      "installs": "5+",
+      "real_installs": 8,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphaMk5j_tce4QZudHUOiICZG6Nwo-yLmS2lhn3ZQnRrCn46h28EfBsNzCoCs2Aq0srUh5P8rOu3Bvo8vLUMa_4mJl_TswWbC",
@@ -837,7 +999,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.mahjong.tile.match3.puzzle",
       "backfill": false,
       "found_date": "2026-12-13",
-      "velocity": 1
+      "velocity": 7
     },
     {
       "app_id": "6779047337",
@@ -870,7 +1032,7 @@
       "platform": "iOS",
       "name": "Ellie’s Crazy: New Room Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/77/20/417720fb-f4f8-f644-2ae0-8330ff126a60/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 2,
+      "ratings": 34,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/05/ac/d005acf4-7717-e3fd-cc04-54b92ac81310/01__U6e38_U620f_U4e3b_U754c_U9762.png/320x480bb.jpg",
@@ -903,7 +1065,7 @@
       "platform": "iOS",
       "name": "PicFall Go: Pics Blast",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/2a/a6/282aa6a0-ccfb-aa52-21b1-378cfb365822/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 132,
+      "ratings": 242,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/5b/e5/a45be56b-a693-617b-00dc-f6fec55f2d53/20261210-225452.png/320x480bb.jpg",
@@ -936,7 +1098,7 @@
       "platform": "iOS",
       "name": "Cash & Ammo: Card Battle CCG",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/f9/a2/8df9a26e-62a4-401a-f2a7-e716549b44ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 50,
+      "ratings": 60,
       "genre": "Roleplaying",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/63/ee/d863eec6-b768-39d5-d9f9-33bce4df0f60/1206x2622_Screen_MBH_01.png/320x480bb.jpg",
@@ -1023,7 +1185,7 @@
         "us"
       ],
       "size": "Varies with device",
-      "iap_info": "$1.99 - $99.99 per item",
+      "iap_info": "$0.99 - $99.99 per item",
       "release_date": null,
       "url": "https://play.google.com/store/apps/details?id=com.abi.food3d.ant.color.sort",
       "backfill": true,
@@ -1037,7 +1199,7 @@
       "name": "Tidy Fever: Room Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha2posPoi5JwGfnWMIRj6zW5Rw-QhkWB0J0bA-qmtgkm7kL1WlLDRqha53BzakMORMRkxGvAoXuPYEr0bFGVJbDaWv7xw",
       "installs": "1,000+",
-      "real_installs": 1047,
+      "real_installs": 3197,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbMAtu3AbO3OYHJnTZdp5BWm7JAYFBkEg7w6BoNxTSyCBbV6g9uVd1qIBlO9A2N5JlwAkv5v-hPh8aRZthajhA7akPdiFk",
@@ -1063,7 +1225,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.oakever.sortobject",
       "backfill": false,
       "found_date": "2026-12-12",
-      "velocity": 1032
+      "velocity": 3182
     },
     {
       "app_id": "games.war.factory",
@@ -1167,7 +1329,7 @@
       "name": "Lucky Slot Hero: Merge Defense",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphboOf___mjlMljDKx0GulmFdCMq_o552ytf6B8LrLpNJBo09F_DMUfE9lEnXEKI_6nV1H7Q-prqmPJp8JK5NSrLKNL4iw",
       "installs": "50+",
-      "real_installs": 61,
+      "real_installs": 90,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZIexk7BnomUwWAfEJP509JTBawKTCjNPBmbA6jr3H8WqyUT1f5SP2jaUfeEQLuf1yjLzBy23XpCaGvIWUpJw5jIg1JgVWM",
@@ -1193,7 +1355,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.luckyslothero",
       "backfill": false,
       "found_date": "2026-12-12",
-      "velocity": 56
+      "velocity": 85
     },
     {
       "app_id": "com.nep.tr.puzzle.spinarrow",
@@ -1202,7 +1364,7 @@
       "name": "Spin Arrow: Fish Escape Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbVgIA5GFm-OA2KuziLxBzWokxN4bd8xLGjZv3Ht93T8z2En_nZLjgdZ4_R2sa4cWOC3LGIuqu-6B7X3HKckJSnrCtP6A",
       "installs": "100+",
-      "real_installs": 181,
+      "real_installs": 292,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbdLivXyqpKTK3tlWEOai6b-a_JdEM_GI6-exvcsdRggl8eJzzDW0Pktssru4_V0IcrGVhTMq_sZTSJ7QjdIH1U7YpHTg",
@@ -1228,7 +1390,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.spinarrow",
       "backfill": false,
       "found_date": "2026-12-12",
-      "velocity": 177
+      "velocity": 288
     },
     {
       "app_id": "com.mahjong.sort.match.jam",
@@ -1236,8 +1398,8 @@
       "platform": "Android",
       "name": "Mahjong Sorting: Match Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaA40xg87onsm9LwX5iDjCRqt_QTSvlZDG5Jy0R_AV46KdXt5mll1G-S7QzX2ogH4MUP30PUeJsLqheOU_MIHpg4biGY7XC",
-      "installs": "10+",
-      "real_installs": 19,
+      "installs": "100+",
+      "real_installs": 200,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZF_PSZ7WEHg1sXgPvOPRvy45B9E4y11-39rtFxQH4Fujj8VFB9nlZ5r4t3mQz7WND9MClXjzT5L3PpN1ciNgG-Rue0KnI",
@@ -1263,7 +1425,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.mahjong.sort.match.jam",
       "backfill": false,
       "found_date": "2026-12-12",
-      "velocity": 15
+      "velocity": 196
     },
     {
       "app_id": "6797715356",
@@ -1271,7 +1433,7 @@
       "platform": "iOS",
       "name": "Base Demolish",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/c3/a8/1fc3a88c-5659-951c-a2ac-cd8470f88c37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 1264,
+      "ratings": 1426,
       "genre": "Games",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/54/10/82541000-aa9e-8395-0f5b-30a155ce97ad/20260924_142048_989_d6e0eb8f_1242x2688_InputManager.png/320x480bb.jpg",
@@ -1304,7 +1466,7 @@
       "platform": "iOS",
       "name": "Pourmark",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6e/f3/156ef32e-e352-bb4d-bf62-51ae73edc520/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 0,
+      "ratings": 1,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/fa/c8/11fac889-5cea-ea2e-77c8-7b138866f55d/01.png/320x480bb.jpg",
@@ -1337,7 +1499,7 @@
       "platform": "iOS",
       "name": "Fish Up Puzzle!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/6e/7f/696e7ff5-d029-3c9f-3097-68ee1dba3647/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 20,
+      "ratings": 26,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/a4/81/56a481b1-98a5-2a10-7118-db50630afb7e/Artboard_2.png/320x480bb.jpg",
@@ -1394,7 +1556,7 @@
       "platform": "iOS",
       "name": "Angry Birds Smash!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/e2/3e/97e23e70-ef4f-54fd-ce9f-a412d0b3ab14/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 437,
+      "ratings": 517,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/d2/bc/8cd2bc07-0801-4dab-1b7d-5a4c9d0f1d89/AB_06_iPhone_HomeButton_Large_5.5_1242x2208_01.png/392x696bb.png",
@@ -1419,7 +1581,7 @@
       "name": "Base Demolish",
       "icon": "https://play-lh.googleusercontent.com/ZkGi0oQI2RqGK-MgjX7exGoX-uTqCMExZ4aPcAZg7KVSq4XZSPEJZOrQyflhfRFMWY4tenqNYluoWlXwDcXr",
       "installs": "50,000+",
-      "real_installs": 64103,
+      "real_installs": 89941,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbWzuMv4pIZtqDH2-n78GkkFDXeLDXCR6m75UwVW0QJ4wCcO_x1aPyue_ZZwmwXSXBGh2kA4XTVUTkgTkiAQOzCmWVJHA",
@@ -1445,7 +1607,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.puffer.basedemolish",
       "backfill": true,
       "found_date": "2026-12-11",
-      "velocity": 50593
+      "velocity": 76431
     },
     {
       "app_id": "com.oakever.watersudoku",
@@ -1453,8 +1615,8 @@
       "platform": "Android",
       "name": "Water Sudoku",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZRDo3ShHbIeNsKgsHWzx_kTFopafgwdb1p2frWsWsNcOMXLmciAJFcDVtmoFUKQIPgw79fBgvospu4jrbuynmOzDFRtO0",
-      "installs": "500+",
-      "real_installs": 697,
+      "installs": "1,000+",
+      "real_installs": 1591,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphboa0xaGXmEFdKXf9Tvyl5drClaZvliqXbT8jslSykUy7l19AiZPByI0MmVaBATQEdzG8lfhqkmxjBaFX22DN_-3aUBuSI",
@@ -1480,7 +1642,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.oakever.watersudoku",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 649
+      "velocity": 1543
     },
     {
       "app_id": "io.madhook.globalobj",
@@ -1488,8 +1650,8 @@
       "platform": "Android",
       "name": "Battle Loop: Idle Defense",
       "icon": "https://play-lh.googleusercontent.com/kJPgu76QJ89hxyMeUp_Pq8Y13nk_fBAuBfn61m-PamlibQCL3RJ3Uy-Sj0AOmi73e6QLid1xPfcbqezHCJbtjQ",
-      "installs": "50+",
-      "real_installs": 99,
+      "installs": "100+",
+      "real_installs": 159,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/hjLe1-XC8A7bozOCxaAYGfm6HOlgkqrmAD-yu6F340mCRsQ4adMNAaiINA58ktfACpScR2G7PbNTOLN6_LDTxrI",
@@ -1507,7 +1669,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.madhook.globalobj",
       "backfill": true,
       "found_date": "2026-12-11",
-      "velocity": 1
+      "velocity": 61
     },
     {
       "app_id": "com.hitappsgames.railblast",
@@ -1542,7 +1704,7 @@
       "name": "Cat Landlord: Idle Sim Tycoon",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZNOTbJDyGrSRTbwcyEw-x9ujkTq94_zcDPWWVxtgTB7V5b2A6CNY6yXNx4hTs9MEBmLobL8orS7jmCAanUkVYmGXK3OSdx",
       "installs": "500+",
-      "real_installs": 525,
+      "real_installs": 533,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecpha-A2Biv5pX1hgWlQorRuAKLrqVD3bq00sFVHRBGkWp7eleqTvwcUOnRQ3rKAufyJIi2Ssh7XcAovqpwLPFiS7JJpIZfg",
@@ -1559,7 +1721,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.tycoon1.idle.cat.apt",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 523
+      "velocity": 531
     },
     {
       "app_id": "com.nep.tr.hybrid.catguard",
@@ -1568,7 +1730,7 @@
       "name": "Valley Rush : Castle Defense",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYAuyL1bysIuuUy8cIDBDzPRpqrT9OM5WsnPp85U48UzJb-VwunvoUt_TxT-m6ZQrUQerZUS0f0HCAWTgZjMW_pVsMc22fh",
       "installs": "50+",
-      "real_installs": 69,
+      "real_installs": 83,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZAvdBgnQvlVednrGFQqfgvYQUVxwsW4FXncou0P5p-Rj1bkhmTZifPHSDmwSZ_0K5czNJDw6-NF7PNaeJhzJ-MYTUe6lX0",
@@ -1594,7 +1756,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.catguard",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 64
+      "velocity": 78
     },
     {
       "app_id": "com.nep.tr.hybrid.baseballclub",
@@ -1603,7 +1765,7 @@
       "name": "Idle Baseball GOAT",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYYIK9tyg4-rjQ63iySxtjXrdf2rumylnpHtP63p5EQoUx2KtndCK3LaOv1qGOl4xG1uOnVeO9IHGh551s5Z_xq0HcbXg",
       "installs": "100+",
-      "real_installs": 314,
+      "real_installs": 370,
       "genre": "Sports",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZgdj1I43S6l9DIvpPOw0ckrJ-KsRqxG9QnfNbk5uIqZF2KAaLK6lpMIKUyOnWQpANFzYAI78dR76VBpg1ol9Z9RBcZywg",
@@ -1629,7 +1791,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.baseballclub",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 242
+      "velocity": 298
     },
     {
       "app_id": "com.nep.tr.idle.mergepickaxe",
@@ -1638,7 +1800,7 @@
       "name": "Idle Pickaxe : Drop Auto Merge",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZHaeqY8LX9lfgAT-QAD94nvSKsQDgUO9nodSTRerIs78cOqk0RFgOXPigNTPP-xkv_nexX5SRCyVeD-AjyydgYycFhw-Lu",
       "installs": "100+",
-      "real_installs": 197,
+      "real_installs": 203,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecpha4vXYWpYjE8zxCOHpjo662VrHpeh5O_0TMiwzoXbKRBH85N4D5I6SF4ONpziU4PGu-jV9c4PWw-mHp3Q2ccEGryzW-vA",
@@ -1664,7 +1826,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.idle.mergepickaxe",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 166
+      "velocity": 172
     },
     {
       "app_id": "com.nep.tr.defense.wallkeeper",
@@ -1673,7 +1835,7 @@
       "name": "Beaver Squad : Idle Defense",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZzW9GkC2dwDyYCpdWluqmJhPUw4a8bMV8n4NhbVFRf-62cN9PS4191Lyd2ra4xDrujrS_SELNl7Id4oTV2ZoPpvdP9ye02",
       "installs": "100+",
-      "real_installs": 114,
+      "real_installs": 126,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphalXL1dlFIGrFlKsyO3qudcEq1NHfqLtIns0kDuYaDCaNi6wN9r8y4l3i2dV86XPxOxqa3gJssF7BZM-uoGqNtFdJNUvDA",
@@ -1699,7 +1861,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.defense.wallkeeper",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 75
+      "velocity": 87
     },
     {
       "app_id": "com.nep.tr.idle.aquarium",
@@ -1708,7 +1870,7 @@
       "name": "Idle Merge Aquarium",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazgN9HQEzt5H018ZUdY2ldgvhYVq0nOLRvoeIUgQ_8utXfdNeHXS4mnYdcKh-jUQC1f1IXzzp-FLV-PTC-1fnmLHyYBG4",
       "installs": "100+",
-      "real_installs": 306,
+      "real_installs": 310,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ8k7dfMSalVf2rj4uhADXpJu9tsWGwSDUp8lvW9garrUBv0DhnplVsm7vfytc1oeez8m_U5y3NFXMuCfjpU2-0a2zGHG0",
@@ -1734,7 +1896,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.idle.aquarium",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 184
+      "velocity": 188
     },
     {
       "app_id": "com.nep.tr.idle.orbslayer",
@@ -1778,7 +1940,7 @@
       "name": "Chomp Chomp",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphapWkm101k11PszA7K1cRitwQvBl9p5gO4RXskchIRpwfcCfs4_0VL_RQzMYfSymYuzTZB_NgbyaGwR4rGrRWg1xCFrIMcy",
       "installs": "100+",
-      "real_installs": 266,
+      "real_installs": 275,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphY0XlIs_8Ez-CCbX-buNBG7U3GVl1yKzggL9wK-F-9sdmvsqu27ZgsyQJo7Isiuwq-BfQJ7dIkEXLd6QxMIml9NNiGid-c",
@@ -1804,7 +1966,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.chompchomp",
       "backfill": false,
       "found_date": "2026-12-11",
-      "velocity": 263
+      "velocity": 272
     },
     {
       "app_id": "com.gimica.reels",
@@ -1882,7 +2044,7 @@
       "name": "Book Solitaire: Associations",
       "icon": "https://play-lh.googleusercontent.com/RnsPf6rrbqeF_P6QWfGsHxmfg-6QUjxlX1iaSBFt28zUX9B9JrVNyVlgDWC38SVyBQP_Zd3I7xMqPVs7ghRUYA",
       "installs": "50,000+",
-      "real_installs": 74789,
+      "real_installs": 76395,
       "genre": "Word",
       "shots": [
         "https://play-lh.googleusercontent.com/DHeFxlsdVPEI0tl_nmxWJX8D9IcpIDsxGybOxLeHW6CEEfAbphKtPlNPLE-8OD0tQDZIKlRP7P87sH-dvtPitA",
@@ -1903,12 +2065,12 @@
         "vn"
       ],
       "size": "Varies with device",
-      "iap_info": "$1.99 - $99.99 per item",
+      "iap_info": "$0.99 - $99.99 per item",
       "release_date": "2026-09-15",
       "url": "https://play.google.com/store/apps/details?id=com.thrivegames.hungryshelves",
       "backfill": true,
       "found_date": "2026-12-11",
-      "velocity": 12450
+      "velocity": 14056
     },
     {
       "app_id": "6827449894",
@@ -1947,7 +2109,7 @@
       "platform": "iOS",
       "name": "ShikaBlocks: Puzzle Game",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/2e/24/ab2e24e3-8fb4-f77e-cea8-7b368b8686b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 0,
+      "ratings": 1,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/09/c1/1309c18b-6126-9a3c-8510-676f19915d3f/1206_U00d72622_1.png/320x480bb.jpg",
@@ -2035,7 +2197,7 @@
       "platform": "iOS",
       "name": "Otter Out",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/70/6d/da706dfa-370b-3944-5b22-d222a360f95e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 22,
+      "ratings": 26,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/c5/b3/22c5b356-d0d7-4903-57c3-e520c065d4f3/1.png/320x480bb.jpg",
@@ -2068,7 +2230,7 @@
       "platform": "iOS",
       "name": "Sifty Sands: No Timer",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/34/d4/8134d4cd-5ca5-5652-4c86-7ab6595e300c/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.jpg",
-      "ratings": 169,
+      "ratings": 178,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/5f/73/c45f7360-4936-c0e0-1229-1839779a0d1a/001_SFS_iOS_Booster_Effects_Screenshots_EN_1179x2556_1.png/320x480bb.jpg",
@@ -2101,7 +2263,7 @@
       "platform": "iOS",
       "name": "Book Solitaire Associations",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/08/d3/5608d3e2-90d7-026e-cdf7-754a87eb2e38/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.jpg",
-      "ratings": 189,
+      "ratings": 194,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/b0/3c/8eb03cb1-c568-18a8-a250-9549e87bba7a/BookSolitaire_iPhone65_007.png/320x480bb.jpg",
@@ -2221,7 +2383,7 @@
       "name": "Mahjong Puzzle - Sorting Games",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZo5x2STVCsDo2NBqHx_4GzaMsQw7NAE2hqp3HeKoNwtCWIRfcEORkhwn0iU7CX1h1NH6PSmuECBxt7KLzADi7_nOqfFbue",
       "installs": "10,000+",
-      "real_installs": 10660,
+      "real_installs": 12860,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYjfZqZGBbgcv3oybc9f1u-R9BM4pyWCj0QUfcrROlbXHrMEqAPU8iw5alZ9q1ZVgZI8g0Up-ENpqIlasVLJ-WIGohSlSc",
@@ -2247,7 +2409,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.gurupuzzle.mahjong.sorting.games",
       "backfill": true,
       "found_date": "2026-12-09",
-      "velocity": 9534
+      "velocity": 11734
     },
     {
       "app_id": "com.nep.tr.hybrid.forgeclash",
@@ -2291,7 +2453,7 @@
       "name": "Idle Axolotl Gunner",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbzyLsWYuPWbGyEIcUqRzcmKCjBJL-6glw1pNIVsSvr-D4dLhN49GeBoUxmIMN0h9VH-0mL_NJIYCB0iZMMg_KYaxCz8Lhr",
       "installs": "100+",
-      "real_installs": 218,
+      "real_installs": 223,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphalKI_g0QcxZH-tiboJTTLbRpTecjKg5UmQmHaAZXfVoc7RqiXKYp4aY6HC4S-qalQj4GmTmzi6fBg58Y52CXphYQ9tw4o",
@@ -2317,7 +2479,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.tycoon4.idle.axolotl",
       "backfill": false,
       "found_date": "2026-12-09",
-      "velocity": 193
+      "velocity": 198
     },
     {
       "app_id": "com.nep.tr.hybrid.spincolor",
@@ -2326,7 +2488,7 @@
       "name": "Spin Color Battle: Paint Arena",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZETDNSOqkWMm1npBgd4VTglrw8CBoovztZg5-8n8Iw5u_uZpgF5TFlGhngjQL7DXxl2mOTFS4cWbwT3KbUIMCbu22Du-E",
       "installs": "50+",
-      "real_installs": 76,
+      "real_installs": 80,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphak3k5JQjb53-t5r4u7RfrTWiqJV7UzwEb3RA5ZEeZpk1MxlX3iYyhanX3Fw7b1p9Vse9tduoSanUxR0A5JRGWMjPImCOY",
@@ -2352,7 +2514,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.spincolor",
       "backfill": false,
       "found_date": "2026-12-09",
-      "velocity": 45
+      "velocity": 49
     },
     {
       "app_id": "6788638134",
@@ -2360,7 +2522,7 @@
       "platform": "iOS",
       "name": "Block Reveal!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/a3/3d/f2a33d96-8ad8-da1c-ba04-5330a60e4ca0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 855,
+      "ratings": 886,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/ab/e4/36abe407-4d3c-4692-5c47-52af63001a9d/Artboard_1.png/320x480bb.jpg",
@@ -2393,7 +2555,7 @@
       "platform": "iOS",
       "name": "Pixel Divers",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/f0/36/f8f03647-da56-29b2-6210-e306bfcc2400/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 10,
+      "ratings": 13,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/56/7f/d1567fc5-6325-44f6-ed73-050a23cf2278/image__U00282_U0029.jpg/320x480bb.jpg",
@@ -2429,8 +2591,16 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/d7/c7/c8d7c717-41fc-d83f-d3a5-d8c9a0358fb2/1206x2622_EN-US_4.png/320x480bb.jpg"
       ],
       "regions": [
+        "au",
+        "br",
+        "ca",
         "gb",
-        "us"
+        "id",
+        "mx",
+        "ph",
+        "tr",
+        "us",
+        "vn"
       ],
       "size": "254.2 MB",
       "iap_info": "Unknown",
@@ -2479,7 +2649,7 @@
       "name": "Say Games",
       "icon": "https://play-lh.googleusercontent.com/LwPQ3XoFpjMU4URY5ZSDaILWqsWMqM07tP3yfRch5-xxUNOd5ewYOF5JFKCaW28nvmmTpxGc6uQdTdN1-3Nx",
       "installs": "10,000+",
-      "real_installs": 44300,
+      "real_installs": 47628,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/yRuSoRAOUV67j8gnfLeRHqn3V9jbziQjatDeEtaXQAkya7V2Jbp-yokJIaLfx1KgNqlmu6jp2W67RNOguMD6gCA",
@@ -2497,7 +2667,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.say.games",
       "backfill": true,
       "found_date": "2026-12-08",
-      "velocity": 17291
+      "velocity": 20619
     },
     {
       "app_id": "com.hitappsgames.uc3d",
@@ -2567,7 +2737,7 @@
       "platform": "iOS",
       "name": "Pachinko RPG - Tower Defense",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/1b/52/d81b52e0-8b9b-4547-0679-e9ec549b7bf1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 87,
+      "ratings": 127,
       "genre": "Action",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/8c/50/4c8c50d1-3e5d-82cc-499a-68fe84176266/01-swipe-to-aim.png/320x480bb.jpg",
@@ -2600,7 +2770,7 @@
       "platform": "iOS",
       "name": "Ratfall — Plague Survival",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/a8/dd/b0a8dde8-1e46-664a-e0c3-7f44085b1f7f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 261,
+      "ratings": 292,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/24/98/eb24986d-bf84-b681-7516-b27e48f326f4/1206x2622_Screen_RTF_01.png/320x480bb.jpg",
@@ -2609,8 +2779,16 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/e2/a5/90e2a573-0e09-5285-4baa-21104aa13bf2/1206x2622_Screen_RTF_04.png/320x480bb.jpg"
       ],
       "regions": [
+        "au",
         "br",
-        "us"
+        "ca",
+        "gb",
+        "id",
+        "mx",
+        "ph",
+        "tr",
+        "us",
+        "vn"
       ],
       "size": "286.6 MB",
       "iap_info": "Unknown",
@@ -2683,7 +2861,7 @@
       "name": "Hug Away : Color Pair Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTOZSizGIk_SdXEhAB1ldyV78MXYzMpyL6jRKuFZBH3mTvttmoG4nYtB6aotyifS5j3eapg1ODlAXm57q1dsQsN_E2_Tgv",
       "installs": "500+",
-      "real_installs": 744,
+      "real_installs": 745,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ9mORdd-W-e4BCirb41O51n88Zp3-LEsneBR9RMZsC8yk0v0_uONxAhJg-gxcbqWjf7bXZksSwt8S2uZqdLM0saMuFs4Q",
@@ -2709,7 +2887,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.findafriend",
       "backfill": false,
       "found_date": "2026-12-07",
-      "velocity": 675
+      "velocity": 676
     },
     {
       "app_id": "com.nep.tr.hybrid.notedefense",
@@ -2881,7 +3059,7 @@
       "platform": "iOS",
       "name": "Hidden Match City: Find It All",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/13/53/eb135397-267d-0838-4b61-202a5bb7559c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 79,
+      "ratings": 85,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/b5/25/10b52540-6bca-b9dd-dc06-3bc6f49a854c/1242x2688_Screen_HMC_01.png/320x480bb.jpg",
@@ -2906,7 +3084,7 @@
       "platform": "iOS",
       "name": "Word Shuffle - Tile Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fe/ce/1bfecee1-39c1-8f5c-40f4-dfef073a0dda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 136,
+      "ratings": 177,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/0f/22/c40f22fa-fa5e-54e7-e919-9b491ad858f9/01-find-the-words.png/320x480bb.jpg",
@@ -2964,7 +3142,7 @@
       "platform": "iOS",
       "name": "Rope Sort！",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/f0/0d/89f00d13-28d7-70eb-3acc-9a28fee27cd7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 1631,
+      "ratings": 1912,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/10/a7/ae10a77f-152d-9a31-7ed0-278ce0ee3850/2.png/320x480bb.jpg",
@@ -3134,7 +3312,7 @@
       "name": "Vora Flow - Snake Pixel Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZPbzEKBjFGYnRlV7tnMD5v-cExrSTGPWvb5btXz5KNgL79xQ4i2Jei6jr43yA8RVLWb1Ck6-Sx2KcwS28wBaEA5m8ZRdbr",
       "installs": "500+",
-      "real_installs": 587,
+      "real_installs": 822,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbYjfeTUZPVlycNGrrllVFPbXmTPSd7GcisZXyOjY_JkGB9OsgTnXIJFLr5AolsndnljhzwPgg2mBxl1kAkOF0w89hbaMM",
@@ -3159,7 +3337,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lhhpub.vora.flow",
       "backfill": false,
       "found_date": "2026-12-05",
-      "velocity": 400
+      "velocity": 635
     },
     {
       "app_id": "com.playstrom.shikblock",
@@ -3194,7 +3372,7 @@
       "name": "Triple Match Island",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaqY7YKWQaE9gFWXYd61DLDc004FATFLcC3zyTeRCaojb_smUNkOm6zssJEcViaqJUDmDMFJEpS86COEOVsFE_rPoWJ8w",
       "installs": "5,000+",
-      "real_installs": 9323,
+      "real_installs": 9446,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphattAacsqAlI4eZxaUUet_2y6O4Jx_L31LLwLEmn7puyjQMRrWCo6dyau8E2FtZEDhEf5VDBmjtyjhEIyy6hYT-91-2RAQ",
@@ -3219,7 +3397,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.tilepop",
       "backfill": true,
       "found_date": "2026-12-05",
-      "velocity": 7989
+      "velocity": 8112
     },
     {
       "app_id": "com.easybrain.hexa.number.puzzle",
@@ -3280,7 +3458,7 @@
       "name": "Tidy Room: Find & Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY_SiVMHKWhJ_elJqYYvHQU6E0JPd2kZUSgBHS4wexj9hfW4ex5QhfFleUR2FZaL9vWqyVO50gUP6IPIN2bsmHlYjHCm08",
       "installs": "10,000+",
-      "real_installs": 10368,
+      "real_installs": 16461,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZ00S8CTnkNu5O-z47999WJDy9uIfu6IwnljgBdSp-QSZBh8LPfFlnDd4YD8rf_nmRHj7AwhVFmrFzh6h-7W0Q0AxZmmY8",
@@ -3306,7 +3484,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.gurupuzzle.tidy.room.sort.find",
       "backfill": true,
       "found_date": "2026-12-05",
-      "velocity": 10226
+      "velocity": 16319
     },
     {
       "app_id": "com.NewFolderGames.IAmCatVacation",
@@ -3383,7 +3561,7 @@
       "platform": "iOS",
       "name": "Boom Busters: Island Battles",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/c1/8c/cec18c8d-d605-c401-4122-73d9594675ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 133,
+      "ratings": 148,
       "genre": "Action",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/ee/64/fbee649a-835f-0ccf-20c4-bb0a4662427b/iPhone_005.png/320x480bb.jpg",
@@ -3408,7 +3586,7 @@
       "platform": "iOS",
       "name": "Detonate It - Destroy Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e4/08/48e40893-efe5-9fc5-074a-aa88b356b329/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 492,
+      "ratings": 532,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/a7/c6/37a7c6a4-bac0-f9d2-84be-a3aa7b4277b5/1.png/320x480bb.jpg",
@@ -3441,7 +3619,7 @@
       "platform": "iOS",
       "name": "Block Shift: Tap Out Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/5a/9a/615a9a41-78c1-7002-e31f-2a43d2c77925/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "ratings": 8,
+      "ratings": 13,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/02/c9/9f02c917-233c-314a-0d10-e1f9174e1ffc/tap-to-move-banner-yellow-block-material-gradient2-same-type-aligned-boosters-matched-frames-iphone-1320x2868.png/320x480bb.jpg",
@@ -3473,7 +3651,7 @@
       "platform": "iOS",
       "name": "Amaze Ring - Rotate Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/5e/98/e55e9845-7ff7-e7bc-37c4-2c78d0f510d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 101,
+      "ratings": 118,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/83/0e/3c830e31-ef46-b70c-ec62-d3f29b81a0bb/1_1179x2556.png/320x480bb.jpg",
@@ -3506,7 +3684,7 @@
       "platform": "iOS",
       "name": "Pop Fest",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/17/9f/df179f32-2914-23b1-27cb-96b99d16a1f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 19,
+      "ratings": 20,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/ed/a8/32eda808-cf5e-3d81-7beb-11e65c0e25a7/001_PFT_iOS_Initial_Screenshots_1242x2688_1.jpg/320x480bb.jpg",
@@ -3595,7 +3773,7 @@
       "name": "Farm Defense: Wolf Siege",
       "icon": "https://play-lh.googleusercontent.com/RmNht87Yf0sVzKx-dSU5yxZXfhOoVFH-sZnk8MnwVaMIzyCjckYmIgo40320fPJ3vmsbNmrW9rorbBWBU0vQeA",
       "installs": "5,000+",
-      "real_installs": 5833,
+      "real_installs": 6237,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYXF8dK3yyUYqaHyST64fK1Fy3SKuLWwXYxxqzpNIiVSE-dJa-8gs3JYhBL0MAr16pDxU2YvhtzXkeeGWpnBQk7F6bjSTA",
@@ -3621,7 +3799,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.zm.fdef",
       "backfill": true,
       "found_date": "2026-12-04",
-      "velocity": 4833
+      "velocity": 5237
     },
     {
       "app_id": "com.mf.cheese",
@@ -3629,8 +3807,8 @@
       "platform": "Android",
       "name": "Harvest Valley : Merge & Farm",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbV7iIFvNL6UWQWm0gxMe26nmyaMKDQINUZez0LGfwh6Wk1gs69blAIjRZ0X9mvCbAuo2BqaQL0H08eG-FhsOA0MTgMGLg",
-      "installs": "1,000+",
-      "real_installs": 4535,
+      "installs": "5,000+",
+      "real_installs": 5683,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYNpS1RLNpNncCDsESSpi6KofRxS7T8woNDlcjxwyvfC9kmZdYR0DFx-1U5j1DqWtEshhIHmh8cjixsN5sEvXkIX8KZ8MU",
@@ -3649,7 +3827,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.mf.cheese",
       "backfill": true,
       "found_date": "2026-12-04",
-      "velocity": 4441
+      "velocity": 5589
     },
     {
       "app_id": "jp.co.goodroid.hyper.puzzle.stacktoorder",
@@ -3710,7 +3888,7 @@
       "name": "Drill Drop",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYByD3VIfio3nGWQ8WEmpD-GmqEz399FL8Kuhjlq4Mk9_Bl9PI9WLxNnuBq69a_dCtjKr-H2-FlTa9Xqm_cfAXWrW4Jk0sq",
       "installs": "500+",
-      "real_installs": 742,
+      "real_installs": 745,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphb32NyYiBt1EVFBtQYi8TNskgv8V3LV-gNfQxIwbuLeABMd6giSOJJchD_45oG5GlbPJWD_vTMFsvVGmKgiXsDk0lrhBnXX",
@@ -3736,7 +3914,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.drilldrop",
       "backfill": false,
       "found_date": "2026-12-04",
-      "velocity": 593
+      "velocity": 596
     },
     {
       "app_id": "com.nep.tr.hybrid.luckyveggie",
@@ -3780,7 +3958,7 @@
       "name": "Spin & Ride : Bus Jam Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbhxibiBIYmQvCVtu7r0-waF-isQBcH_KruayYvqA8fXCEZ7oQy0jdKBjeHTNgR-e9w5mioX1f0dTsJrusDf2SQnjSwJw",
       "installs": "500+",
-      "real_installs": 582,
+      "real_installs": 583,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYBjHH4rgcPasjAYqU4ztgOG59lUJLSIymS5F5iPZqvoemf8vBwFCzFonWFRbImDhmAqLjm2IRcRCd6eh-h9ssyz5-TFDQ",
@@ -3806,7 +3984,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.spinnride",
       "backfill": false,
       "found_date": "2026-12-04",
-      "velocity": 10
+      "velocity": 11
     },
     {
       "app_id": "com.nep.tr.hybrid.armycraft",
@@ -3815,7 +3993,7 @@
       "name": "Army Craft",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZS5iDdZX5cyRruGXDCi3UcEPNddnc9I4Zg6Eoz_5ILI-qsqxPSNgWJFA3UyJsh4eES6VAQ8KrR49K_B98AM-0bD2Bwcg",
       "installs": "100+",
-      "real_installs": 123,
+      "real_installs": 128,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphb9p5G2glWmfmDdihJ4rstvPF6oPBPMePk-wZ5zK5H4IZInYCUKHuLpsZ8qVX-rZeK6D0MhAeu3JDknwxI_ADFVktlONg",
@@ -3841,7 +4019,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.armycraft",
       "backfill": false,
       "found_date": "2026-12-04",
-      "velocity": 9
+      "velocity": 14
     },
     {
       "app_id": "com.nep.tr.idle.trucktown",
@@ -3884,7 +4062,7 @@
       "platform": "iOS",
       "name": "Cozy Sort: Tidy Room",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/45/51/ac4551a7-8575-b84e-fd3c-106194f0a5a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 341,
+      "ratings": 376,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/6a/bd/f46abde0-c509-cfa7-5033-df08542bd8a4/ss3.png/320x480bb.jpg",
@@ -3980,7 +4158,7 @@
       "platform": "iOS",
       "name": "Sand Out - Drop Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/cf/24/66cf241b-e803-4c6b-e541-d8e698ae244c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "ratings": 90,
+      "ratings": 94,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/1e/c9/cb1ec9cd-c887-e7c9-009b-b666c6a9062a/01-robot.png/320x480bb.jpg",
@@ -4344,7 +4522,7 @@
       "platform": "iOS",
       "name": "Fish Tidy",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/35/91/c335914f-e4bb-e6d0-9968-d321ab4db9d6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 54,
+      "ratings": 126,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/d8/9b/0ed89bf2-5513-a009-38d8-27030dc307e4/01.png/320x480bb.jpg",
@@ -4477,7 +4655,7 @@
       "name": "Unwind Cube – Arrow Puzzle 3D",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZz6W76fnY-umKXMxwOjPikfZfOYFxGnes7jIXzdZZmN72lV6lhL7GzQJzigeqYhWKj6z5XCroEYFWjTREazDQ-vQBenVY",
       "installs": "1,000+",
-      "real_installs": 1509,
+      "real_installs": 1942,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphaulhqXXwibNgsXsvMtKcsVjm_80jjQfa37s_I2kTHNxjBwyFMJrd_A-ZgHItxW_V2qOHfXldkHF3H3-va0beD1ZYfc8xM",
@@ -4503,7 +4681,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lhhpub.unwind.cube.arrow",
       "backfill": false,
       "found_date": "2026-12-02",
-      "velocity": 1473
+      "velocity": 1906
     },
     {
       "app_id": "com.whitesharx.vela",
@@ -4604,8 +4782,8 @@
       "platform": "Android",
       "name": "Revenge Coast: Merge & Story",
       "icon": "https://play-lh.googleusercontent.com/pm0GDs9DlxgUH0src5wxZnzL3VSIPfRWbMidgPi1xZ0tNsWud9tt1qOWXdWuxi3jciuVWGAGLfTr9T-AplxdrQ",
-      "installs": "10,000+",
-      "real_installs": 36857,
+      "installs": "50,000+",
+      "real_installs": 50948,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/M1urKC67O6HDPeTRofN08BFU7PxUUqRxohPqyiqXrfNKmoav79huWg1uznQ60ZXdDe9iiYO8jalgGuoEi5M",
@@ -4631,7 +4809,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tcrmerge.global",
       "backfill": false,
       "found_date": "2026-12-02",
-      "velocity": 26410
+      "velocity": 40501
     },
     {
       "app_id": "com.lostmanor.global",
@@ -4809,8 +4987,8 @@
       "platform": "Android",
       "name": "Sandy Scoop",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYqqV86t5r97V_xTz-iNhw6ygilMkAD6Y4yAeiI1i5FqHdneHpVPIIbXTCRgWQMw_Ngcrejp9L6d39jaylopwiNPX3H4dI",
-      "installs": "5,000+",
-      "real_installs": 5051,
+      "installs": "10,000+",
+      "real_installs": 10490,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYrIVr759uHsDi6s71sIgec2TF40XSN5oIZ06zSI1RKMfOv8oJ2PPwZymCTyUNJvK66ffT9aqOKnJnF3JMGgdpsb1axBZY",
@@ -4836,7 +5014,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sand.gp.game",
       "backfill": false,
       "found_date": "2026-12-02",
-      "velocity": 5025
+      "velocity": 10464
     },
     {
       "app_id": "com.fc.electronic.repair.shop.simulator",
@@ -4845,7 +5023,7 @@
       "name": "Cozy Repair",
       "icon": "https://play-lh.googleusercontent.com/2gQvTkOPfCINt7Cd9z-HCehT5qjAmQMtMxrKamWuVg3Ls0hcZ2sg8yCf1V7Mz1uEM78XOHhVC85CELg4rpOiCA",
       "installs": "1,000,000+",
-      "real_installs": 2681958,
+      "real_installs": 2925882,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphYEhvaoBwkvU0D60XgJsTeFm6Z5YEwlylKEZdmS8klAf55Xyu27m5Mlphg0pTvrX0BME_GQJ2v4ur5_LaQqf6pqZXXTP9QN",
@@ -4871,7 +5049,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
       "backfill": false,
       "found_date": "2026-11-30",
-      "velocity": 854119
+      "velocity": 1098043
     },
     {
       "app_id": "com.hitappsgames.dmc",
@@ -4880,7 +5058,7 @@
       "name": "Dream Merge Cards",
       "icon": "https://play-lh.googleusercontent.com/NT1VmyZpLghCHnr_7I_6-WXyJOPkc8EJxlb_GvfyWmpHYeSUDCsmqzdfuuxW1XiLsEwOgE6OHfhkGzWnV5dCSA",
       "installs": "5,000+",
-      "real_installs": 5904,
+      "real_installs": 6308,
       "genre": "Word",
       "shots": [
         "https://play-lh.googleusercontent.com/3q3BcO4513IOFORNDgN8kPZq7FjkqovigODDeTpEAZWk_xlUrKYX-ATjCvVs2GLaI_8KYwtpjELIUP8Vl_Ecpw",
@@ -4890,9 +5068,15 @@
       ],
       "regions": [
         "au",
+        "br",
         "ca",
         "gb",
-        "us"
+        "id",
+        "mx",
+        "ph",
+        "tr",
+        "us",
+        "vn"
       ],
       "size": "Varies with device",
       "iap_info": "$0.99 - $99.99 per item",
@@ -4900,7 +5084,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hitappsgames.dmc",
       "backfill": false,
       "found_date": "2026-11-30",
-      "velocity": 3345
+      "velocity": 3749
     },
     {
       "app_id": "com.gurupuzzle.bus.riders",
@@ -4909,7 +5093,7 @@
       "name": "Bus Riders - Pixel Color Sort",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbJfhyM7sBelXd6K3jJGSKXCyAcu2gDhmosXI0MbjxW05b9iOELktLQbZ7NkB2i2QIjeg7IMa7n9zoTAVz9R43XqXaz4g",
       "installs": "5,000+",
-      "real_installs": 7007,
+      "real_installs": 7090,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZttaacxTl94b5pUsewB6--WT3t2MQHDhWtL2wUx6lCyPAPoVyUTOd1p2ThxNNQHKGj-z9V4ZTYSkuNizOgeijDM-ZEqQ",
@@ -4935,7 +5119,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.gurupuzzle.bus.riders",
       "backfill": true,
       "found_date": "2026-11-30",
-      "velocity": 682
+      "velocity": 765
     },
     {
       "app_id": "com.gimica.microdrama",
@@ -4943,8 +5127,8 @@
       "platform": "Android",
       "name": "BingeDrops",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb1KJprBB1Ql1V5gjlNA_YPo2vqtXLEkOxk-Q_4qWWKh0pT5pyjx6Ztn4owFxdXc1iN3YATux_UfTnJLzrhC22wb6XHlys",
-      "installs": "1,000+",
-      "real_installs": 3925,
+      "installs": "5,000+",
+      "real_installs": 5789,
       "genre": "Entertainment",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphaWp4cGog4TZ_cgQl7wTtAHouyAP_cgBTwzLL9mihILsr2-ljeT_k2h44O39w9OggDfLVXA3kBjgeGKoB7BCX0hgwAR4aU",
@@ -4969,7 +5153,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.gimica.microdrama",
       "backfill": false,
       "found_date": "2026-11-30",
-      "velocity": 1374
+      "velocity": 3238
     },
     {
       "app_id": "com.nebula.mahjonglite",
@@ -5011,7 +5195,7 @@
       "platform": "iOS",
       "name": "Cafescapes: Match & Story",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/c0/19/42c019d4-e5c7-8c8b-e1c8-4221734c926e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 122,
+      "ratings": 127,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/7b/e3/277be32e-d704-f1da-d227-4ea985969dfb/1179x2556_hs_aso_screenshot139_en_v1_p1_as.png/320x480bb.jpg",
@@ -5066,7 +5250,7 @@
       "platform": "iOS",
       "name": "Sand Gecko!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/53/e4/4753e4fc-2c86-ed86-7801-d5fc97eff082/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 0,
+      "ratings": 2,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/4f/89/774f89f5-c583-d4ca-97cd-da98c83c06f8/SG_003_store_1179_2556_en_1.jpg/320x480bb.jpg",
@@ -5239,7 +5423,7 @@
       "name": "Captain Meow : Bag Defense",
       "icon": "https://play-lh.googleusercontent.com/RZtLm3QH5JgipVQr06Ezw1vM7oUdBA03dfBzv1BVbPWo0P5KAWoTFbn3FcCA_I9CqYpdoyCfBLPKWv63wgRJIg",
       "installs": "500+",
-      "real_installs": 821,
+      "real_installs": 825,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/YpRMtWyV9nDRJgyuukbuhzqWeC86koLNouRpBbaoZum0DMv7yX6EpkMqZ9-EPgW6WULuZswok9tk8z9KaF49aA",
@@ -5265,7 +5449,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.captainmeow",
       "backfill": false,
       "found_date": "2026-11-27",
-      "velocity": 669
+      "velocity": 673
     },
     {
       "app_id": "com.nep.tr.hybrid.splashgarden",
@@ -5473,7 +5657,7 @@
       "name": "Skyscraper Simulator",
       "icon": "https://play-lh.googleusercontent.com/SL_-cfTla6PdtQL4AP1PQxBbkS5Xj3TY7IAdBiqkdJdHsQbyBkpGEu-RO5pD3bcYL3fx_B3sX26eo_KNzlzQdg",
       "installs": "100,000+",
-      "real_installs": 382814,
+      "real_installs": 415565,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/5A-p1HsDjoKNAd_80VUDD0nGs-d_aYcu6WjlTg7tu97i0Zbx4X-KpXSIWuEpf3xquAHEtnq7cPzNWPJOWs59Nw",
@@ -5499,7 +5683,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.alexb.skyscraper",
       "backfill": false,
       "found_date": "2026-11-26",
-      "velocity": 362084
+      "velocity": 394835
     },
     {
       "app_id": "com.easybrain.dice.merge.puzzle",
@@ -5534,7 +5718,7 @@
       "name": "TapTap Harvest! Idle Farm",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYplWiw46Vbgcw4JDqteqxjgkbBLWYDITTeJS5T4UEXm351_4xwUU9BieF_sDxfDq0A8pAIwQlwXyk4zH2KWcmMn8S4U80",
       "installs": "500+",
-      "real_installs": 511,
+      "real_installs": 548,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZyiEmWFp_8GJf7trQYilMsMnj7etL_AoQ5fPHoqdgamyzLiCeYOl15jNQwOe4T9rsHfZlFT1FkxmNEBcDPU4UTMfQYYjw",
@@ -5551,7 +5735,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.idle.tap.harvest",
       "backfill": false,
       "found_date": "2026-11-26",
-      "velocity": 249
+      "velocity": 286
     },
     {
       "app_id": "com.nep.tr.hybrid.luckycoin",
@@ -5594,8 +5778,8 @@
       "platform": "Android",
       "name": "Mine & Hire",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbPy4uYbqZFl_Uqrt70Ng6-X4TN5iNhih2yuXB-x2n4B0NE4b7J-yXR-SRXNHsP80n6kT27Gtbkvw2-_m_aspjwZBt15xMf",
-      "installs": "50+",
-      "real_installs": 98,
+      "installs": "100+",
+      "real_installs": 100,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbAMmzvVgA-gweJJOqoxU25tINOm2ai9JEgA_9SjpcWhg7i8ofUJZ7UcOTFXVp9tqHzeJA045kntd9TuYBY2hw-Gs-LBCon",
@@ -5621,7 +5805,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.blockarmy",
       "backfill": false,
       "found_date": "2026-11-26",
-      "velocity": 8
+      "velocity": 10
     },
     {
       "app_id": "6836779550",
@@ -5629,7 +5813,7 @@
       "platform": "iOS",
       "name": "Skyscraper Simulator",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/7a/5c/717a5c79-a729-f850-8fab-19f28b5acf55/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 499,
+      "ratings": 549,
       "genre": "Jogos",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a4/db/fca4dbdc-d8ad-40de-7e36-95927a188e38/01_tower_iphone63_en.png/320x480bb.jpg",
@@ -5694,7 +5878,7 @@
       "platform": "iOS",
       "name": "Scary Hot Dogs",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/30/d1/5730d151-71a6-39cd-9780-f099ebb71cbf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 1236,
+      "ratings": 1296,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/28/70/d028704f-41ad-46b5-ecf7-0193f4ef6d48/01.png/320x480bb.jpg",
@@ -5727,7 +5911,7 @@
       "platform": "iOS",
       "name": "Peek a Pup! Logic Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/5c/ff/945cff62-388a-c82b-61b0-3537c9eb0c7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 33,
+      "ratings": 35,
       "genre": "Board",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/b3/dd/94b3dd9b-c03d-e44e-cbcd-b925ba240907/1.jpg/320x480bb.jpg",
@@ -5761,7 +5945,7 @@
       "name": "Sandy Land: Bus Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/Mf0qvUXnU-kkNIS8rlqsFgICVbqG_JWAKXJ40V16sEfUfHGIwGmZ9KJL_59KZz-H40IfMirQJFPEJXxSm6JI",
       "installs": "1,000+",
-      "real_installs": 4332,
+      "real_installs": 4475,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/KGf2kr34ohodiuHXg2i5LeiyeLapBQxwYAXcGv5nFq3NnmQnwoQM4pxoiRySkhRA1muCgEiBCb6i7azcoq96KQ",
@@ -5787,7 +5971,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.abi.sandy.land",
       "backfill": true,
       "found_date": "2026-11-25",
-      "velocity": 1160
+      "velocity": 1303
     },
     {
       "app_id": "studio.craftplay.topics.connections.retro",
@@ -5796,7 +5980,7 @@
       "name": "TOPICS Connections Words",
       "icon": "https://play-lh.googleusercontent.com/fnz4QikJazLwfmZvVMk7LbcS7yNSYonhn_bpI7tVN9aOqZYKax_RVShhTtea-kcGAJ5SusSbFi6XGrmPxQjH6s8",
       "installs": "1,000+",
-      "real_installs": 4919,
+      "real_installs": 4928,
       "genre": "Word",
       "shots": [
         "https://play-lh.googleusercontent.com/vPsECN1P_os-c2wYGPXVfGoC0OsIzsd1Y5OSeer_M2s1GDZaTwUXO-968xmQ0yLGeBW2sRw0wsbzsm1qEfD_Gg",
@@ -5813,7 +5997,7 @@
       "url": "https://play.google.com/store/apps/details?id=studio.craftplay.topics.connections.retro",
       "backfill": false,
       "found_date": "2026-11-25",
-      "velocity": 53
+      "velocity": 62
     },
     {
       "app_id": "com.playstrom.keycap",
@@ -5822,7 +6006,7 @@
       "name": "My KeyCap — ASMR Clicker",
       "icon": "https://play-lh.googleusercontent.com/5lCMnDVbSAa3J46w9bLts9nC6vJJ0M8M_gTjFG5IWzRzKXbp0n2vkHws4BxOdMmPQT4jor8R00M6ilQ6bahldw",
       "installs": "1,000,000+",
-      "real_installs": 1301344,
+      "real_installs": 1342666,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/UyT8qHQ810-jrFBsM8Tk68li6vPNI-ctERPk5niGd-Pt9pjwVtE9hJ1iLNUOxDYwDqoGUoRyNj9PX8JuoMr2XpY",
@@ -5848,7 +6032,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.playstrom.keycap",
       "backfill": false,
       "found_date": "2026-11-25",
-      "velocity": 582770
+      "velocity": 624092
     },
     {
       "app_id": "com.hitappsgames.pixelfill",
@@ -5883,7 +6067,7 @@
       "name": "Cube Slice 3D: Cut Puzzle",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaRajlnnABmHk_n74bWBqV-QPxAjZ0PHgVG1YsheiNAUxcd2a-Pz6TOdSEev1Nk5PO4pwB36_gGhRvFhnKAeV8196AmCCn2",
       "installs": "1,000+",
-      "real_installs": 4130,
+      "real_installs": 4211,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphbfmG5iwCZAgO_f4jNNTdRIyeIVGoav_B5YCveBwlXuV1UWwZCL1ttqBLlegM8aiPxQdwDMUXtFQgrZp_XkPhA32eY8jVGS",
@@ -5909,7 +6093,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.cubesplit",
       "backfill": false,
       "found_date": "2026-11-25",
-      "velocity": 702
+      "velocity": 783
     },
     {
       "app_id": "com.nep.tr.tycoon.railwaytycoon",
@@ -5918,7 +6102,7 @@
       "name": "Railway Tycoon",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphapn5QJAG6Ay3FsyNeYnkufHTb-fazTv4YQqk_ByiQeAR7mn2U43KN03QohVQwcC56RhzAMBbCLPdpAmsBRXWi8a_9moHc",
       "installs": "100+",
-      "real_installs": 444,
+      "real_installs": 445,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/yKBCUdFjTSwOStdM7qB52Uj2uC5toFhzrENw2EFuzs4KPnozu7hUA8ODEkvXf9-vGt4Chmp92XhocQIMi1Ma",
@@ -5935,7 +6119,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.tycoon.railwaytycoon",
       "backfill": false,
       "found_date": "2026-11-25",
-      "velocity": 5
+      "velocity": 6
     },
     {
       "app_id": "com.nep.tr.hybrid.cg.dig",
@@ -5943,8 +6127,8 @@
       "platform": "Android",
       "name": "Idle DDDigger: RPG",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbhSf0q_isJF0CFDXM3ebklESQMC5l3W4WCo41KXVdMRUq0V3ckn82v-81kp4exDQqgJ-J_p14GouAco1BOOnbT3BPRLWc",
-      "installs": "1,000+",
-      "real_installs": 4765,
+      "installs": "5,000+",
+      "real_installs": 5033,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/pcsb/AEecphZreSYnvPXlX71FUT0mP-lnF7EWcHa71iDzB-75fRYj6LPCDrmXPLQm_exTezGPJnf1zINWze5Q-sQtT7d__1v_mD3jBCTK",
@@ -5970,7 +6154,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.cg.dig",
       "backfill": false,
       "found_date": "2026-11-25",
-      "velocity": 2618
+      "velocity": 2886
     },
     {
       "app_id": "6828776437",
@@ -6012,7 +6196,7 @@
       "name": "Missile Evolve-Evolution game",
       "icon": "https://play-lh.googleusercontent.com/QHHgf35-BKotHPbVcVBN2rxaOC2ASW_teJ_l9NCP10MeNkmlV82hi0jLn96UAO9R3Olt_W2b3Fx0nrL6VQvRxw",
       "installs": "1,000,000+",
-      "real_installs": 1758372,
+      "real_installs": 1816688,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/cSAW0wNc-PbE_ye7oM6tXBf2lesj8krXmnHJrtnKSWE3uVb8LhskyqzB418u8vbaV8X6Jyjwftgf1csFQ_-t",
@@ -6038,7 +6222,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.Konsordo.MissileEvolve",
       "backfill": true,
       "found_date": "2026-11-24",
-      "velocity": 753891
+      "velocity": 812207
     },
     {
       "app_id": "com.hexa.wars",
@@ -6107,7 +6291,7 @@
       "name": "Car Loop - Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/xGUdDhsY0qA-rbjrL1j3MQ1tdnHdEQzStto307w5TIFcY6vT3fmSi9bcQJUI7QYIy4_q9btXvpNZJ3GcVsCGyS0",
       "installs": "10,000+",
-      "real_installs": 11292,
+      "real_installs": 11306,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/8BCO_sY-AJBEwTouxO725bAmYFiD1hzkBvRGaFIV8RKj_voIB83KcIdMZDR9_wME4GeNHk30dT-39MbmPi3i",
@@ -6133,7 +6317,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.sortflow",
       "backfill": true,
       "found_date": "2026-11-24",
-      "velocity": 1871
+      "velocity": 1885
     },
     {
       "app_id": "com.nep.tr.tycoon3.idle.cat.miner",
@@ -6280,7 +6464,7 @@
       "platform": "iOS",
       "name": "UFO.io - Alien Invader",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/94/a7/2494a75f-4b11-7948-1de5-9d1a28b96220/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 115,
+      "ratings": 119,
       "genre": "Action",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/76/2e/d7762e65-266e-d60c-3a47-eab6102f6095/UFO_SS1_Iphone_6.9.jpg/320x480bb.jpg",
@@ -6373,7 +6557,7 @@
       "platform": "iOS",
       "name": "Rolling Together!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/16/e2/6116e267-6ecf-8e0a-51ae-1a3fba6908a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 1018,
+      "ratings": 1061,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/b5/d7/22b5d736-600a-d96c-01db-c6225af7e1f9/1.png/320x480bb.jpg",
@@ -6398,7 +6582,7 @@
       "platform": "iOS",
       "name": "Snowbound Adventure",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/bc/54/4bbc54df-bc65-af9a-79f2-ca509e083182/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 1081,
+      "ratings": 1129,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/9e/c6/4b9ec68c-3c55-ee4d-27b8-f61d6eac49b1/1179x2556_sa_aso_screenshot001_en_v1_p1_as.png/320x480bb.jpg",
@@ -6592,7 +6776,7 @@
       "platform": "iOS",
       "name": "Say Games",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/7b/a8/b07ba8a6-1202-c39a-480d-5f0f23c7b9a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "ratings": 228,
+      "ratings": 274,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/70/04/31700476-07ab-8ac0-1d42-3522da01db25/1206x2622_Screen-1.png/320x480bb.jpg",
@@ -6651,7 +6835,7 @@
       "name": "Cozy Sort: Tidy Room",
       "icon": "https://play-lh.googleusercontent.com/lYCUbMkpgx1G2_B67iHLEnpRpaSEtgcFaykK9HtdDG1uFa5xRh3C0KvnpA3hCIxE78E-IUMaUqg-Ui8FL4Oj5g",
       "installs": "10,000+",
-      "real_installs": 15740,
+      "real_installs": 16691,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/RloifUxVCYXVTUflPq8CAkgS-OuLMZyW4zP-lJAYUN-EV6Q-AkvSGxbWxLdW__c1yZc5Q_3mFOdKi-Uk_cH8DmY",
@@ -6677,7 +6861,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.abi.cozy.sort",
       "backfill": true,
       "found_date": "2026-11-19",
-      "velocity": 7465
+      "velocity": 8416
     },
     {
       "app_id": "and.lhhpub.fishy.loop",
@@ -6779,7 +6963,7 @@
       "platform": "iOS",
       "name": "Tank Busters: Cannon Battle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/2a/6f/042a6fa1-9f6a-2640-bf3f-ce91b71f83ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 21675,
+      "ratings": 22111,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/6b/63/786b632d-5cf3-91ec-c79a-0da4488aa6a3/1242x2208_Screen_TNB_01.png/392x696bb.png",
@@ -6846,7 +7030,7 @@
       "name": "Tilegory Jam",
       "icon": "https://play-lh.googleusercontent.com/9lZ056r22tTdvUWjMYpv0cPAgzD69UeVhxZ_jujg6UePJnNdCsc_40iRjB2TUjLc0Kgkm4HlEnnZjdrrIU4_",
       "installs": "5,000+",
-      "real_installs": 6487,
+      "real_installs": 6670,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/AoR2nuT6dOcDOOw0-rHye48fCkA4_Bf_HK0VLDdq3q6fotq2mO4bXUI6tJxtMrjuVTxHu4MYRQlkkT2IMZFqkQ",
@@ -6872,7 +7056,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ig.tile.category.jam",
       "backfill": false,
       "found_date": "2026-11-18",
-      "velocity": 3305
+      "velocity": 3488
     },
     {
       "app_id": "com.hitappsgames.jigsawjam",
@@ -6881,7 +7065,7 @@
       "name": "Jigsaw Jam Block",
       "icon": "https://play-lh.googleusercontent.com/7zZfGJub1dgn9CzfsUwzNjJGqTPj6N9nAAUpqLavIdZ7uNyAkbkpEFTeEgtW6oY5KGpSSwQMJyw1-X461w3qCA",
       "installs": "1,000+",
-      "real_installs": 3550,
+      "real_installs": 3714,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/Hl1ytnGbvYaXrC9Kz9Yl3VpxTFBx8Rb53VK7pD68Z3mWklZ2D1-Vs3Q4dPLqwStGiHR1WT71xuT8Pf9yMoQAnw",
@@ -6901,7 +7085,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hitappsgames.jigsawjam",
       "backfill": false,
       "found_date": "2026-11-18",
-      "velocity": 1099
+      "velocity": 1263
     },
     {
       "app_id": "com.nep.tr.idle.cat.boxer",
@@ -6910,7 +7094,7 @@
       "name": "Cat Boxer: Idle RPG",
       "icon": "https://play-lh.googleusercontent.com/n0iCCR_ICQLBbrnXckr5BzqyMQqC03OVUxSxM8RwlEn69OBrLoYPXTEmKD0SYN2hpsEPY27C456zOCbvXQwiGA",
       "installs": "1,000+",
-      "real_installs": 2271,
+      "real_installs": 2407,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/DYWMy6q3YBS3OGua6tXWo3yFZegxU5gItZgbIFjwaEDJx6EQUSlM13d0sL-OLWlx0uQ3XoOWBOZjCVw1Sk1v",
@@ -6936,7 +7120,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.idle.cat.boxer",
       "backfill": false,
       "found_date": "2026-11-18",
-      "velocity": 1404
+      "velocity": 1540
     },
     {
       "app_id": "com.nep.tr.idle.punchmerge",
@@ -6945,7 +7129,7 @@
       "name": "Knuckle Up: Idle Merge & Punch",
       "icon": "https://play-lh.googleusercontent.com/qVaaLFusKmR6oSKbQ8KUqZicgkQLCuQZI59E-yKOzvGbigsSWSChIbbIy2s96CN6oEQabcAPhLrvPyXBIGio",
       "installs": "100+",
-      "real_installs": 258,
+      "real_installs": 260,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/ys-5ubW4lj57qeBH-G9WHmTmQ-m1Bbt17CZSXqDVnLWENOkpVc1tLZW-ELUhsFdHBjEE4V6oqs-Je8QoVFZ1",
@@ -6971,7 +7155,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.idle.punchmerge",
       "backfill": false,
       "found_date": "2026-11-18",
-      "velocity": 17
+      "velocity": 19
     },
     {
       "app_id": "com.actionfit.cat.sushi.aos",
@@ -7030,7 +7214,7 @@
       "name": "Word Rotate: Association Game",
       "icon": "https://play-lh.googleusercontent.com/HJdCjj29iFvaAxE9heP3Is_ubQE-KndHxGVDyIeX5fiBSu2eNZ2cbHpRohl3_gUy8IWjpQ-4xLZ4rsActzGy",
       "installs": "1,000+",
-      "real_installs": 2585,
+      "real_installs": 2589,
       "genre": "Word",
       "shots": [
         "https://play-lh.googleusercontent.com/IAqK8pfhCObCAb0C_QhmuUB4WYSk9Ymp22hgZnqeaUnzdD97q8m4etDRwTl_PlGU3_Sxwlp7YL7NDUiLhb6Gq9g",
@@ -7055,7 +7239,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lhhpub.word.rotate",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 414
+      "velocity": 418
     },
     {
       "app_id": "com.hitappsgames.wordshift",
@@ -7620,7 +7804,7 @@
       "name": "Rumble Beavers",
       "icon": "https://play-lh.googleusercontent.com/HR8TvD88u57amhtsGF8R-QUZEIN4xoV9BftZZueVBXgY2CsW7FMJqYCquu-Cl3lfXWlia_wGcrTAWTAcexXX4Q",
       "installs": "100,000+",
-      "real_installs": 309516,
+      "real_installs": 313531,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/NIxQ4XOzF0Io1bxXbACsMueYwDB8x53WUWEaugof9N06LQjcuAXp5JaSd9gJLjXd-UEDNB3zuo7kllxatbbZeuA",
@@ -7646,7 +7830,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.cg.rock",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 28423
+      "velocity": 32438
     },
     {
       "app_id": "com.nep.tr.tycoon1.idle.farm",
@@ -7655,7 +7839,7 @@
       "name": "Mystery Farm: Idle Tycoon Game",
       "icon": "https://play-lh.googleusercontent.com/2VtcCzSGSFAARXnFKnKVsWAL6CyoHViQ53b5XDLIX3XsVqhVmHaOE_vXOJ08zohyvd7fYF0MogXUWNgx6NMm2Ns",
       "installs": "100,000+",
-      "real_installs": 198842,
+      "real_installs": 199670,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/EGNxckzFJUlhV1ZMvsIg_m_JKWGezf6wf6S4FqoJJel3Q1OhZLQmeV9tJNj_8UHaD5FipUG2LUWB2BfcvX4AZC0",
@@ -7681,7 +7865,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.tycoon1.idle.farm",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 5622
+      "velocity": 6450
     },
     {
       "app_id": "com.banpofri.catpackheroes",
@@ -7690,7 +7874,7 @@
       "name": "Cat Pack Heroes",
       "icon": "https://play-lh.googleusercontent.com/4ORXOo0qN56AQ-xgKxYj241rUIqpow_OG511xnMYdw-UZvwauDpLWOscR9xy__JTuW0VFfwZTSFeYhQRHr1IiqU",
       "installs": "100,000+",
-      "real_installs": 121241,
+      "real_installs": 122637,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/ZCMeqC82fQCmj3-bco_FODW1OWU0GpUTy7sNCcDFCV34pYvgE4nrnJZ8tWgHZHtc9sgWrS5jOPr7sgbPmJGMJQ",
@@ -7716,7 +7900,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.banpofri.catpackheroes",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 11536
+      "velocity": 12932
     },
     {
       "app_id": "com.nep.tr.puzzle.fruitsort",
@@ -7760,7 +7944,7 @@
       "name": "Tumble Sort!",
       "icon": "https://play-lh.googleusercontent.com/4BR7WsiTcexVHHckdrgjJ2vPVivr3-BJER3W19Kxk2aj75mRG3NakVVSKlMhQ85nfqoEFdNYjvCe7y_J_P1S5A",
       "installs": "1,000+",
-      "real_installs": 3097,
+      "real_installs": 3099,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/MwJZ8uS5EejXYQ37Vfa2CTuxoZ73OI745iPlseEhUyrF2aIYrd2Y-jYU3eyH6ZJOqSkB8mJhW3UqC6LEkntN",
@@ -7786,7 +7970,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.jengasort",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 5
+      "velocity": 7
     },
     {
       "app_id": "com.nep.tr.puzzle.cardplus",
@@ -7830,7 +8014,7 @@
       "name": "Punch Hero",
       "icon": "https://play-lh.googleusercontent.com/FoE0RrRTTl_i9BYUVi6xcCDV1o00rr70fqfxzFkedxt_CzrkXAYwvkosN7_PnmfdzV0m-P0K5_nwHpyMS6M9",
       "installs": "10,000+",
-      "real_installs": 17340,
+      "real_installs": 17350,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/tXEerml6lYIUYZvxJbB3whf1LTw0n2dCVTIcxzory3Jjv9c05StaJtaemmhakRbkfD9Whdx4geLt69WZUYpG-g",
@@ -7856,7 +8040,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.punchhero",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 118
+      "velocity": 128
     },
     {
       "app_id": "com.nep.tr.hybrid.bubblepuzzle",
@@ -7900,7 +8084,7 @@
       "name": "Cube Arrows - 3D Block Escape",
       "icon": "https://play-lh.googleusercontent.com/HegdnK1alyTa4UjQ5yWzKV1SC2H01vvyLWMpu3GIpf5snsCpuD5W5VwrFSky5hQeI-LdBB54EAdQ6mSwL9ln",
       "installs": "10,000+",
-      "real_installs": 12057,
+      "real_installs": 13031,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/Q0eGCeGt4DqY9aQOtbepAOec_92KG--J2a0EwUsKLyDWenYoDUGMRPB-Vr153wzEQR2BmUqxN84PZFKorIa9",
@@ -7926,7 +8110,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.blockarrow",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 3189
+      "velocity": 4163
     },
     {
       "app_id": "com.nep.tr.hybrid.humandrop",
@@ -8040,7 +8224,7 @@
       "name": "Ant Wars !",
       "icon": "https://play-lh.googleusercontent.com/UrOp9U-dRr64neKdPkVtDmV15IZcnurdo0hCQ4-GbGtYydQCedUVRsXMHfm1mxYbQChxyppwxUvCLvbxRE280Q",
       "installs": "10,000+",
-      "real_installs": 15283,
+      "real_installs": 15284,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/L01dOA6HjyxGt7k7PQ3BiB0vgErcE_cnQZmK4p6k1o4ShKRoZJjEufkvr1hZazZw6bjqnY6tGMaRPY-ktNlmMkc",
@@ -8066,7 +8250,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.antwars",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 29
+      "velocity": 30
     },
     {
       "app_id": "com.nep.tr.hybrid.smashtoy",
@@ -8110,7 +8294,7 @@
       "name": "Animal Warriors",
       "icon": "https://play-lh.googleusercontent.com/lx7Wj-dPp8FiIb0dMYOVSIlWGgIwFxaMh4wdSNUc2paiifYfnBtouNcT90ULBF8abHiaNQ7XHjh7tS3rUEmykw",
       "installs": "1,000+",
-      "real_installs": 1981,
+      "real_installs": 2055,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/lF9hy8fkOsfZaZAfL8KIXecWNsNEfvX3SoLO69Ut7IAMCgcdbgN-1dtHcENegYcUesS8XXa5t3qDi4LlAtB2",
@@ -8136,7 +8320,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.hybrid.animalwarriors",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 899
+      "velocity": 973
     },
     {
       "app_id": "com.nep.tr.puzzle.tapetap",
@@ -8145,7 +8329,7 @@
       "name": "Tape Pop!",
       "icon": "https://play-lh.googleusercontent.com/e0QJ33Hb5aYfhzXm8-QPYxy6LbfEmnSOwu43gMEkIKXJDJwXcsLPFtMLRwZc8qC5P_n432BzYpWA31pcn-so",
       "installs": "1,000+",
-      "real_installs": 4065,
+      "real_installs": 4186,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/6dIfeTvPEPaMf-T-FM1ELIhNk4wFscD8ztlN_wNzZ111lgkfY-QE2KenKYm-SxvNy42eLj7cRKHp8xO6gsjk",
@@ -8171,7 +8355,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nep.tr.puzzle.tapetap",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 645
+      "velocity": 766
     },
     {
       "app_id": "com.nep.tr.idle.cat.getaway",
@@ -8276,7 +8460,7 @@
       "name": "HypeReels - Short Drama & TV",
       "icon": "https://play-lh.googleusercontent.com/dBSeMYl6uy5kfwnAP4PkmSD5PrEAHebUbjAFmAXJ1xp6n3FM_Lu2U4Gb1ecCgWikn5LKthqTg5y7gFD-bQp6Srw",
       "installs": "10,000+",
-      "real_installs": 19731,
+      "real_installs": 20414,
       "genre": "Entertainment",
       "shots": [
         "https://play-lh.googleusercontent.com/QNkZzvYxhRCpbJ91uUaOde74tsvpba1B3posUVzr3G449BxmpbUyA34BRMsJ37ihj6ZabO0oanLPlMXaEAzvsA",
@@ -8302,7 +8486,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.simonkim.hypereels",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 3518
+      "velocity": 4201
     },
     {
       "app_id": "com.pointaway.gp",
@@ -8450,7 +8634,7 @@
       "name": "Rotate Rings",
       "icon": "https://play-lh.googleusercontent.com/DPjwBJC12pcLpMvNxcgIneiJk07hdOtRR7LhZ8-TT7sbJXQ7n6jk0LnCFMwg_vLPHY0WuLH8vWAiqFZmsL0HuQ",
       "installs": "10,000,000+",
-      "real_installs": 22690680,
+      "real_installs": 23022893,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/ypQoZEv0K2uztBWtNKEu6koGobEXEqkcH6dGoA0fRDjU0CyiYTjIAMEpJqZT2_lUUiA47PdHLDsEKfOHfSx83MA",
@@ -8476,7 +8660,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nebula.rotaterings",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 2157430
+      "velocity": 2489643
     },
     {
       "app_id": "com.nebula.zoodoku",
@@ -8485,7 +8669,7 @@
       "name": "Zoodoku: Brain Puzzle Games",
       "icon": "https://play-lh.googleusercontent.com/UEe42pjBXevhw2K8l6xzyJQWVyingMf3zrx9wx2hV_12AuQRGMwm-7uJL_DYbIxLXCN9x4htICrfscgX1U261A",
       "installs": "1,000,000+",
-      "real_installs": 3067684,
+      "real_installs": 3080761,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/FplOzkGCc54_-X_pF3H85Gf3fbtXFwyQM09RTZfPpCQILll7TmY2rRgNBxUVX4NGVny8ybGxhCcfvAvySwmnog",
@@ -8511,7 +8695,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nebula.zoodoku",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 97651
+      "velocity": 110728
     },
     {
       "app_id": "com.nebula.blockbloom",
@@ -8555,7 +8739,7 @@
       "name": "Splash Buster: Smash Fest 3D",
       "icon": "https://play-lh.googleusercontent.com/jjosaZOyKGtjL6N--FRuGbNuaStI8iEYRAEj0G78I4OasXfvtZd2M0Sv5_xv8wqzctWA84WyK7MAAjG3AXoz",
       "installs": "5,000,000+",
-      "real_installs": 6838517,
+      "real_installs": 6935316,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/3xEgjpvjko4fEeP6aVfCUu39BCGp4oWr0eWtERL8h04IeZqx7wEHI8NIzrBHChz5Il3KtUbz2TH6cd-bGUA9",
@@ -8581,7 +8765,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nebula.splashbuster",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 794897
+      "velocity": 891696
     },
     {
       "app_id": "com.nebula.ropesort",
@@ -8625,7 +8809,7 @@
       "name": "Sand Bus Traffic : Bus Puzzle",
       "icon": "https://play-lh.googleusercontent.com/JqJ1qL6a7HoVbncPTE6k95oI37h4MVNOj6e6EvfwLVb8IN_ghT6UoNnrqtT4YVxJhtSYVYR71e6BABSG28kh9Ns",
       "installs": "100,000+",
-      "real_installs": 418678,
+      "real_installs": 419548,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/B_Ezc9ibWVmYrvhwR8Aaq_AuhGlaczV8bf9CcnzzR6WdcC7gKnytsQmMCGGIp6SkH0ATi6Xm9HgLO1HGMeXAPwE",
@@ -8646,12 +8830,12 @@
         "vn"
       ],
       "size": "Varies with device",
-      "iap_info": "$2.49 - $109.99 per item",
+      "iap_info": "$1.99 - $99.99 per item",
       "release_date": "2026-08-27",
       "url": "https://play.google.com/store/apps/details?id=com.busflow.puzzle.sand.aos",
       "backfill": true,
       "found_date": "2026-11-17",
-      "velocity": 6559
+      "velocity": 7429
     },
     {
       "app_id": "com.puzzle.fold.match.aos",
@@ -9063,7 +9247,7 @@
       "name": "Mega Hole: Market Crash",
       "icon": "https://play-lh.googleusercontent.com/EktLXctn-Gfep3-j44ymJPuWg0iDz_-HvVmYo0d-l7fwu_ZUI7LRnQiJwAoeZUJfkvdMgvnKljNrv-4VQmyD",
       "installs": "1,000+",
-      "real_installs": 1103,
+      "real_installs": 1108,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/hZof4PpJqo7auH0vbXs27kTt1tbEvDfGQZ-oApZL3FzSP-xgkSqSjPMMG9F6XJRnkdZAHeA49Q1vEwCNd2nXIV8",
@@ -9089,7 +9273,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.puzzle.mega.hole.market.crash.game.aos",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 68
+      "velocity": 73
     },
     {
       "app_id": "com.actionfit.mart.sort.aos",
@@ -9500,7 +9684,7 @@
       "name": "Kitty Delivery: Logic Puzzle",
       "icon": "https://play-lh.googleusercontent.com/r8NUPxUTZO0XI1zG6suu80J-1QKVjYxWLkw1YX25xfDrWnMLPakE3T09ky3dIlWwQdfL8wAqjBiK3_HUMkGw",
       "installs": "100+",
-      "real_installs": 293,
+      "real_installs": 294,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/v9wnyc4vm1Qa1DqAY7b4rPEShxnfVOFBNQ_v_sEE83MgtR7vKdJQ_OdYoan_qxInLYexQv08coAHv0wA8Us-Yg",
@@ -9526,7 +9710,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.kitty.puzzle.delivery.aos",
       "backfill": false,
       "found_date": "2026-11-17",
-      "velocity": 3
+      "velocity": 4
     },
     {
       "app_id": "com.puzzle.block.count.order.jam.aos",
@@ -10063,7 +10247,7 @@
       "name": "Cannon Storm: Ship Battle",
       "icon": "https://play-lh.googleusercontent.com/goP1Jle-MlqFqvbw_i1k2KtyQlJeW2PKH_XAM0xaTxIFPghYVRh7sABW2VSVHqAA8ou_vRKM4Etpy8yMhqgv",
       "installs": "10,000+",
-      "real_installs": 19720,
+      "real_installs": 20014,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/h6L60KetJryknpsgqDBROIYU_cUlIp-VwA-1IVyAQAkoAtc22LG2Nn5COOzmenLXEYcIMLs8-mOvvCLw1MSf",
@@ -10080,7 +10264,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.pirateclash.warmaker",
       "backfill": true,
       "found_date": "2026-11-15",
-      "velocity": 2018
+      "velocity": 2312
     },
     {
       "app_id": "com.zm.bdp",
@@ -10280,7 +10464,7 @@
       "name": "Disney Merge Dreams",
       "icon": "https://play-lh.googleusercontent.com/QIJvML015agiH_NJ6SDyNIcEjj_q99T5AG0nP1rzXraylxrs3iyEef-Zjw9aFmZt1sbm2SefxD09SgVZ6KDexQ",
       "installs": "50,000+",
-      "real_installs": 58745,
+      "real_installs": 60761,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/VtJCkpLnVIumFeUP4hI_2UmWhi4mCFShXk81vR2t2A0JIcZT-FbgjY8p47K1OZI3kPaL61n-MSD4bGcmv0yhCw",
@@ -10297,7 +10481,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.superplaystudios.merge",
       "backfill": true,
       "found_date": "2026-11-14",
-      "velocity": 13758
+      "velocity": 15774
     },
     {
       "app_id": "6826344584",
@@ -10305,7 +10489,7 @@
       "platform": "iOS",
       "name": "War Factory: Merge & Battle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/00/53/4e0053bb-750a-16d8-53c6-0fff5b19b09c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
-      "ratings": 218,
+      "ratings": 224,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/8e/4d/d28e4d9f-f05a-88cf-1699-25f7641b37ed/app_store_screenshots_1206x2622_02.png/320x480bb.jpg",
@@ -10546,7 +10730,7 @@
       "name": "Frenzy Hole: Hunt and Grow",
       "icon": "https://play-lh.googleusercontent.com/TlAAM42YWAl8wJzZV5IDY4VkcDY-zyrYHGdaHuGynXwuPFtWmTPgC-JzrAweAqkcbuzmle3C1d1bAjgOT5KwlQ",
       "installs": "10,000+",
-      "real_installs": 37665,
+      "real_installs": 37672,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/e1cvvtJHkcr8Dwue-S_JxXyRbEHtxjQuGQF5iij2A21cpSP_m0S9RjInOvlgu--Sy2NlIBQBX2qvPzzT1uqT",
@@ -10572,7 +10756,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hole.frenzy.grow",
       "backfill": true,
       "found_date": "2026-11-13",
-      "velocity": 85
+      "velocity": 92
     },
     {
       "app_id": "com.actionfit.escapetolove.mergecat.aos",
@@ -10581,7 +10765,7 @@
       "name": "Escape To Love : Merge Cat",
       "icon": "https://play-lh.googleusercontent.com/9u6fefpFNw0RydSOJGINif2ZZfRFIyDKu1L-IefxmxhW5M7i5Pzkg1_6GPOLK9z79jcyeKY3Dgim_PyE8E8mMXM",
       "installs": "500+",
-      "real_installs": 887,
+      "real_installs": 889,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/gCq_zWg3Ym7XcS3-csNDNxvp_QPk-KocRI-7B7OrJjs7SqFp9rH85ZMMRM30P4CDAfjNfaWe2joCQ93l-QBHZrs",
@@ -10607,7 +10791,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.actionfit.escapetolove.mergecat.aos",
       "backfill": true,
       "found_date": "2026-11-13",
-      "velocity": 20
+      "velocity": 22
     },
     {
       "app_id": "6788703912",
@@ -10804,7 +10988,7 @@
       "platform": "iOS",
       "name": "Tiny Ride",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/6b/66/b06b6640-31c4-f50f-bef1-eec58ac11270/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "ratings": 5167,
+      "ratings": 5355,
       "genre": "Racing",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/aa/eb/96aaeb99-6166-eb26-7b6f-8e1e6da924cb/1.jpg/320x480bb.jpg",
@@ -10932,7 +11116,7 @@
       "name": "Ratfall — Plague Survival",
       "icon": "https://play-lh.googleusercontent.com/FjB6fk-vwxzEZwnrXaV4cyyHuEb8aQB1BYGLfWuD3pTVk8FOPR6ZEu2u7EWz409wiFl_TZpwjxCiF3EpnGZk7A",
       "installs": "10,000+",
-      "real_installs": 43451,
+      "real_installs": 44121,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/Al06aTtIgPEyiV7LptSmOdOxz1Xt05B8HJcXb_ZZbJk8SYsH3utz8ibZ4zJZKsPkHugEIfPS0m0Fa76mPzl-bw",
@@ -10950,7 +11134,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.whitesharx.nebula",
       "backfill": true,
       "found_date": "2026-11-09",
-      "velocity": 4832
+      "velocity": 5502
     },
     {
       "app_id": "6825633226",
@@ -10958,7 +11142,7 @@
       "platform": "iOS",
       "name": "Loop Smash 3D - Car Sort Game",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/89/e0/8d89e021-ef48-3f43-4156-4f0595afaebd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "ratings": 108,
+      "ratings": 113,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/64/45/196445de-1cec-22a9-b701-ee1ba90135bf/publicity-3752-3b201ac9ea92c9845784b5f6aec82647568fe1d2b472a7fd80a7163aa609e463.png/320x480bb.jpg",
@@ -11087,7 +11271,7 @@
       "name": "Mover Flow: Color Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/gAvAlDkCP0phoU8ghzbYubkRKmhVcRaeHVBRc-Imrjiu-XAfuLez9kjVvcSr9WyCSVIeOij4tv3muXX5O__cVg",
       "installs": "5,000+",
-      "real_installs": 6255,
+      "real_installs": 6342,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/njiIB_xjcDoFcXNICucUrbqxuR5MSiZB2_5xfSZM1L2ThLr5VaRRXNnT6jHyJ-OqfFghedqJ5446jNMA1m7DoA",
@@ -11112,7 +11296,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.brainworks.hop.n.haul",
       "backfill": false,
       "found_date": "2026-11-07",
-      "velocity": 1114
+      "velocity": 1201
     },
     {
       "app_id": "com.ig.sea.sort",
@@ -11291,8 +11475,8 @@
       "platform": "Android",
       "name": "Foodie Fever: Cooking Sort",
       "icon": "https://play-lh.googleusercontent.com/txrmz1Cvu2vKthkFj9we4UGJUYK3gcsIP8MQ_28R63j6LOPKCNPnELk5-l0fsoQsrQOQGh69oNN_3eqEASeYbw",
-      "installs": "50,000+",
-      "real_installs": 98859,
+      "installs": "100,000+",
+      "real_installs": 100866,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/IZHhcTYKvE1GA6Mvsu9gRMlRIhlvq5vJIIZkTtEGpI_GGKQFlcm9qAQHh-aKLuqxzfhhJsVJdQoyPChJEiMb",
@@ -11318,7 +11502,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.foodie.fever.match.puzzle",
       "backfill": true,
       "found_date": "2026-11-05",
-      "velocity": 19989
+      "velocity": 21996
     },
     {
       "app_id": "6767780608",
@@ -11326,7 +11510,7 @@
       "platform": "iOS",
       "name": "Item Escape - Goods 3D Sorting",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/78/0f/41780ffe-d1dd-efb2-97d8-d2a158a18228/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 453,
+      "ratings": 473,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/96/7f/95967f21-5945-b666-ad84-760715923546/1.jpg/320x480bb.jpg",
@@ -11496,7 +11680,7 @@
       "platform": "iOS",
       "name": "TidyUp! Everything",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/b6/39/b4b6397f-fbdb-7209-222c-fe1073f259a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 637,
+      "ratings": 644,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/ca/e7/d8cae717-2a82-2892-57dc-9dbbdf18fa77/01_toy_store.png/320x480bb.jpg",
@@ -11591,7 +11775,7 @@
       "name": "Smash Party! - 3D Puzzle",
       "icon": "https://play-lh.googleusercontent.com/_5yqPeIc_nEatniga1EqItpnuFHoVRUzZx1OnbQJiaJTNljuRZbuaaJtv_MGmoXTyMgfq5DUAy4SgY5f5cz3kQ",
       "installs": "100,000+",
-      "real_installs": 179435,
+      "real_installs": 191146,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/-2wz5WuA7BW3T0O9fiJmucCsr4-r4872Zxi1fosqaB8cfmXf5AUSz--Z0CqBmqkxQJNrtU6vjfpXa7J27Gc4",
@@ -11617,7 +11801,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.blockflow",
       "backfill": false,
       "found_date": "2026-11-03",
-      "velocity": 76858
+      "velocity": 88569
     },
     {
       "app_id": "com.tripledot.puzzlematch",
@@ -11661,7 +11845,7 @@
       "name": "Scary Hot Dogs",
       "icon": "https://play-lh.googleusercontent.com/7d0rzZgUiOsGcYtEHNExoMxM3wtPb_cMSo_KyS9OSpOPeHBNCscZkrbsr8KVEW5pw2HjFOBh0MnfRN1dLbkX",
       "installs": "500,000+",
-      "real_installs": 893970,
+      "real_installs": 913343,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/c28nCLjiroGKm3ABgmgAXFLI5yKP6kRo6oCqopKFtjFSUlOGv7oibSZHdgUw3HC4Wb9Bx8tP9CEC8pCpEJxCmYs",
@@ -11687,7 +11871,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.manerai.scaryhotdog",
       "backfill": false,
       "found_date": "2026-11-03",
-      "velocity": 265159
+      "velocity": 284532
     },
     {
       "app_id": "games.tower.defense",
@@ -11757,7 +11941,7 @@
       "platform": "iOS",
       "name": "Amaze Clear 3D",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/ab/9c/76ab9cfd-6ecb-47c5-49f9-29c56a3d8aba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 3847,
+      "ratings": 4063,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ae/87/7eae8715-7773-5fb6-9e34-add0e445c5e6/_U82f9_U679c_Uff081206_U00d72622_Uff0904.png/320x480bb.jpg",
@@ -11790,7 +11974,7 @@
       "platform": "iOS",
       "name": "Flip or Hold",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/64/d6/8c64d61a-1c4c-3ede-39b7-44b7515dc5d3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 38,
+      "ratings": 41,
       "genre": "Card",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/34/fd/2d34fd44-ead5-ec6b-9f7f-17067f60507b/001_FAH_iOS_Initial_Screenshots_1242x2688_1.jpg/320x480bb.jpg",
@@ -11823,7 +12007,7 @@
       "platform": "iOS",
       "name": "Cube Jam 3D!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/db/aa/0edbaa05-4cd4-e5af-d8fe-9d1bc64b7d0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 464,
+      "ratings": 470,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/c0/e4/6fc0e442-067b-09c3-8a54-fa20392fb471/ui_v1__4_.png/320x480bb.jpg",
@@ -11888,7 +12072,7 @@
       "platform": "iOS",
       "name": "Sort Parade: Color Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/63/07/48630761-0caa-a8c4-86ed-aa467a1618b2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 68227,
+      "ratings": 70821,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/8a/99/068a998b-8b1e-7dfa-f11d-3bc8b4d1b62f/1242_U002a2688_p1.jpg/320x480bb.jpg",
@@ -11921,7 +12105,7 @@
       "platform": "iOS",
       "name": "My Train Defense",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/79/ba/4779bac4-c918-b302-3bf9-de1a0c814f16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 473,
+      "ratings": 474,
       "genre": "Games",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/18/2e/d6182e06-0f7e-efce-aa0a-f537a281f95b/1_gameplay_6.5.png/320x480bb.jpg",
@@ -12059,7 +12243,7 @@
       "name": "Shock 'Em All",
       "icon": "https://play-lh.googleusercontent.com/JuFPBM9YhzygCE8IsmcqV-SpcsnFqcUXGWV2-adDnafaIJOJSGg-wPmTK0FwAMV9QAX_qvr3tZk--ltDDCkz",
       "installs": "100,000+",
-      "real_installs": 283095,
+      "real_installs": 286502,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/EV5SaKUN6uSYQWhg0ys_h4aUVZnND4ne28_GxXmGHj4mHnxliF_DHNV_nTpoiW6XXgflXQqYT8l4NmTOM-0Vqsk",
@@ -12085,7 +12269,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.xdgames.shockemall",
       "backfill": true,
       "found_date": "2026-10-29",
-      "velocity": 24877
+      "velocity": 28284
     },
     {
       "app_id": "com.bus.traffic.flow.jam.puzzle",
@@ -12286,7 +12470,7 @@
       "name": "Sand Out - Drop Puzzle",
       "icon": "https://play-lh.googleusercontent.com/gg3E4tXohoiLrY49m--5ats3S3sVy3ZANd41P8VCewMbgMlL30Kew8o8n5II3QuTBfRY9iqy1AWki6HB9YWh",
       "installs": "100,000+",
-      "real_installs": 320337,
+      "real_installs": 332687,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/T_JE8dbEsDnXkNmxiIadmOBbpVRZaULzU8dqor0qQyOCumiANfb1WFluWWSGz4VNEo9C0fpAcbb_x6gAF1y-lQ",
@@ -12312,7 +12496,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.puzzleword",
       "backfill": true,
       "found_date": "2026-10-28",
-      "velocity": 107178
+      "velocity": 119528
     },
     {
       "app_id": "com.colorbird.sort.puzzle",
@@ -12321,7 +12505,7 @@
       "name": "Color Bird: Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/-XLPy9Xvy0uYlAdhqTngQRcJG0k1gGqob_gpf_uSzNZrVoksgNPh3w4A7lunbpMh1ZfD-CWAvmDNyF2b7LXDWeM",
       "installs": "10,000+",
-      "real_installs": 45771,
+      "real_installs": 46514,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/uFhtBKfyLyeesj39C71XFZ3-sV08oF9CRqEXudzaJ-fzTLtx3-j6jUKmBl2BAapEoeDyq_mqiwdNhi4auHPvlQ",
@@ -12347,7 +12531,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.colorbird.sort.puzzle",
       "backfill": true,
       "found_date": "2026-10-28",
-      "velocity": 10973
+      "velocity": 11716
     },
     {
       "app_id": "com.blrequiem.gpfinalwar",
@@ -12381,7 +12565,7 @@
       "platform": "iOS",
       "name": "Ring Master Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/c1/ac/32c1acc3-4d12-ef82-3e21-f12ac8e4fa26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 2782,
+      "ratings": 2806,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/04/42/8f044229-efb7-756f-7c92-5eebf4664cee/ringmaster_iphone63_1.png/320x480bb.jpg",
@@ -12687,7 +12871,7 @@
       "name": "TidyUp! Toy Store",
       "icon": "https://play-lh.googleusercontent.com/kzqBd-q9ZM10yRPmT5eL1r-LTEc1SsST7SiY9ofUT8aG1KOvhO6bph_OtBx99AEDXluUf1zJ1sqtUig6ni-fZw",
       "installs": "100,000+",
-      "real_installs": 354365,
+      "real_installs": 355678,
       "genre": "Simulation",
       "shots": [
         "https://play-lh.googleusercontent.com/my1UuztEvsvoHmxrorkLh9KTXPK-Y4vNHnPV9xTTotkYSWaXv4_TWVCvtB3EqQUDv5Wvs_QL4j9DjdPiiEcqbGQ",
@@ -12713,7 +12897,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.studio6.toystore",
       "backfill": false,
       "found_date": "2026-10-23",
-      "velocity": 10579
+      "velocity": 11892
     },
     {
       "app_id": "com.easybrain.block.out.puzzle",
@@ -12722,7 +12906,7 @@
       "name": "Color Away - Tap Block Puzzle",
       "icon": "https://play-lh.googleusercontent.com/2wLotaAOcrT3Ad87O5Yu3YcmAO7ojNoDmK9BSvOBdAcJxLQCYRnxVwJYFe1eIzLRsFJSFlsXQEjie_qYhKPb",
       "installs": "10,000+",
-      "real_installs": 24496,
+      "real_installs": 24499,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/3nkSvMcnlAfYlBgYpQyQ8RbEiMiir0FJeFwHLyMVGtdufazr-l9YVdg8g0584ZMfaliIE72jGRVI4NkUXa9TUaw",
@@ -12739,7 +12923,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.easybrain.block.out.puzzle",
       "backfill": false,
       "found_date": "2026-10-23",
-      "velocity": 22
+      "velocity": 25
     },
     {
       "app_id": "puzzle.color.sand.blocks",
@@ -12807,7 +12991,7 @@
       "platform": "iOS",
       "name": "Ludo Go! - Dice Board Games",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/42/de/7b42de08-786d-3935-7209-453b74903827/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 6954,
+      "ratings": 7110,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/be/39/ffbe39d2-c4a9-c874-a624-815543004da9/iPhone14ProMax_English__U0028U.S._U0029_01.png/320x480bb.jpg",
@@ -12962,7 +13146,7 @@
       "name": "UFO.io - Alien Invader",
       "icon": "https://play-lh.googleusercontent.com/raJ73IXNfCRcEHUZj8viuTLdJU0JP289Zo0VqRWXuYioMx8UUp-kGSclzRoe4rG7fr-2Jf80E6Tz9Ks6ewmvhjc",
       "installs": "100,000+",
-      "real_installs": 101778,
+      "real_installs": 103845,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/4pV1Iq0aLhbR4u4WXygTcgkeKWQqFs_wgHxCeg2gHSLdEtheYQS4FWCLy4w_tGg3JuOOKwjZsjMSormqcYbd",
@@ -12988,7 +13172,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.brainworks.ufo.io",
       "backfill": true,
       "found_date": "2026-10-20",
-      "velocity": 17234
+      "velocity": 19301
     },
     {
       "app_id": "com.tripledot.beachsmash",
@@ -13162,7 +13346,7 @@
       "platform": "iOS",
       "name": "Cannon Storm: Ship Battle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/81/a0/af81a0d9-2541-c7f6-f79c-2c7d8f73e8d1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 715,
+      "ratings": 733,
       "genre": "Adventure",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/1a/f5/841af518-c326-3d04-16d9-433d9e38da7a/1242x2688_Screen_PRC_01.png/320x480bb.jpg",
@@ -13213,7 +13397,7 @@
       "name": "Mow Master: Grass Cutting Game",
       "icon": "https://play-lh.googleusercontent.com/fOINb-mFj8DdxUHyPLcnIvIpZItqcCXi-jp-rYRYb-RyWaSl6GNxJ6mNzRYN89jvGRiYFoit7RCRR6ozAFbNFQ",
       "installs": "50,000+",
-      "real_installs": 80937,
+      "real_installs": 82194,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/mE8-DNKMgt86Gjt02ekRgMdodXyxcm9uCbM3vAdKvw_SWLGOKIUK7xmp8twFRZgE5Ag_oC1IyAvYzF5K6b8Qulw",
@@ -13238,7 +13422,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lhhpub.mowmaster",
       "backfill": false,
       "found_date": "2026-10-16",
-      "velocity": 10792
+      "velocity": 12049
     },
     {
       "app_id": "com.bubble.fish.sort.puzzle",
@@ -13247,7 +13431,7 @@
       "name": "Bubble Fish: Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/myTJrv9P5C8Dd7RjqiFwn_XdUDJQkjZC_WAT8UKUdR6OBwkvGEKZfpeMf8ZS7yyZ_-MB56dD-2jGa7kLoyw3KmQ",
       "installs": "100,000+",
-      "real_installs": 165889,
+      "real_installs": 166733,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/N7ipRnjDZ-teemuuJDM7RsFw_jIRpBYClcEVHwxBzK9tiOsyxD45bP8fZ8tUe8QcYaVc3qbSATytIv5rrn-d",
@@ -13273,7 +13457,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.bubble.fish.sort.puzzle",
       "backfill": false,
       "found_date": "2026-10-16",
-      "velocity": 5181
+      "velocity": 6025
     },
     {
       "app_id": "com.shotit.voxelpuzzle",
@@ -13386,7 +13570,7 @@
       "platform": "iOS",
       "name": "Idle Missile - Evolve Game",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/24/91/4f249142-a62b-0c3f-6e14-bd6a20a9a6b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 891,
+      "ratings": 984,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/74/0f/3c740f5b-7d2f-3d8d-7a6a-edcb3124ae43/_U0430_U0439_U0444_U043e_U043d_8.png/320x480bb.jpg",
@@ -13455,7 +13639,7 @@
       "name": "Maze Out! - Tap Puzzle",
       "icon": "https://play-lh.googleusercontent.com/f8BBWJZgqyet1JbCkenoSqPW1820J45_OfZRvJhTv6-SvTrlJT5Q3lDqLVz-1qauVcgvZhue5AGzgvEojulTuP4",
       "installs": "100,000+",
-      "real_installs": 423188,
+      "real_installs": 428434,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/9h6xViS757coNEWqi1L3zlpzYKewxNIpPG7CggrCWewX2c7usIDu-d6svAaI6hfmdSSgwSIb4bnN3PtRmbNZ",
@@ -13481,7 +13665,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.grandgames.arrowjam",
       "backfill": false,
       "found_date": "2026-10-15",
-      "velocity": 50706
+      "velocity": 55952
     },
     {
       "app_id": "com.COGInteractive.BalInHole",
@@ -13559,7 +13743,7 @@
       "platform": "iOS",
       "name": "Loot Adventure - Battle Run",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/08/a5/8a08a55b-8be9-83ec-af19-2318fbd38821/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 407,
+      "ratings": 408,
       "genre": "Roleplaying",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/44/8d/38448d1e-784b-9be7-d090-8dc26c894831/1242x2688_screen_LOA_01.png/320x480bb.jpg",
@@ -13712,7 +13896,7 @@
       "name": "Reef Busters",
       "icon": "https://play-lh.googleusercontent.com/d1niNQYzHZ7pLLqAwnLIyie465786-3PJ-3eKRgdnDZ04nfgoQhcL__LLYm3d3RaWPUFddm3VhSLyHYH7Ws1",
       "installs": "50,000+",
-      "real_installs": 62257,
+      "real_installs": 62575,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/-g7pBDwMPYYx-sJa5ebZrh3FylXTskYgLxVegIlT4g22fy5-gVUy3PCZlTfgWz0OSOv1l9SoSi5EqhDtXFjP",
@@ -13737,7 +13921,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.moonactive.yarnit",
       "backfill": true,
       "found_date": "2026-10-12",
-      "velocity": 2268
+      "velocity": 2586
     },
     {
       "app_id": "e.g.com.voodoo.tribalClash",
@@ -13946,7 +14130,7 @@
       "name": "Foodie Pop!",
       "icon": "https://play-lh.googleusercontent.com/VmEyq7I9T9rLBeyqtAzpGcddLfaYu5t5v3MxOUs7KA1dACjFmMsMqqicUR6ilPpt1dbCWhh_94nyj4-BVJbE",
       "installs": "1,000,000+",
-      "real_installs": 1070741,
+      "real_installs": 1109931,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/o4nv0C16FYVYCnhXTRG0sacfxIRG8FI13_BsO6Z0dsGcILKc3xWPwOt546g75btSJsFOCcPQQarfLx7iVVAv",
@@ -13971,7 +14155,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.abi.foodpop",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 171425
+      "velocity": 210615
     },
     {
       "app_id": "com.amzg.sweet.cafe",
@@ -14118,7 +14302,7 @@
       "name": "Cozy Drink Match",
       "icon": "https://play-lh.googleusercontent.com/t6o1v4x4aq8JgLFjHijn-bKpHvgKkfDaNJ9suWCGmfyTRVkibz0F3XWynJ3gVTbLoaLya8hqtuZ3Fr5J6jEaxtU",
       "installs": "5,000+",
-      "real_installs": 5741,
+      "real_installs": 6155,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/qkJVDDKRE8JmQhIZnYVYz0AG0ubU0ITSDWKykC0SLogUn8Oddu-gMWvK-uLuTqZkKC285GJupuQrNzAq0MfLqOg",
@@ -14144,7 +14328,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.joyboy.drink.packing",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 2731
+      "velocity": 3145
     },
     {
       "app_id": "com.wave.infinitecrafter",
@@ -14258,7 +14442,7 @@
       "name": "Last Extract",
       "icon": "https://play-lh.googleusercontent.com/qYX3Jjk_fq7nG9-BkaWN5e_CyzjVYezYbh4hQqkGbagYPG1w5lrcx_X0nnNdA46LK6p3qYpDqISdF3o0SqRL1CM",
       "installs": "1,000,000+",
-      "real_installs": 4090739,
+      "real_installs": 4109304,
       "genre": "Adventure",
       "shots": [
         "https://play-lh.googleusercontent.com/ob1stEOdVkf0S55ss5ydwDCDYNI7k6vhfBMVgdXOnJZToKrW93hqrJxxTcpt1nM06ncN388UI93HfNCf4Ed1Lww",
@@ -14284,7 +14468,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.xiaomo.lastextract",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 150263
+      "velocity": 168828
     },
     {
       "app_id": "com.cortex.shikaku",
@@ -14293,7 +14477,7 @@
       "name": "Shikaku - Brain Workout",
       "icon": "https://play-lh.googleusercontent.com/NbEIwGS2hXfawiKUYyit9zTA-Juhz647c1z0HLSf-CkQYHVJZtgKE_r-ut_yf3v6ES7bgECrda6BxSrVNNi2Thc",
       "installs": "10,000+",
-      "real_installs": 28993,
+      "real_installs": 29052,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/z9CuexwdfDILdpyo6Ay7FAx3BploAReDQpq6ABn8WWUxJaYDqqwKKV417-rVnYydvQvZlw2ogZwhwxq25s3jQw",
@@ -14319,7 +14503,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cortex.shikaku",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 491
+      "velocity": 550
     },
     {
       "app_id": "com.oakever.molesweeper",
@@ -14363,7 +14547,7 @@
       "name": "Connect Tracks: Logic Puzzle",
       "icon": "https://play-lh.googleusercontent.com/A4vPLNdhbkkjrxrCM2sYVk_06jxkUiEw2dMa8A1tSnY6Nm03V3zYkDWN82lwmo4ohHUORywqiKRyIReuJaxVrg",
       "installs": "500,000+",
-      "real_installs": 713641,
+      "real_installs": 714200,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/z3gAVoevAfGh3e9OpRZmiRWJLCkE175K2R7GeSZyJRhZc4UAXffHkgTMzmyiF4QeL7aU6zF7WQWspClgnYv9Ew",
@@ -14389,7 +14573,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.oakever.traintrack",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 6665
+      "velocity": 7224
     },
     {
       "app_id": "com.oakever.akari",
@@ -14398,7 +14582,7 @@
       "name": "MeowTrail",
       "icon": "https://play-lh.googleusercontent.com/HtxOtvxZsRVmnMMjcEOcxRiLwRUZ7OLZng7AH0X14cvGmHbLcpgAATk6UJq2877lkJhRXL1Rixh0Dot8AfPzWg",
       "installs": "10,000+",
-      "real_installs": 13575,
+      "real_installs": 13585,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/WXFDToaj96wfBmokXqDQJIMJYWgeZaYzMAeBwB6JJoH6uhYuoY_nXPqcNsS10O1zhwoonDR0omONDf-vqw33iQ",
@@ -14424,7 +14608,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.oakever.akari",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 24
+      "velocity": 34
     },
     {
       "app_id": "com.oakever.sortparade",
@@ -14468,7 +14652,7 @@
       "name": "Pixel Hunt: Truck Flow Puzzle",
       "icon": "https://play-lh.googleusercontent.com/xxtbSKoBVzueIHffm0WPTj3VJNbwvc3HZXeEzrp-K_vuVEXxzELeNJFeM_KY4sqPj4HLpfQXtK9sK9FUUEsi",
       "installs": "10,000+",
-      "real_installs": 12058,
+      "real_installs": 12062,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/7neoRrzAuIYyjPC9XaO9nzdqdFkIDWWyU9jC8iiRLKLFHjSbJoPIrP8CKZhGt9HJlWmyKmgm_8vbdXZfb449",
@@ -14493,7 +14677,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lihuhu.pixel.ball",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 21
+      "velocity": 25
     },
     {
       "app_id": "and.lihuhu.beanbattle",
@@ -14502,7 +14686,7 @@
       "name": "Bean Battle: Princess Rescue",
       "icon": "https://play-lh.googleusercontent.com/FTtxNgXhegEiaE8CpygkADU-1LuuqxyAAFUtUYOLrZAdMTxwmbRj6I9aeKKcQ-AXSqMIKGPFjduVHHFsVbqV",
       "installs": "1,000+",
-      "real_installs": 1880,
+      "real_installs": 2155,
       "genre": "Adventure",
       "shots": [
         "https://play-lh.googleusercontent.com/YPYgV0kv1Wa-BnKbrmIBWKAfipjeayXJGlkDyzSPNChucnUAao9k7SZPZr0cvu_lB87TMzdg5NDAHWqWDe1ntA",
@@ -14528,7 +14712,7 @@
       "url": "https://play.google.com/store/apps/details?id=and.lihuhu.beanbattle",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 1193
+      "velocity": 1468
     },
     {
       "app_id": "com.bliss.puzzle.game.image.association",
@@ -15023,7 +15207,7 @@
       "name": "Fish Up!",
       "icon": "https://play-lh.googleusercontent.com/85SukbJ62DsoXImdemoNNQ51cM_B_GvAekBo1RJQHMT0m2fGNQ8gSmqQJUdRiLYyyNuVVQJnqoxgSJxTrp3N",
       "installs": "100,000+",
-      "real_installs": 386438,
+      "real_installs": 389852,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/0VXeeEnj3QpRQXcRwcv-JGESzTy9Xp1iT58Xk6waG0ytGXOKCHzbi-hoaTIIQ1u6pSKbEo5oUrlfF9kWEP6roUk",
@@ -15049,7 +15233,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ig.fish.up.match",
       "backfill": false,
       "found_date": "2026-10-10",
-      "velocity": 32045
+      "velocity": 35459
     },
     {
       "app_id": "ig.com.bird.cube",
@@ -15198,7 +15382,7 @@
       "name": "Dungeon&Deck: Roguelike RPG",
       "icon": "https://play-lh.googleusercontent.com/YM6gbTW9TBWazWdRSqhlIiLxtgX7s6DLEpmaC-MgAe0NRsYmxbZaEMZh-VfSx2gSWgjyqvDLInRknCVLksRoWQ",
       "installs": "10,000+",
-      "real_installs": 12721,
+      "real_installs": 12728,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/R5nxjBIlURbJoWJpCpO0W5v-gSb9MUXazBE2D1VPg29liCJyCAAWLUzcO2qyZrqGBQwuXu4D5bhytWQg6LxEeQ",
@@ -15216,7 +15400,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.deviloper.dungeon.adventure.card.battle.survival",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 32
+      "velocity": 39
     },
     {
       "app_id": "backpack.tower.defense",
@@ -15419,7 +15603,7 @@
       "name": "My Train Defense",
       "icon": "https://play-lh.googleusercontent.com/WgIuEgPfENB4yqTU9y9Q7KQmc8ghw3xMBgV7hFerUxwLULRvEk_vseCiFwzGbdy2oJ24xGjMbYZHx-qa2Hn8ccA",
       "installs": "100,000+",
-      "real_installs": 192149,
+      "real_installs": 194168,
       "genre": "Action",
       "shots": [
         "https://play-lh.googleusercontent.com/WXKetroChIZTKCozkQKaR9YRygXLrtqL27S007NIBt9OKQTx1Qghwbt-KnLMlId8Bu969CVhFP9pyvl8fTmmiQ",
@@ -15445,7 +15629,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.playstrom.mtd",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 18370
+      "velocity": 20389
     },
     {
       "app_id": "com.studio6.boomins",
@@ -15598,7 +15782,7 @@
       "name": "Kitty Pack: Cat Color Sort",
       "icon": "https://play-lh.googleusercontent.com/253-3kmO_G5M0WX91L8TwpYqIf17C0dqAZoeSi-MA-LN46gAxR8Si4n3L6CEX6eQKucbeSg6lWyJKweul7pwev8",
       "installs": "50,000+",
-      "real_installs": 55441,
+      "real_installs": 55443,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/8yhZdlbTwsFzxgZ0J7VVx4fivmP8Bs8eBt21iFjEKGnUEYH277WJnmRU-gYcOovYKFjpFf3kSwKjh9Euq0svZQ",
@@ -15624,7 +15808,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.zm.jcs",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 51
+      "velocity": 53
     },
     {
       "app_id": "com.tripledot.lumina",
@@ -15668,7 +15852,7 @@
       "name": "Nuts Match: Sort puzzle",
       "icon": "https://play-lh.googleusercontent.com/9TxeCjnrEicfQ61l6ZvC934Vnm65w2AGyG6_b4ymd5O6Qakp5cJUFudcKmM9sGHuxLYNue9X7EpmfpUgDXpTtw",
       "installs": "50,000+",
-      "real_installs": 96070,
+      "real_installs": 96071,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/vvvAr0fF4aUjNKQNfURL6Mv1ichVdvNh1gs4SRQEXzemAQpP9bdmj9tdr0JY0geXI9_NTWVJA30HOoOz70WKeA",
@@ -15694,7 +15878,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.zm.nutspack",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 44
+      "velocity": 45
     },
     {
       "app_id": "com.tripledot.sushi.conveyor",
@@ -15843,7 +16027,7 @@
       "name": "Sand Hole: Block Sort Jam",
       "icon": "https://play-lh.googleusercontent.com/Bl3yNZLcdqatPB8_qGVFZqBjv0kwWzSS3oeOHTe9Tgdm-EJU7X6MQ8ReGe0ea57sDg6dfqIRGstxKdC4TqicKw",
       "installs": "100,000+",
-      "real_installs": 469717,
+      "real_installs": 483816,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/oBhpUgmh984UpyIWCxPBeANIhEdR-E066LKApqnAQfCdDxPGXegHrsG5RRqfR6iFzDaWsBKhxStX9jrIne5epNs",
@@ -15869,7 +16053,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.zm.shole",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 101563
+      "velocity": 115662
     },
     {
       "app_id": "com.tripledot.catman",
@@ -16082,7 +16266,7 @@
       "name": "Ludo Go! - Dice Board Games",
       "icon": "https://play-lh.googleusercontent.com/jeI55qFK3IjtLyt6okMfh0fN2QoG8FzXGex6aavr3ccN-7R-4EsQ2tY7DRIkGDOFZDDb3duMmqWgqWSbxT03cKE",
       "installs": "1,000,000+",
-      "real_installs": 1370167,
+      "real_installs": 1405726,
       "genre": "Board",
       "shots": [
         "https://play-lh.googleusercontent.com/17NYURVfa-ZF82ZZnhvWtchu3lvG9c2WxWkwVvYWyJfTNB-D3zI_sGy7kWCpQEuA2UBgkB_h5nFMjMiqg43nkA",
@@ -16108,7 +16292,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.easybrain.ludo.board.games",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 198529
+      "velocity": 234088
     },
     {
       "app_id": "com.easybrain.logic.riddle.puzzle",
@@ -16177,7 +16361,7 @@
       "name": "Sand Drop",
       "icon": "https://play-lh.googleusercontent.com/ZDAjEfnGeIW2tAVtznImqP3XwMxTWlJZ25_Mwr6Ugy0Ee8rFIUwEt3fzv0dh6ShgHbgXADHEHJCCicDhpCsMzQ",
       "installs": "500,000+",
-      "real_installs": 754468,
+      "real_installs": 762376,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/bxs59cjQFy_DYm8Nrc1Rr0fecjolkBSs26UWWg5iiAjyf71c5yJyA_63feH41i1jCCL4nDQA4XFvKllODseL",
@@ -16203,7 +16387,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fingersyoda.sanddrop",
       "backfill": true,
       "found_date": "2026-10-10",
-      "velocity": 85205
+      "velocity": 93113
     },
     {
       "app_id": "com.gurupuzzle.differences.find.spot",
@@ -16596,7 +16780,7 @@
       "platform": "iOS",
       "name": "Goose Away!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/0d/e1/160de1b1-10a7-7886-63a1-e835203e53b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 36,
+      "ratings": 59,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/a8/a2/41a8a26d-7f27-b171-f518-c98ca7d1a818/4.png/320x480bb.jpg",
@@ -16627,7 +16811,7 @@
       "platform": "iOS",
       "name": "Knock And Drop",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/63/14/d6631410-0bf5-c880-b7ba-a2ddc8c658f7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 5666,
+      "ratings": 5687,
       "genre": "Games",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/fb/1d/adfb1d65-bb8e-18a9-4e43-9709e3e657e3/ss.4size3.png/320x480bb.jpg",
@@ -16658,7 +16842,7 @@
       "platform": "iOS",
       "name": "Sheep Jam - Escape Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/ed/8b/5fed8b32-bbf2-f5f4-dc42-995c585017aa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 631,
+      "ratings": 632,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/bb/ff/3cbbff1b-9367-3eeb-6af9-e5478e75bad8/1.-Screenshot_1242x2688_ClearBoard.png/320x480bb.jpg",
@@ -16748,7 +16932,7 @@
       "name": "Sand Out: Color Puzzle",
       "icon": "https://play-lh.googleusercontent.com/9lhGpERkEHht6VQP6tViA1czPM8fNqCFGMTGdvKHM9A2Of_p-fUO7jvkCt-HbCeTEDWIvi13NPPDdcwJupe2Dn0",
       "installs": "500,000+",
-      "real_installs": 573512,
+      "real_installs": 574684,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/9w40500J7Dox-mV1RFrkSuyVc_-d_uOPwgz3STi_J6eYp_KaVY7GjRck7cuYIEBDWjMpnKL93M5nsm65P1XiIg",
@@ -16773,7 +16957,7 @@
       "release_date": "2026-06-28",
       "url": "https://play.google.com/store/apps/details?id=com.pc.sandblast.sandout",
       "found_date": "2026-10-08",
-      "velocity": 22845
+      "velocity": 24017
     },
     {
       "app_id": "com.finalflow.cupblast",
@@ -16849,7 +17033,7 @@
       "platform": "iOS",
       "name": "Foodie Pop!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/b0/88/69b08869-d7d1-946d-4131-d6ca2331b27e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 3029,
+      "ratings": 3042,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/ad/75/69ad750e-fa52-1211-c3ad-61c17a3685a4/Screenshot1_1.png/320x480bb.jpg",
@@ -16912,7 +17096,7 @@
       "name": "Stamp Flip: Category Puzzle",
       "icon": "https://play-lh.googleusercontent.com/IpisMYemFfeUrlQZzReWbYq80EkfkeihInSTd226JL8fo9ZYLYJyumZGC2mqDIUTuUwi-iOjY7su9q98OMD3aw",
       "installs": "10,000+",
-      "real_installs": 32551,
+      "real_installs": 32554,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/6FIJHybnVspMe1tORbhsZ2iPk2oXdoBIFd34Acr8GVErWGdFlpXYRUAWqHg1BLbqmpzAEpFtDv0IwtxgAN831A",
@@ -16936,7 +17120,7 @@
       "release_date": null,
       "url": "https://play.google.com/store/apps/details?id=com.abi.stamp.flip",
       "found_date": "2026-10-04",
-      "velocity": 1524
+      "velocity": 1527
     },
     {
       "app_id": "com.abi.chilldom",
@@ -17045,7 +17229,7 @@
       "name": "Scrap Fit - Piece By Piece",
       "icon": "https://play-lh.googleusercontent.com/9mVcWSsCoIzJOMI6dScUZSE-DPV0L_Q1RTSCyD7uHI6k0yU4Y5n0P0eZlkg2d1PI9Fdh2G5--mMFjCCyyU2JH9M",
       "installs": "10,000+",
-      "real_installs": 45527,
+      "real_installs": 45528,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/KalrtCsy6QV21eQVejYARh91WUqCTO3aUC5l3ju5O_Gvb9V6keBY3_h9GYb1DPHQB2HKi9KIHxGmFNFouw5JDA",
@@ -17070,7 +17254,7 @@
       "release_date": "2026-06-15",
       "url": "https://play.google.com/store/apps/details?id=com.hollowdogs.piecebypiece",
       "found_date": "2026-10-03",
-      "velocity": 70
+      "velocity": 71
     },
     {
       "app_id": "com.gimica.trafficjam",
@@ -17111,7 +17295,7 @@
       "platform": "iOS",
       "name": "Sand Drop - Color Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/e9/83/3ae9834b-1fc0-514c-c956-a2ce675f0456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 2282,
+      "ratings": 2314,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/ee/28/67ee2864-14bd-dced-f3fc-b1f4b8940eb4/Image_Sequence_014_0000.jpg/320x480bb.jpg",
@@ -17142,8 +17326,8 @@
       "platform": "Android",
       "name": "Card Jam: Tile Solitaire",
       "icon": "https://play-lh.googleusercontent.com/RlEZJsCQmp3m1YiLd3J4XlfY8PJKM8gN6v-4l4wVydV0zimP9wAnReMngMfqyiJz8-JDtQ_m8dDW3NnNAAwlbi8",
-      "installs": "5,000+",
-      "real_installs": 9068,
+      "installs": "10,000+",
+      "real_installs": 10131,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/lvAyv_VST-6sAioUkIlQVHeun1jvayUdyvCUiYGuZTuEV1xixEUzZf1tFgBjMgmLTJMbmia5F8O2M8-l2adrRA",
@@ -17168,7 +17352,7 @@
       "release_date": "2026-08-27",
       "url": "https://play.google.com/store/apps/details?id=com.ig.cardjam.solitaire",
       "found_date": "2026-10-02",
-      "velocity": 1873
+      "velocity": 2936
     },
     {
       "app_id": "com.tripledot.puzzleguess",
@@ -17310,7 +17494,7 @@
       "platform": "iOS",
       "name": "Dream Bay - merge game",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/9c/e9/019ce977-29f1-e3b3-a52b-8c898ab8d064/AppIcon_1-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 912,
+      "ratings": 915,
       "genre": "Board",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/b0/6e/81b06e5f-f4a9-5939-a5ab-7a6450e3e2cf/DBM00047_Tongue_VER_v1_1242x2688_LNG_EN.png/320x480bb.jpg",
@@ -17341,7 +17525,7 @@
       "platform": "iOS",
       "name": "Hidden Objects Game: Find & Go",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/c6/c5/3fc6c507-eed8-ad53-c3ef-af53973b73f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 10116,
+      "ratings": 10227,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/81/89/408189f7-c5ec-ec50-13d4-015d1ad6d816/1.jpg/320x480bb.jpg",
@@ -17374,7 +17558,7 @@
       "name": "PEAK^",
       "icon": "https://play-lh.googleusercontent.com/DZSKjy1pMZ1AiwbW-LLLHdfS-5F-7rOMg0Yp5WaDGPPb_nvLhx1F8aCoggBfE5NoUbpRmaB0Yjb-Aopv4Gl4FQ",
       "installs": "100+",
-      "real_installs": 186,
+      "real_installs": 189,
       "genre": "Health & Fitness",
       "shots": [
         "https://play-lh.googleusercontent.com/vNx1xo6AMnkVJk-OrNH-ukE-fgbVl00u9OPe7uYlh1dPW7OevkwJBVYBzJKUBsCPLQfdZHcQkB7oRQnye4Z7",
@@ -17395,7 +17579,7 @@
       "release_date": null,
       "url": "https://play.google.com/store/apps/details?id=app.peak.peakandroid",
       "found_date": "2026-10-01",
-      "velocity": 14
+      "velocity": 17
     },
     {
       "app_id": "6798071755",
@@ -17403,7 +17587,7 @@
       "platform": "iOS",
       "name": "Rumble Beavers",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/62/76/fb6276e6-7eb1-433f-ae4d-100b1abb1c33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 678,
+      "ratings": 686,
       "genre": "Action",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/d9/ca/98d9ca3b-fb33-6e44-09b0-36b54c254de3/1284x2778_01.jpg/320x480bb.jpg",
@@ -17669,7 +17853,7 @@
       "name": "Peak Life: AI Vedic Astrology",
       "icon": "https://play-lh.googleusercontent.com/KUdx8TZpEFs0j0m-hKd7NXXMb0mCZ7qVx9Jz6Bl1Fsxd366RMWiIKJ3A6TVezn-qsmfeMWgU6MA76NYe42Qe",
       "installs": "10,000+",
-      "real_installs": 46068,
+      "real_installs": 47137,
       "genre": "Lifestyle",
       "shots": [
         "https://play-lh.googleusercontent.com/rH-7ZFTuVOEb_WIP_cafclIs-ISqDrV_amoICbclep--AeRj-_ZuTEtJHZkpTfsKB3SSAI1bFZZGqvAx33yDsg4",
@@ -17688,7 +17872,7 @@
       "release_date": "2026-06-25",
       "url": "https://play.google.com/store/apps/details?id=me.peaklife",
       "found_date": "2026-09-29",
-      "velocity": 5107
+      "velocity": 6176
     },
     {
       "app_id": "com.hotresort.global",
@@ -17794,7 +17978,7 @@
       "platform": "iOS",
       "name": "Tribal Clash",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/71/b8/c571b8c2-4694-7f88-eb9d-a8ddb0aa6434/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
-      "ratings": 1934,
+      "ratings": 1974,
       "genre": "Strategy",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/9d/21/8d9d2144-200e-4a06-76db-5247ffcef401/ip_U4e3b_U9875.png/320x480bb.jpg",
@@ -17858,7 +18042,7 @@
       "platform": "iOS",
       "name": "Scrap Fit - Piece By Piece",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/e7/08/53e70881-4b01-dd07-d1f5-5d3489fcefa6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 32,
+      "ratings": 37,
       "genre": "Games",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/4a/e0/0e4ae069-d3ed-0f91-4cdc-c59c13ee6106/01-first-piece.png/320x480bb.jpg",
@@ -18027,7 +18211,7 @@
       "name": "Sand Blocks: Drop Puzzle",
       "icon": "https://play-lh.googleusercontent.com/LdTwdaH7d_ucLyMsHt21aN7HznGFDRvkpwfe3HAIlGgtmvnR87dRGSxuDdGQMJJNlmhnGeZfw1QrOsCs3QD6dew",
       "installs": "1,000,000+",
-      "real_installs": 1610645,
+      "real_installs": 1621378,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/QWw66kN0VMimmcnWwY-JyWWNFS0LHKCxeH9jKCAud6AVGzyOHYlwQwccww1DINO-FsuXRUkNXBT3pllv6LlRkw",
@@ -18052,7 +18236,7 @@
       "release_date": "2026-08-21",
       "url": "https://play.google.com/store/apps/details?id=com.uncosoft.wordpuzzle",
       "found_date": "2026-09-24",
-      "velocity": 94344
+      "velocity": 105077
     },
     {
       "app_id": "com.fubugames.endlesspuncher",
@@ -18095,7 +18279,7 @@
       "name": "MeowBlock!",
       "icon": "https://play-lh.googleusercontent.com/3GzverPtg8t80M70q53y3p4qUKH6FP7N3z8dyJRszsXgm86td3gyI_eF6tY9tneJHllvXr0_h8TZoJyNloT5cg",
       "installs": "50,000+",
-      "real_installs": 77528,
+      "real_installs": 77537,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/XoMordN6ZzpsIyGNP56DB4wT6Br0dEOj7xgz1x1xcF4A8MWETOCWiPiCob5pP4yNaAIUs4as6zhGPrz6VWZ7",
@@ -18120,7 +18304,7 @@
       "release_date": "2026-06-17",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.shikaku",
       "found_date": "2026-09-24",
-      "velocity": 82
+      "velocity": 91
     },
     {
       "app_id": "and.pentoro.mahjong3d",
@@ -18163,7 +18347,7 @@
       "name": "Association Match 4 Emoji Game",
       "icon": "https://play-lh.googleusercontent.com/a86NFv0rMYKMjhNKGKViZ2j9qZsDAorD0n8c2d8j8UDZhHOae1Tqfxlgtw4LgwF4JbM1r7VpO-pzhNeTCX2bOg",
       "installs": "100,000+",
-      "real_installs": 182265,
+      "real_installs": 184103,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/6yPhYfaIPVM9KjJrq-th2kyCbRNnxHJLOwnM9LRHWCChcQszhuLme-K4Xsl83kIczdRdojMbKaeTXyMIW2FWmjM",
@@ -18188,7 +18372,7 @@
       "release_date": "2026-07-23",
       "url": "https://play.google.com/store/apps/details?id=com.zm.ameg",
       "found_date": "2026-09-24",
-      "velocity": 8445
+      "velocity": 10283
     },
     {
       "app_id": "com.tripledot.wordbuilder",
@@ -18265,7 +18449,7 @@
       "name": "Catedrop: Card Puzzle",
       "icon": "https://play-lh.googleusercontent.com/wNmwN3dAJkbjZqe0DSMra_XFaB41NyMFAhYhAfBT7Lxad980xJ4U3KpioivfyNP_vS205pbTWsIMO-wba-IM",
       "installs": "1,000,000+",
-      "real_installs": 1627253,
+      "real_installs": 1637001,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/eCtsG6MNL_j3dWkOTpsIHtfHlq6Tp6NTfHE9AOgAqzKBx_fJtWpueSB3XPC6w4QJ_ofKvyws0rRO8AJKt_29CQ",
@@ -18290,7 +18474,7 @@
       "release_date": "2026-07-10",
       "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.dropcategory",
       "found_date": "2026-09-24",
-      "velocity": 154784
+      "velocity": 164532
     },
     {
       "app_id": "match.word.solitaire.associations.blockpuzzle",
@@ -18422,7 +18606,7 @@
       "name": "Hidden Fest: Words in Pictures",
       "icon": "https://play-lh.googleusercontent.com/JeR0uVxdnWWahNY0h-zjIeNTDQnXaOOZf1vdiH2R55zFPIZCN5HgV--kFkvpg6Ux7B9VWLlJAmSHp8-g8bmChxo",
       "installs": "1,000,000+",
-      "real_installs": 2253523,
+      "real_installs": 2268023,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/bfBSo1wZziBnIyu3vG-M0jJuk6Q-MJ5p9F1sxFLhhrIcTjhdm03pv-F4zTZsqSjLSBAbssv2DM5RHW9JCjYanw",
@@ -18447,7 +18631,7 @@
       "release_date": "2026-08-26",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.hiddenfest",
       "found_date": "2026-09-23",
-      "velocity": 115039
+      "velocity": 129539
     },
     {
       "app_id": "com.gimica.blockarenapuzzle",
@@ -18723,7 +18907,7 @@
       "platform": "iOS",
       "name": "Idle Trash Masters",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/c5/48/47c5481f-a6d1-5bf9-c9ae-b19c88b819a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 238,
+      "ratings": 246,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/f5/27/d5f52737-4772-10f4-f958-ecaeee3e5fc1/1.png/320x480bb.jpg",
@@ -18851,7 +19035,7 @@
       "platform": "iOS",
       "name": "Tiny War: Kingdom Defense",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/57/44/6f5744ac-a614-5619-e253-a38344c6659d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 118,
+      "ratings": 123,
       "genre": "Simulation",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/a8/43/f3a8437e-04a9-940e-c897-b147aa9498b8/01_KV_2796x1290_EN.jpg/320x480bb.jpg",
@@ -19009,7 +19193,7 @@
       "platform": "iOS",
       "name": "Tiki Smash!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/d3/1c/9fd31caf-0104-106a-9be5-d93b175ba0e7/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.jpg",
-      "ratings": 1357,
+      "ratings": 1374,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/13/cc/8313cc91-9b24-da4a-e595-02c3fbb0fb11/TikiSmash_1242x2688_1.png/320x480bb.jpg",
@@ -19143,7 +19327,7 @@
       "name": "Voxel Flow 3D: Cube Blast",
       "icon": "https://play-lh.googleusercontent.com/mbb6a6w56mAL0IRbpuTZaI7e09DYqy2-o9tYoMLyBwjOKWqgrlaE3lOMEYnuVipdFqLP-DCvr_BFbW-OJ0HepTU",
       "installs": "100,000+",
-      "real_installs": 172187,
+      "real_installs": 173920,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/w_UlNJZZNeUdWbWxRFAQ3__-XKtVW14vp6Ietbcyd6esYo1nsYy0DtiFNR0W6prKITuRgIautgRXWflPXrjk",
@@ -19167,7 +19351,7 @@
       "release_date": "2026-06-12",
       "url": "https://play.google.com/store/apps/details?id=and.lhhpub.cube.blast",
       "found_date": "2026-09-15",
-      "velocity": 7511
+      "velocity": 9244
     },
     {
       "app_id": "com.zm.gems",
@@ -19176,7 +19360,7 @@
       "name": "Gem Mosaic: 3D Sort Puzzle",
       "icon": "https://play-lh.googleusercontent.com/dfrGSlcSnZD-jE_O3BDtmlN2DasM_z3Qn0wuXA44tylA7dCqLa4-CVgwMgvaFwxkaHNKOXZD_VdlODfrF78qyQ",
       "installs": "10,000+",
-      "real_installs": 14642,
+      "real_installs": 14644,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/n10mifX7gVyTqSdLvay361T4T8ru5rTMxztcA0r3UJ4TrjmVEPWwV3vMIwM2w5ZHXMHxyRfG4eXr3K7-uoJ5cA",
@@ -19201,7 +19385,7 @@
       "release_date": "2026-06-23",
       "url": "https://play.google.com/store/apps/details?id=com.zm.gems",
       "found_date": "2026-09-15",
-      "velocity": 36
+      "velocity": 38
     },
     {
       "app_id": "com.AppFore.BubbleWordJam",
@@ -19210,7 +19394,7 @@
       "name": "Bubble Word Jam",
       "icon": "https://play-lh.googleusercontent.com/fdcTtmp3L4Z9fNbcWyjD3X7BZpzfpsxvQAMqBk3lM1y8yHoax5oIFUmVbwKToeSB-KWoB9htq2r-INGq7nQMKg",
       "installs": "1,000,000+",
-      "real_installs": 2036257,
+      "real_installs": 2038121,
       "genre": "Word",
       "shots": [
         "https://play-lh.googleusercontent.com/EqO6KL4FMUkrBD6gLl2qqzTJ-f8dbVPLxfkvVJ_RmSUOYmbuU6QuUs3LD50tqXjgVnZhZUce__SOBl1NVuvYNI8",
@@ -19234,7 +19418,7 @@
       "release_date": "2026-05-06",
       "url": "https://play.google.com/store/apps/details?id=com.AppFore.BubbleWordJam",
       "found_date": "2026-09-15",
-      "velocity": 7563
+      "velocity": 9427
     },
     {
       "app_id": "com.gurupuzzle.find.go.hidden.objects",
@@ -19376,7 +19560,7 @@
       "platform": "iOS",
       "name": "Sand Hole: Block Sort Jam",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/a2/4a/36a24ab0-1c34-ee11-a5cf-b69da77f2801/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 4453,
+      "ratings": 4544,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/73/0b/ce730bcb-5265-68b8-5aae-db97c343137f/1320x2868_1.png/320x480bb.jpg",
@@ -19533,7 +19717,7 @@
       "platform": "iOS",
       "name": "Card Jam Solitaire Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/41/7b/d0417b33-8f12-9ccf-ec20-833dfcacb69f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 3,
+      "ratings": 5,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/3d/5a/1b3d5a92-c7a9-f0bd-a5c1-c632d528e31f/2608_CardJamSolitaireAndroid_LH_SS_Default_1242x2688_1.png/320x480bb.jpg",
@@ -19598,7 +19782,7 @@
       "platform": "iOS",
       "name": "Bee Flow!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/b2/fb/97b2fb55-35d1-8f2f-3b4b-19fff9c5978a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 2646,
+      "ratings": 2675,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/77/48/5377484f-9e50-9d46-87ab-78dd801ea2d1/1242X2688_A4.jpg/320x480bb.jpg",
@@ -19777,7 +19961,7 @@
       "platform": "iOS",
       "name": "Artie's Jigsaw Adventure",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/0e/80/110e80d4-cc98-e985-6810-bb506290ea39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 2630,
+      "ratings": 2653,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/40/8e/97408eb5-c2de-52af-610e-034c484b9b8a/Screenshot_1.png/320x480bb.jpg",
@@ -19806,7 +19990,7 @@
       "platform": "iOS",
       "name": "Astro Merge",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/c6/99/b2c6999a-6d0b-3443-74ac-d22e993f3a0d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 1017,
+      "ratings": 1022,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/2f/cf/ff2fcfff-43ef-7cb4-3424-fe35008ba6b7/1260x2736_Screenshot_1.png/320x480bb.jpg",
@@ -19835,7 +20019,7 @@
       "platform": "iOS",
       "name": "Do Not Pop!",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/d8/51/58d851ff-bf34-ea22-8e2f-ad523b70f336/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 2803,
+      "ratings": 2812,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/a8/14/68a81442-0c9b-ed75-3375-cbc6dae25dcc/iphone_screenshot_1.jpg/320x480bb.jpg",
@@ -19927,7 +20111,7 @@
       "platform": "iOS",
       "name": "Association Cube",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/87/e3/1287e361-7c54-8217-aba8-3f11a3106df2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 732,
+      "ratings": 792,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/3f/ef/f73fefda-fc18-e270-8aef-eeca9ab7036f/Screen1_1242x2688.jpg/320x480bb.jpg",
@@ -20070,7 +20254,7 @@
       "platform": "iOS",
       "name": "Arrow 3D Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/66/9a/b8669a2b-6871-b671-4d8d-c4af3cd6799e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 22320,
+      "ratings": 22471,
       "genre": "Board",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/d1/92/dbd19288-8048-586e-a2ca-41e45e08594e/01.png/320x480bb.jpg",
@@ -20102,7 +20286,7 @@
       "platform": "iOS",
       "name": "Sand Traffic Fever",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/77/c5/5377c507-c29c-ded5-6af2-ba4ac507fa9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 3462,
+      "ratings": 3483,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/5c/33/8c5c3315-c8dc-5034-d061-27de8d79503a/KakaoTalk_Image_2026-08-27-19-19-48_001_1.png/320x480bb.jpg",
@@ -20168,7 +20352,7 @@
       "platform": "iOS",
       "name": "Cat Pack Heroes",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/61/bd/a561bdef-f7fa-dc7f-d653-2f59a4dbb574/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 537,
+      "ratings": 539,
       "genre": "Adventure",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/9b/a3/449ba3a4-5a3b-b4c7-cb77-4a65ae20d249/IOS_6.5_1.png/320x480bb.jpg",
@@ -20295,7 +20479,7 @@
       "platform": "iOS",
       "name": "Voxel Flow 3D: Cube Blast",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/8f/ed/9c8fed81-b1a6-63ff-52e3-bd298b0f309f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 87,
+      "ratings": 92,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/10/51/90105190-7146-4c60-3615-4a79e7051c2e/VF_SS1.png/392x696bb.png",
@@ -20327,7 +20511,7 @@
       "name": "Family Tales: Merge & Design",
       "icon": "https://play-lh.googleusercontent.com/7NkpY-w5P9mQlscs4VImXi9LtNUbflMDwSC7ay1MSCZRpUGgjNxwCNyRxY54CQLy2E7k7lhYMzp_I7FRG9udmYc",
       "installs": "100,000+",
-      "real_installs": 201381,
+      "real_installs": 201415,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/f6oME7N5L1qaNosandLFn3DbrFdTqNWSGsGYXc7qrzkBCBvfY6qX9QsJnzRo1HuszSs7fB80aDz62jLHFr4j",
@@ -20351,7 +20535,7 @@
       "release_date": "2026-07-17",
       "url": "https://play.google.com/store/apps/details?id=com.designingcozyhome.global",
       "found_date": "2026-08-29",
-      "velocity": 374
+      "velocity": 408
     },
     {
       "app_id": "6800324129",
@@ -20546,7 +20730,7 @@
       "platform": "iOS",
       "name": "PawBlock! - Sort Color Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/34/65/23346576-f425-9808-72d8-4f49b5db228d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 4671,
+      "ratings": 4680,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/8e/56/cf8e56e7-90c3-c7ce-f7a2-add7e6e852eb/Level367-2.png/320x480bb.jpg",
@@ -20645,7 +20829,7 @@
       "name": "Angry Smash",
       "icon": "https://play-lh.googleusercontent.com/k4AB_lN-hyvN-ZrkQSvW24AAmGFbuHG81wLfY-n9S_jMFsgZf_UjtUtfLsHDxVLX3HKjx3sZuht4sUefe6QX",
       "installs": "1,000,000+",
-      "real_installs": 1503758,
+      "real_installs": 1517243,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/VmI3TVDki84nbTCkObfJ3UKRA44VvyNqu8cBDJRPP76y2MTW8uH5ZXPTQS0ii9xQp1wt_yrT8yFxfEJDvICeHw",
@@ -20670,7 +20854,7 @@
       "release_date": "2026-07-21",
       "url": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
       "found_date": "2026-08-27",
-      "velocity": 99894
+      "velocity": 113379
     },
     {
       "app_id": "com.gimica.jigsaw",
@@ -20906,7 +21090,7 @@
       "platform": "iOS",
       "name": "Fruit Merge Drop",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/d6/a4/02d6a470-ac71-bcf1-174e-6dbabd98f55d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 4888,
+      "ratings": 4899,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/b4/88/82b488b6-0655-85b5-5ca0-81d7f6a232e0/1260-x-2736-Screenshot-1.png/320x480bb.jpg",
@@ -21118,7 +21302,7 @@
       "platform": "iOS",
       "name": "Splash Buster",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/6a/5b/f76a5b7f-93b1-ff6d-3169-8cb3d408e470/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "ratings": 23531,
+      "ratings": 23787,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/5e/ec/8b5eec90-712a-5290-43a2-acf71a64dc85/iPhone__U5c4f_U5e55_U622a_U56fe_1320x2868_1.png/320x480bb.jpg",
@@ -21151,7 +21335,7 @@
       "name": "Hex Takeover",
       "icon": "https://play-lh.googleusercontent.com/EnqhfzomJ2ZvCe7iyUXaui_DsHzzCUFl4fIbzs8qCN3WlvYmZKBuRMM-RmsVVh8REQTDD8elQDOTDrFoKEuIcg",
       "installs": "1,000,000+",
-      "real_installs": 1188079,
+      "real_installs": 1188235,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/FDdr81t_Au0O8-jU1Wl-zfepeYoSw9hiM6nPd-n1rmP0I3ISyTSYxI7ycKT4ApLS0pw8ldWLVYH2F-10VndBXQ",
@@ -21176,7 +21360,7 @@
       "release_date": "2021-09-07",
       "url": "https://play.google.com/store/apps/details?id=com.GameWorthy.HexTakeover",
       "found_date": "2026-08-22",
-      "velocity": 1179
+      "velocity": 1335
     },
     {
       "app_id": "com.peakandski.app",
@@ -21363,7 +21547,7 @@
       "platform": "iOS",
       "name": "Sand Blocks: Drop Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/05/62/6b05626e-2b5a-5ca8-d2e2-619a90e07a14/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 24773,
+      "ratings": 24901,
       "genre": "Puzzle",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/ed/be/23edbe00-b30f-f082-b60b-29505e195e90/Frame_487.png/320x480bb.jpg",
@@ -21396,7 +21580,7 @@
       "name": "Car Sort: Color Puzzle",
       "icon": "https://play-lh.googleusercontent.com/dbDWQyuYW1A_LEyUjHekXzMT5tSgVlYttY_eIeMJxAHlTZcndTGfOKq4vMMKMJYvViZetQfnv-rfnkhXiPolLg",
       "installs": "1,000,000+",
-      "real_installs": 1726534,
+      "real_installs": 1739572,
       "genre": "Puzzle",
       "shots": [
         "https://play-lh.googleusercontent.com/QsyIvXgb394d3KPA8GtLK1Xh6k4foLrgaXG_VxXt04X-z0vmjrfXfhhnTvoweR-Rp0-NagK_-4E4bRDq4h5FoLU",
@@ -21421,7 +21605,7 @@
       "release_date": "2026-04-17",
       "url": "https://play.google.com/store/apps/details?id=com.duykanbakay.carconveyortransfer",
       "found_date": "2026-08-21",
-      "velocity": 106466
+      "velocity": 119504
     },
     {
       "app_id": "tk.jewels.rush",
@@ -21464,7 +21648,7 @@
       "name": "VolleyCraft",
       "icon": "https://play-lh.googleusercontent.com/iQdynMz1CTIQxcItRj3PuQNH8MouRXvj-ZEE472GcsJeut2By_5rtHF53qC2HR7xsumlqMnWq2BrR1UzM_LK",
       "installs": "100,000+",
-      "real_installs": 376244,
+      "real_installs": 376253,
       "genre": "Strategy",
       "shots": [
         "https://play-lh.googleusercontent.com/XwBzAGq9B6Dz0UXGFHbUWwhYFQno8MfPA55AqOVG54I7ARYJeq7VOgkhV-c5IGsiMCtUq-e3pJMdK9acP_hRpg",
@@ -21489,7 +21673,7 @@
       "release_date": "2025-10-08",
       "url": "https://play.google.com/store/apps/details?id=com.ArcaneBlast.VolleyCraft",
       "found_date": "2026-08-21",
-      "velocity": 12391
+      "velocity": 12400
     },
     {
       "app_id": "com.gentlegame.flyingcut",
@@ -21498,7 +21682,7 @@
       "name": "Flying Cut",
       "icon": "https://play-lh.googleusercontent.com/XNb6Wcca6dweyFLtXRf3Bx8DNYCobJ-mChiZAVkqNQclRhA20OztS_eRDcFywgxOy8nc2A8IIajPb3FtJ5ZwtA",
       "installs": "1,000,000+",
-      "real_installs": 3057751,
+      "real_installs": 3057793,
       "genre": "Arcade",
       "shots": [
         "https://play-lh.googleusercontent.com/C0Bx29AksuXL5xcUTYAAmyawxgJFA3JzkLFeNeMVhFTC2W5QCkVFvAyi8G72S-7D5AOZVpKIu3SuLd7nHRZxmg",
@@ -21523,7 +21707,7 @@
       "release_date": "2022-12-07",
       "url": "https://play.google.com/store/apps/details?id=com.gentlegame.flyingcut",
       "found_date": "2026-08-21",
-      "velocity": 254
+      "velocity": 296
     },
     {
       "app_id": "com.voxgames.supersword",
@@ -22076,7 +22260,7 @@
       "name": "Idle Cat Gunner: Shooter RPG",
       "icon": "https://play-lh.googleusercontent.com/n-EqijO8FzcXGndQGsc_KWGYnFpF9Hd0sxlq813qhcmRtG9ZFbptOIXuaK3OnlzmKE0zfxxChlyMM_cc_2SW",
       "installs": "5,000,000+",
-      "real_installs": 5573392,
+      "real_installs": 5596600,
       "genre": "Casual",
       "shots": [
         "https://play-lh.googleusercontent.com/hbwgLP2xmUdqPGEreb974pwBmMjS36i4uysuiGASd1BQNpexhrDH4qKA48u9zhd0O-8A7lL6bsSo5siwp3dxcg",
@@ -22101,7 +22285,7 @@
       "release_date": "2026-04-18",
       "url": "https://play.google.com/store/apps/details?id=com.Chodun.CatGunner",
       "found_date": "2026-08-21",
-      "velocity": 187757
+      "velocity": 210965
     },
     {
       "app_id": "com.nep.tr.hybrid.catbusjam",
@@ -22905,7 +23089,7 @@
       "platform": "iOS",
       "name": "One Line: Pattern Puzzle",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/9a/a1/7a9aa1a4-b16e-fb8c-24a2-379325be09b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "ratings": 625,
+      "ratings": 630,
       "genre": "Casual",
       "shots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/84/17/80841768-7750-a45b-2595-cbb4c3d45677/1260-x-2736-Screenshot-1.png/320x480bb.jpg",
@@ -23131,44 +23315,10 @@
       "url": "https://play.google.com/store/apps/details?id=com.superplay.superjelly",
       "found_date": "2026-08-19",
       "velocity": 0
-    },
-    {
-      "app_id": "com.crazylabs.diamond.paint.by.number",
-      "developer": "Crazy Labs",
-      "platform": "Android",
-      "name": "Diamond Painting ASMR Coloring",
-      "icon": "https://play-lh.googleusercontent.com/D25bqHlhD6mZaHj53YbGiX-4BYjhh9cEtIEwWhu4NqzIqkjKkUrGLkV07ryBCl4sjH_AGof3mQFKxkc9CfBUSQ",
-      "installs": "50,000,000+",
-      "real_installs": 62173860,
-      "genre": "Simulation",
-      "shots": [
-        "https://play-lh.googleusercontent.com/lIxWAVpPlLdja_vA-KGmtcQmyMz8U5u7oR3vUUqSdgwWQUNbPLLEcc_ZVVv4-6RRomkjSybByoc28JuVi7pa",
-        "https://play-lh.googleusercontent.com/UrMQzmtnICOFzVXkhasxVd34suZvpTj_3fzimuwHWm9wJHQFPAXc_QQ3pdPCYBAuU4K_ZI3D4ipG_FBa2qdL",
-        "https://play-lh.googleusercontent.com/DqsctAKFJwmrhxw9LTTPqi-y9a5mN_PWw-69IxZ_0V2o1sY5x0aWFSbL7bR0q8-PK2aojmNpH_4_nOl_GM_2yQY",
-        "https://play-lh.googleusercontent.com/e6KsZGMpM0y2NNxBA-9ajx4d3ywxAs2L08m-S-w7LJ5kH4fPdxFL-nYfnZhR83rhYQ4F6Rd2de-lu0aa-BXOzQ"
-      ],
-      "regions": [
-        "au",
-        "br",
-        "ca",
-        "gb",
-        "id",
-        "mx",
-        "ph",
-        "tr",
-        "us",
-        "vn"
-      ],
-      "size": "Varies with device",
-      "iap_info": "$4.99 - $49.99 per item",
-      "release_date": "2021-01-06",
-      "url": "https://play.google.com/store/apps/details?id=com.crazylabs.diamond.paint.by.number",
-      "found_date": "2026-08-18",
-      "velocity": 53040
     }
   ],
   "run": {
-    "finished_at": "2026-12-16 21:46",
+    "finished_at": "2026-12-17 16:50",
     "complete": true,
     "ios_failures": 0,
     "android_failures": 0,
