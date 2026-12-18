@@ -60578,8 +60578,16 @@
     "6818143682": {
         "name": "ShikaBlocks: Puzzle Game",
         "regions": [
+            "au",
             "br",
-            "us"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6820913986": {
@@ -61226,8 +61234,11 @@
         "name": "Food Ninja - Slice 3D",
         "regions": [
             "au",
+            "ca",
+            "gb",
             "id",
-            "ph"
+            "ph",
+            "us"
         ]
     },
     "com.abi.perfect.packing": {
@@ -61536,65 +61547,196 @@
     "6833852360": {
         "name": "Emoji Evolve",
         "regions": [
-            "br",
-            "tr",
-            "id",
-            "ca",
-            "us",
             "au",
-            "mx",
-            "vn",
+            "br",
+            "ca",
             "gb",
-            "ph"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6758296166": {
         "name": "Math Crossword Number Puzzle +",
         "regions": [
-            "br",
-            "tr",
-            "id",
-            "ca",
-            "us",
             "au",
-            "mx",
-            "vn",
+            "br",
+            "ca",
             "gb",
-            "ph"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6819987305": {
         "name": "Chainsaw Man Devil Crush",
         "regions": [
-            "br",
-            "tr",
-            "id",
-            "ca",
-            "us",
             "au",
-            "mx",
-            "vn",
+            "br",
+            "ca",
             "gb",
-            "ph"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "jp.co.goodroid.chaincrush": {
         "name": "Chainsaw Man Devil Crush",
         "regions": [
-            "br",
-            "tr",
-            "id",
-            "ca",
-            "us",
             "au",
-            "mx",
-            "vn",
+            "br",
+            "ca",
             "gb",
-            "ph"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "jp.co.goodroid.hyper.puzzle.yarncatch2": {
         "name": "Unravel the Yarn",
+        "regions": [
+            "us"
+        ]
+    },
+    "6818141625": {
+        "name": "My KeyCap - ASMR Clicker",
+        "regions": [
+            "us",
+            "br"
+        ]
+    },
+    "6785920051": {
+        "name": "Farm Defense: Wolf Siege",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "6838203800": {
+        "name": "Yarn Sort Craze!",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "6833767677": {
+        "name": "Happy Tidy Room",
+        "regions": [
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.play.shredderjam": {
+        "name": "Crumble Jam",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.tripledot.mythosfenrir": {
+        "name": "Tidy Nook: Organize",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.word.jam.puzzle": {
+        "name": "Word Jam Puzzle",
+        "regions": [
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.hg.cubefever": {
+        "name": "Cube Fever 3D",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.peoplefun.wordhexatiles": {
+        "name": "Wordscapes Hex",
+        "regions": [
+            "vn",
+            "au",
+            "mx",
+            "ca",
+            "ph",
+            "tr",
+            "br",
+            "id",
+            "gb",
+            "us"
+        ]
+    },
+    "com.slg.msrnew": {
+        "name": "Mafia Sniper Revenge",
         "regions": [
             "us"
         ]
