@@ -55974,9 +55974,16 @@
     "com.oakever.ring": {
         "name": "Rolling Rings",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
             "ph",
-            "us"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.superplaystudios.merge": {
@@ -58767,7 +58774,14 @@
     "6764271702": {
         "name": "Rolling Together!",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
             "us"
         ]
     },
@@ -61749,31 +61763,31 @@
     "com.abi.feast.hotpot.sort": {
         "name": "Hotpot Hour: Feast Sort",
         "regions": [
-            "gb",
-            "ca",
-            "ph",
-            "us",
-            "br",
             "au",
-            "vn",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.abi.smart.slice": {
         "name": "Smart Slice!",
         "regions": [
-            "gb",
-            "ca",
-            "ph",
-            "us",
-            "br",
             "au",
-            "vn",
+            "br",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.easybrain.tangle.puzzle.game": {
@@ -61810,6 +61824,36 @@
         "name": "Cat Rider",
         "regions": [
             "us"
+        ]
+    },
+    "6837197997": {
+        "name": "Juice Loop - Fruit Sort Puzzle",
+        "regions": [
+            "au",
+            "gb",
+            "us",
+            "mx",
+            "tr",
+            "ph",
+            "id",
+            "vn",
+            "ca",
+            "br"
+        ]
+    },
+    "com.nebula.fuzzyfit": {
+        "name": "Fuzzy Fit",
+        "regions": [
+            "au",
+            "gb",
+            "us",
+            "mx",
+            "tr",
+            "ph",
+            "id",
+            "vn",
+            "ca",
+            "br"
         ]
     }
 }
