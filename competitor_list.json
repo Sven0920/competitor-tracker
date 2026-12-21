@@ -50574,7 +50574,8 @@
             "mx",
             "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "co.peakessential.pe": {
@@ -50974,7 +50975,8 @@
             "mx",
             "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "com.amzg.sweet.cafe": {
@@ -61633,7 +61635,10 @@
         "name": "My KeyCap - ASMR Clicker",
         "regions": [
             "br",
-            "us"
+            "id",
+            "mx",
+            "us",
+            "vn"
         ]
     },
     "6785920051": {
@@ -61830,30 +61835,69 @@
         "name": "Juice Loop - Fruit Sort Puzzle",
         "regions": [
             "au",
-            "gb",
-            "us",
-            "mx",
-            "tr",
-            "ph",
-            "id",
-            "vn",
+            "br",
             "ca",
-            "br"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nebula.fuzzyfit": {
         "name": "Fuzzy Fit",
         "regions": [
             "au",
-            "gb",
-            "us",
-            "mx",
-            "tr",
-            "ph",
-            "id",
-            "vn",
+            "br",
             "ca",
-            "br"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6847269440": {
+        "name": "Tidy Up! - Clean The Room",
+        "regions": [
+            "ph",
+            "gb",
+            "tr",
+            "mx",
+            "br",
+            "ca",
+            "us",
+            "au",
+            "id"
+        ]
+    },
+    "6814756734": {
+        "name": "2048 Puzzle Fun",
+        "regions": [
+            "ph",
+            "gb",
+            "tr",
+            "mx",
+            "ca",
+            "au"
+        ]
+    },
+    "com.mfs.global": {
+        "name": "Last Stand",
+        "regions": [
+            "ph",
+            "gb",
+            "tr",
+            "mx",
+            "br",
+            "ca",
+            "us",
+            "au",
+            "id"
         ]
     }
 }
