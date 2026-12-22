@@ -54438,7 +54438,8 @@
             "mx",
             "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "com.bubble.fish.sort.puzzle": {
@@ -55730,6 +55731,7 @@
             "id",
             "mx",
             "ph",
+            "tr",
             "us",
             "vn"
         ]
@@ -61345,7 +61347,10 @@
         "regions": [
             "au",
             "ca",
-            "gb"
+            "gb",
+            "mx",
+            "tr",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.armyrush": {
@@ -61634,9 +61639,14 @@
     "6818141625": {
         "name": "My KeyCap - ASMR Clicker",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
             "id",
             "mx",
+            "ph",
+            "tr",
             "us",
             "vn"
         ]
@@ -61864,40 +61874,145 @@
     "6847269440": {
         "name": "Tidy Up! - Clean The Room",
         "regions": [
-            "ph",
-            "gb",
-            "tr",
-            "mx",
+            "au",
             "br",
             "ca",
-            "us",
-            "au",
-            "id"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6814756734": {
         "name": "2048 Puzzle Fun",
         "regions": [
-            "ph",
-            "gb",
-            "tr",
-            "mx",
+            "au",
             "ca",
-            "au"
+            "gb",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.mfs.global": {
         "name": "Last Stand",
         "regions": [
-            "ph",
-            "gb",
-            "tr",
-            "mx",
+            "au",
             "br",
             "ca",
-            "us",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
+        ]
+    },
+    "325924444": {
+        "name": "Subway Korea",
+        "regions": [
             "au",
-            "id"
+            "gb",
+            "mx",
+            "vn",
+            "us",
+            "br",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "6758054314": {
+        "name": "Bubble Chef: Cuisine Conundrum",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "us",
+            "tr",
+            "ph",
+            "ca"
+        ]
+    },
+    "6839875988": {
+        "name": "Block Blast Lite",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "us",
+            "br",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "6845125578": {
+        "name": "Wordscapes Hex",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "vn",
+            "us",
+            "br",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "com.abi.feast.hotpot.sort.jam": {
+        "name": "Hotpot Hour: Feast Sort",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "us",
+            "br",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "com.dopify.hotpot.sort": {
+        "name": "Hotpot Sort",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "vn",
+            "us",
+            "br",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "com.moonactive.sortperfect": {
+        "name": "Sort Perfect!",
+        "regions": [
+            "au",
+            "gb",
+            "mx",
+            "us",
+            "tr",
+            "id",
+            "ph",
+            "ca"
+        ]
+    },
+    "jp.co.goodroid.hyper.jewelcube3d": {
+        "name": "Jewel Cube 3D",
+        "regions": [
+            "us"
         ]
     }
 }
