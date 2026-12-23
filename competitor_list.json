@@ -48424,6 +48424,7 @@
             "au",
             "ca",
             "gb",
+            "ph",
             "us"
         ]
     },
@@ -54950,10 +54951,15 @@
         "name": "HypeReels - Short Drama & TV",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
+            "id",
+            "mx",
             "ph",
-            "us"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "and.lihuhu.mow.mania": {
@@ -60207,6 +60213,7 @@
     "com.playstrom.shikblock": {
         "name": "ShikaBlocks — Number Puzzle",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -61915,104 +61922,187 @@
         "name": "Subway Korea",
         "regions": [
             "au",
-            "gb",
-            "mx",
-            "vn",
-            "us",
             "br",
-            "tr",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6758054314": {
         "name": "Bubble Chef: Cuisine Conundrum",
         "regions": [
             "au",
+            "ca",
             "gb",
             "mx",
-            "us",
-            "tr",
             "ph",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "6839875988": {
         "name": "Block Blast Lite",
         "regions": [
             "au",
-            "gb",
-            "mx",
-            "us",
             "br",
-            "tr",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "6845125578": {
         "name": "Wordscapes Hex",
         "regions": [
             "au",
-            "gb",
-            "mx",
-            "vn",
-            "us",
             "br",
-            "tr",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.abi.feast.hotpot.sort.jam": {
         "name": "Hotpot Hour: Feast Sort",
         "regions": [
             "au",
-            "gb",
-            "mx",
-            "us",
             "br",
-            "tr",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "com.dopify.hotpot.sort": {
         "name": "Hotpot Sort",
         "regions": [
             "au",
-            "gb",
-            "mx",
-            "vn",
-            "us",
             "br",
-            "tr",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.moonactive.sortperfect": {
         "name": "Sort Perfect!",
         "regions": [
             "au",
+            "ca",
             "gb",
-            "mx",
-            "us",
-            "tr",
             "id",
+            "mx",
             "ph",
-            "ca"
+            "tr",
+            "us"
         ]
     },
     "jp.co.goodroid.hyper.jewelcube3d": {
         "name": "Jewel Cube 3D",
         "regions": [
             "us"
+        ]
+    },
+    "6847670522": {
+        "name": "Dig Hero!",
+        "regions": [
+            "us"
+        ]
+    },
+    "6833409758": {
+        "name": "Dust Dash — Vacuum Cleaning",
+        "regions": [
+            "br",
+            "us"
+        ]
+    },
+    "com.abi.wool.drop": {
+        "name": "Wool Drop!",
+        "regions": [
+            "ph",
+            "au",
+            "br",
+            "ca",
+            "us",
+            "id",
+            "mx",
+            "gb",
+            "tr"
+        ]
+    },
+    "com.bbl.fillcolorblocks": {
+        "name": "Block Reveal! - Pixel Puzzle",
+        "regions": [
+            "ph",
+            "au",
+            "vn",
+            "br",
+            "ca",
+            "us",
+            "id",
+            "mx",
+            "gb",
+            "tr"
+        ]
+    },
+    "com.ig.buscapes": {
+        "name": "Buscapes: Pixel Traffic!",
+        "regions": [
+            "ph",
+            "au",
+            "br",
+            "ca",
+            "us",
+            "id",
+            "mx",
+            "gb",
+            "tr"
+        ]
+    },
+    "jp.co.goodroid.hyper.blockshapetrace": {
+        "name": "Block Shape Trace",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.monosort": {
+        "name": "Mono Sort",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.brain.family.joygame": {
+        "name": "Brain Puzzle 4: Family Frenzy",
+        "regions": [
+            "ph",
+            "au",
+            "vn",
+            "br",
+            "ca",
+            "us",
+            "id",
+            "mx",
+            "gb",
+            "tr"
         ]
     }
 }
