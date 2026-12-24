@@ -35009,6 +35009,7 @@
             "au",
             "br",
             "ca",
+            "gb",
             "id",
             "mx",
             "ph",
@@ -54716,8 +54717,16 @@
     "6814700730": {
         "name": "Star Returns: Merge & Story",
         "regions": [
+            "au",
+            "br",
             "ca",
-            "gb"
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6819211969": {
@@ -55674,8 +55683,16 @@
     "io.whitesharx.nebula": {
         "name": "Ratfall — Plague Survival",
         "regions": [
+            "au",
             "br",
-            "us"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6775941016": {
@@ -59992,6 +60009,7 @@
         "name": "Harvest Valley : Merge & Farm",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
             "tr"
@@ -60118,6 +60136,7 @@
         "name": "Harvest Valley: Merge & Farm",
         "regions": [
             "au",
+            "br",
             "ca",
             "gb",
             "tr"
@@ -60214,7 +60233,10 @@
         "name": "ShikaBlocks — Number Puzzle",
         "regions": [
             "br",
-            "us"
+            "id",
+            "ph",
+            "us",
+            "vn"
         ]
     },
     "com.tripledot.tilepop": {
@@ -60833,7 +60855,16 @@
     "6812767063": {
         "name": "Angry Birds Smash!",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.puffer.basedemolish": {
@@ -61408,7 +61439,16 @@
     "com.cyphergames.absmash": {
         "name": "Angry Birds Smash",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6756030804": {
@@ -62038,44 +62078,44 @@
     "com.abi.wool.drop": {
         "name": "Wool Drop!",
         "regions": [
-            "ph",
             "au",
             "br",
             "ca",
-            "us",
+            "gb",
             "id",
             "mx",
-            "gb",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.bbl.fillcolorblocks": {
         "name": "Block Reveal! - Pixel Puzzle",
         "regions": [
-            "ph",
             "au",
-            "vn",
             "br",
             "ca",
-            "us",
+            "gb",
             "id",
             "mx",
-            "gb",
-            "tr"
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.ig.buscapes": {
         "name": "Buscapes: Pixel Traffic!",
         "regions": [
-            "ph",
             "au",
             "br",
             "ca",
-            "us",
+            "gb",
             "id",
             "mx",
-            "gb",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "jp.co.goodroid.hyper.blockshapetrace": {
@@ -62093,16 +62133,129 @@
     "com.brain.family.joygame": {
         "name": "Brain Puzzle 4: Family Frenzy",
         "regions": [
-            "ph",
             "au",
-            "vn",
             "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "6833856494": {
+        "name": "Bump & Park - Puzzle Game",
+        "regions": [
+            "gb",
+            "ph",
+            "vn",
             "ca",
             "us",
             "id",
+            "tr",
             "mx",
+            "br",
+            "au"
+        ]
+    },
+    "6836723153": {
+        "name": "Bingo Dreams: Live Bingo Games",
+        "regions": [
             "gb",
-            "tr"
+            "vn",
+            "ca",
+            "us",
+            "tr",
+            "mx",
+            "br"
+        ]
+    },
+    "6827012118": {
+        "name": "Cube Arrows - 3D Block Escape",
+        "regions": [
+            "gb",
+            "ph",
+            "vn",
+            "ca",
+            "id",
+            "tr",
+            "mx",
+            "br",
+            "au"
+        ]
+    },
+    "com.abi.reel.sort.unravel": {
+        "name": "Reel Master: Sort & Unwind",
+        "regions": [
+            "gb",
+            "ph",
+            "ca",
+            "us",
+            "id",
+            "tr",
+            "mx",
+            "br",
+            "au"
+        ]
+    },
+    "com.deviloper.mazesiege.td": {
+        "name": "Maze Siege: Tower Defense",
+        "regions": [
+            "br"
+        ]
+    },
+    "com.sushirolls.app": {
+        "name": "Sushi Roll 3D - Cooking ASMR",
+        "regions": [
+            "vn"
+        ]
+    },
+    "com.hitappsgames.pantrypop": {
+        "name": "Pantry Slide: Block Puzzle",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.zm.lsl": {
+        "name": "Loop Slip",
+        "regions": [
+            "gb",
+            "ph",
+            "vn",
+            "ca",
+            "us",
+            "id",
+            "tr",
+            "mx",
+            "br",
+            "au"
+        ]
+    },
+    "com.moonactive.frozensecrets": {
+        "name": "Frozen Secrets: Merge & Story",
+        "regions": [
+            "gb",
+            "ph",
+            "ca",
+            "us",
+            "id",
+            "tr",
+            "mx",
+            "au"
+        ]
+    },
+    "jp.co.goodroid.hyper.categorycardjam": {
+        "name": "Category Card Jam",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.game.yumscape": {
+        "name": "Yumscape: Merge & Cook",
+        "regions": [
+            "us"
         ]
     }
 }
