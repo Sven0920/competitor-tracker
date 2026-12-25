@@ -60232,9 +60232,14 @@
     "com.playstrom.shikblock": {
         "name": "ShikaBlocks — Number Puzzle",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
             "id",
+            "mx",
             "ph",
+            "tr",
             "us",
             "vn"
         ]
@@ -62148,56 +62153,58 @@
     "6833856494": {
         "name": "Bump & Park - Puzzle Game",
         "regions": [
-            "gb",
-            "ph",
-            "vn",
-            "ca",
-            "us",
-            "id",
-            "tr",
-            "mx",
+            "au",
             "br",
-            "au"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6836723153": {
         "name": "Bingo Dreams: Live Bingo Games",
         "regions": [
-            "gb",
-            "vn",
+            "au",
+            "br",
             "ca",
-            "us",
-            "tr",
+            "gb",
             "mx",
-            "br"
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "6827012118": {
         "name": "Cube Arrows - 3D Block Escape",
         "regions": [
-            "gb",
-            "ph",
-            "vn",
-            "ca",
-            "id",
-            "tr",
-            "mx",
+            "au",
             "br",
-            "au"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.abi.reel.sort.unravel": {
         "name": "Reel Master: Sort & Unwind",
         "regions": [
-            "gb",
-            "ph",
-            "ca",
-            "us",
-            "id",
-            "tr",
-            "mx",
+            "au",
             "br",
-            "au"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.deviloper.mazesiege.td": {
@@ -62221,29 +62228,29 @@
     "com.zm.lsl": {
         "name": "Loop Slip",
         "regions": [
-            "gb",
-            "ph",
-            "vn",
-            "ca",
-            "us",
-            "id",
-            "tr",
-            "mx",
+            "au",
             "br",
-            "au"
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.moonactive.frozensecrets": {
         "name": "Frozen Secrets: Merge & Story",
         "regions": [
-            "gb",
-            "ph",
+            "au",
             "ca",
-            "us",
+            "gb",
             "id",
-            "tr",
             "mx",
-            "au"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "jp.co.goodroid.hyper.categorycardjam": {
@@ -62254,6 +62261,87 @@
     },
     "com.game.yumscape": {
         "name": "Yumscape: Merge & Cook",
+        "regions": [
+            "us"
+        ]
+    },
+    "6830969454": {
+        "name": "Honey Bee Flow: Pixel Puzzle",
+        "regions": [
+            "mx",
+            "au",
+            "us",
+            "ph",
+            "ca",
+            "tr",
+            "id",
+            "gb",
+            "br"
+        ]
+    },
+    "6847040261": {
+        "name": "Sort Perfect: Find & Match",
+        "regions": [
+            "mx",
+            "au",
+            "us",
+            "ph",
+            "ca",
+            "tr",
+            "id",
+            "gb"
+        ]
+    },
+    "com.abi.buddy.screw": {
+        "name": "Buddies Screw",
+        "regions": [
+            "mx",
+            "au",
+            "us",
+            "ph",
+            "ca",
+            "tr",
+            "id",
+            "gb",
+            "br"
+        ]
+    },
+    "com.abi.loopy.ducky": {
+        "name": "Loopy Ducky: Color Sort Puzzle",
+        "regions": [
+            "mx",
+            "au",
+            "us",
+            "ph",
+            "ca",
+            "tr",
+            "id",
+            "gb",
+            "br"
+        ]
+    },
+    "and.brainworks.slice.fiesta": {
+        "name": "Slice Fiesta! - Physics Games",
+        "regions": [
+            "mx",
+            "au",
+            "us",
+            "ph",
+            "ca",
+            "tr",
+            "id",
+            "gb",
+            "br"
+        ]
+    },
+    "jp.co.goodroid.hyper.sandfallingcraze": {
+        "name": "Sand Falling Craze!!",
+        "regions": [
+            "us"
+        ]
+    },
+    "jp.co.goodroid.hyper.marbleout3d": {
+        "name": "Marble Out 3D",
         "regions": [
             "us"
         ]
