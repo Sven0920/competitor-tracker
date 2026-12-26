@@ -62268,70 +62268,70 @@
     "6830969454": {
         "name": "Honey Bee Flow: Pixel Puzzle",
         "regions": [
-            "mx",
             "au",
-            "us",
-            "ph",
+            "br",
             "ca",
-            "tr",
-            "id",
             "gb",
-            "br"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6847040261": {
         "name": "Sort Perfect: Find & Match",
         "regions": [
-            "mx",
             "au",
-            "us",
-            "ph",
             "ca",
-            "tr",
+            "gb",
             "id",
-            "gb"
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.abi.buddy.screw": {
         "name": "Buddies Screw",
         "regions": [
-            "mx",
             "au",
-            "us",
-            "ph",
+            "br",
             "ca",
-            "tr",
-            "id",
             "gb",
-            "br"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.abi.loopy.ducky": {
         "name": "Loopy Ducky: Color Sort Puzzle",
         "regions": [
-            "mx",
             "au",
-            "us",
-            "ph",
+            "br",
             "ca",
-            "tr",
-            "id",
             "gb",
-            "br"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "and.brainworks.slice.fiesta": {
         "name": "Slice Fiesta! - Physics Games",
         "regions": [
-            "mx",
             "au",
-            "us",
-            "ph",
+            "br",
             "ca",
-            "tr",
-            "id",
             "gb",
-            "br"
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "jp.co.goodroid.hyper.sandfallingcraze": {
@@ -62344,6 +62344,35 @@
         "name": "Marble Out 3D",
         "regions": [
             "us"
+        ]
+    },
+    "6851106425": {
+        "name": "Lair Lords: Idle Monster Army",
+        "regions": [
+            "gb",
+            "br",
+            "id",
+            "vn",
+            "mx",
+            "tr",
+            "ph",
+            "au",
+            "ca"
+        ]
+    },
+    "com.zm.gym": {
+        "name": "Glassy Jam: Jelly Cube Puzzle",
+        "regions": [
+            "gb",
+            "br",
+            "id",
+            "vn",
+            "mx",
+            "tr",
+            "ph",
+            "us",
+            "au",
+            "ca"
         ]
     }
 }
