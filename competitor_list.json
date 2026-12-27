@@ -62349,30 +62349,46 @@
     "6851106425": {
         "name": "Lair Lords: Idle Monster Army",
         "regions": [
-            "gb",
-            "br",
-            "id",
-            "vn",
-            "mx",
-            "tr",
-            "ph",
             "au",
-            "ca"
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.zm.gym": {
         "name": "Glassy Jam: Jelly Cube Puzzle",
         "regions": [
-            "gb",
-            "br",
-            "id",
-            "vn",
-            "mx",
-            "tr",
-            "ph",
-            "us",
             "au",
-            "ca"
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
+        ]
+    },
+    "puzzle.sushi.jam": {
+        "name": "Sushi Puzzle!",
+        "regions": [
+            "tr",
+            "id",
+            "ph",
+            "br",
+            "ca",
+            "mx",
+            "vn",
+            "au",
+            "us",
+            "gb"
         ]
     }
 }
