@@ -62070,6 +62070,7 @@
     "6847670522": {
         "name": "Dig Hero!",
         "regions": [
+            "br",
             "us"
         ]
     },
@@ -62210,7 +62211,8 @@
     "com.deviloper.mazesiege.td": {
         "name": "Maze Siege: Tower Defense",
         "regions": [
-            "br"
+            "br",
+            "us"
         ]
     },
     "com.sushirolls.app": {
@@ -62379,16 +62381,57 @@
     "puzzle.sushi.jam": {
         "name": "Sushi Puzzle!",
         "regions": [
-            "tr",
-            "id",
-            "ph",
+            "au",
             "br",
             "ca",
+            "gb",
+            "id",
             "mx",
-            "vn",
-            "au",
+            "ph",
+            "tr",
             "us",
-            "gb"
+            "vn"
+        ]
+    },
+    "6851105646": {
+        "name": "Quack Gun: Revolver Defense",
+        "regions": [
+            "br",
+            "gb",
+            "ca",
+            "mx",
+            "au",
+            "vn",
+            "ph",
+            "id",
+            "tr"
+        ]
+    },
+    "com.game.bingofiesta": {
+        "name": "Bingo Dreams - Bingo Game",
+        "regions": [
+            "br",
+            "gb",
+            "ca",
+            "us",
+            "mx",
+            "au",
+            "vn",
+            "tr"
+        ]
+    },
+    "puzzle.block.smash.shot": {
+        "name": "Beads Spin!",
+        "regions": [
+            "br",
+            "gb",
+            "ca",
+            "us",
+            "mx",
+            "au",
+            "ph",
+            "id",
+            "tr"
         ]
     }
 }
