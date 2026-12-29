@@ -62121,7 +62121,8 @@
             "mx",
             "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "jp.co.goodroid.hyper.blockshapetrace": {
@@ -62396,42 +62397,92 @@
     "6851105646": {
         "name": "Quack Gun: Revolver Defense",
         "regions": [
-            "br",
-            "gb",
-            "ca",
-            "mx",
             "au",
-            "vn",
-            "ph",
+            "br",
+            "ca",
+            "gb",
             "id",
-            "tr"
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.game.bingofiesta": {
         "name": "Bingo Dreams - Bingo Game",
         "regions": [
-            "br",
-            "gb",
-            "ca",
-            "us",
-            "mx",
             "au",
-            "vn",
-            "tr"
+            "br",
+            "ca",
+            "gb",
+            "mx",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "puzzle.block.smash.shot": {
         "name": "Beads Spin!",
         "regions": [
+            "au",
             "br",
-            "gb",
             "ca",
-            "us",
+            "gb",
+            "id",
             "mx",
+            "ph",
+            "tr",
+            "us"
+        ]
+    },
+    "6831571885": {
+        "name": "Sheep Herd Idle",
+        "regions": [
+            "us",
+            "tr"
+        ]
+    },
+    "com.zm.snd": {
+        "name": "Sandy Kingdom: ASMR Sand Blast",
+        "regions": [
+            "id",
+            "mx",
+            "ca",
+            "gb",
+            "us",
             "au",
             "ph",
+            "tr",
+            "br",
+            "vn"
+        ]
+    },
+    "jp.co.goodroid.hyper.puzzle.hexpop": {
+        "name": "Hex Pop",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.fishy.business": {
+        "name": "Fishy Business : Ocean Hunt",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.sushi.gate.suge.aos": {
+        "name": "Sushi Train",
+        "regions": [
             "id",
-            "tr"
+            "mx",
+            "ca",
+            "gb",
+            "us",
+            "au",
+            "ph",
+            "tr",
+            "br",
+            "vn"
         ]
     }
 }
