@@ -62071,7 +62071,10 @@
         "name": "Dig Hero!",
         "regions": [
             "br",
-            "us"
+            "id",
+            "mx",
+            "us",
+            "vn"
         ]
     },
     "6833409758": {
@@ -62439,22 +62442,22 @@
     "6831571885": {
         "name": "Sheep Herd Idle",
         "regions": [
-            "us",
-            "tr"
+            "tr",
+            "us"
         ]
     },
     "com.zm.snd": {
         "name": "Sandy Kingdom: ASMR Sand Blast",
         "regions": [
-            "id",
-            "mx",
+            "au",
+            "br",
             "ca",
             "gb",
-            "us",
-            "au",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "br",
+            "us",
             "vn"
         ]
     },
@@ -62473,16 +62476,36 @@
     "com.sushi.gate.suge.aos": {
         "name": "Sushi Train",
         "regions": [
-            "id",
-            "mx",
+            "au",
+            "br",
             "ca",
             "gb",
-            "us",
-            "au",
+            "id",
+            "mx",
             "ph",
             "tr",
-            "br",
+            "us",
             "vn"
+        ]
+    },
+    "6836226867": {
+        "name": "Sandy Scoop",
+        "regions": [
+            "mx",
+            "ca",
+            "ph",
+            "vn",
+            "au",
+            "br",
+            "gb",
+            "tr",
+            "id"
+        ]
+    },
+    "com.duck.gun": {
+        "name": "Quack Gun: Revolver Defense",
+        "regions": [
+            "us"
         ]
     }
 }
