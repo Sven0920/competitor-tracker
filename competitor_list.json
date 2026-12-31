@@ -55741,7 +55741,16 @@
     "com.easybrain.rings.out.game": {
         "name": "Rings Out - Rotate Circles",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.prjcttwo": {
@@ -58591,6 +58600,7 @@
             "mx",
             "ph",
             "tr",
+            "us",
             "vn"
         ]
     },
@@ -59285,7 +59295,16 @@
     "com.easybrain.bolt.slide.game": {
         "name": "Slide Out - Tap Block Puzzle",
         "regions": [
-            "us"
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
+            "tr",
+            "us",
+            "vn"
         ]
     },
     "com.nep.tr.hybrid.captainmeow": {
@@ -60719,7 +60738,9 @@
     "com.hitappsgames.pixelload": {
         "name": "Pixel Load",
         "regions": [
+            "au",
             "br",
+            "ca",
             "gb",
             "mx",
             "us"
@@ -62070,9 +62091,14 @@
     "6847670522": {
         "name": "Dig Hero!",
         "regions": [
+            "au",
             "br",
+            "ca",
+            "gb",
             "id",
             "mx",
+            "ph",
+            "tr",
             "us",
             "vn"
         ]
@@ -62442,8 +62468,16 @@
     "6831571885": {
         "name": "Sheep Herd Idle",
         "regions": [
+            "au",
+            "br",
+            "ca",
+            "gb",
+            "id",
+            "mx",
+            "ph",
             "tr",
-            "us"
+            "us",
+            "vn"
         ]
     },
     "com.zm.snd": {
@@ -62491,21 +62525,155 @@
     "6836226867": {
         "name": "Sandy Scoop",
         "regions": [
-            "mx",
-            "ca",
-            "ph",
-            "vn",
             "au",
             "br",
+            "ca",
             "gb",
+            "id",
+            "mx",
+            "ph",
             "tr",
-            "id"
+            "us",
+            "vn"
         ]
     },
     "com.duck.gun": {
         "name": "Quack Gun: Revolver Defense",
         "regions": [
+            "mx",
             "us"
+        ]
+    },
+    "6852423327": {
+        "name": "Spin & Loot Hero",
+        "regions": [
+            "us"
+        ]
+    },
+    "6818103646": {
+        "name": "Frozen Secrets: Merge & Story",
+        "regions": [
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "6847518839": {
+        "name": "Sand Tap!",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "tr"
+        ]
+    },
+    "com.xdgames.cozy.plushie": {
+        "name": "Cozy Plushie",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "com.abi.cozy.pack": {
+        "name": "Pack it: Tidy Up",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "com.abi.tape.jam": {
+        "name": "Tape Jam",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "com.lair.lords": {
+        "name": "Lair Lords: Idle Monster Army",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.zm.dbb": {
+        "name": "Cubic Smash: Brick Puzzle",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "vn",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "com.tripledot.flow3d": {
+        "name": "Food Ninja - Slice 3D",
+        "regions": [
+            "ph",
+            "au",
+            "id"
+        ]
+    },
+    "com.gurupuzzle.color.jam.block.sort.loop": {
+        "name": "Color Loop Puzzle - Tiny Jam",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "vn",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
+        ]
+    },
+    "com.fish.out.bubble.sort": {
+        "name": "Fish Out: Bubble Sort Puzzle",
+        "regions": [
+            "br",
+            "gb",
+            "ph",
+            "au",
+            "id",
+            "mx",
+            "ca",
+            "us",
+            "tr"
         ]
     }
 }
