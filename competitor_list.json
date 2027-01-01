@@ -62553,69 +62553,70 @@
     "6818103646": {
         "name": "Frozen Secrets: Merge & Story",
         "regions": [
-            "gb",
-            "ph",
             "au",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
-            "us",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "6847518839": {
         "name": "Sand Tap!",
         "regions": [
-            "br",
-            "gb",
-            "ph",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.xdgames.cozy.plushie": {
         "name": "Cozy Plushie",
         "regions": [
-            "br",
-            "gb",
-            "ph",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
-            "us",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.abi.cozy.pack": {
         "name": "Pack it: Tidy Up",
         "regions": [
-            "br",
-            "gb",
-            "ph",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
-            "us",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.abi.tape.jam": {
         "name": "Tape Jam",
         "regions": [
-            "br",
-            "gb",
-            "ph",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
-            "us",
-            "tr"
+            "ph",
+            "tr",
+            "us"
         ]
     },
     "com.lair.lords": {
@@ -62627,53 +62628,122 @@
     "com.zm.dbb": {
         "name": "Cubic Smash: Brick Puzzle",
         "regions": [
-            "br",
-            "gb",
-            "ph",
-            "vn",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
+            "ph",
+            "tr",
             "us",
-            "tr"
+            "vn"
         ]
     },
     "com.tripledot.flow3d": {
         "name": "Food Ninja - Slice 3D",
         "regions": [
-            "ph",
             "au",
-            "id"
+            "id",
+            "ph"
         ]
     },
     "com.gurupuzzle.color.jam.block.sort.loop": {
         "name": "Color Loop Puzzle - Tiny Jam",
         "regions": [
-            "br",
-            "gb",
-            "ph",
-            "vn",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
+            "ph",
+            "tr",
             "us",
-            "tr"
+            "vn"
         ]
     },
     "com.fish.out.bubble.sort": {
         "name": "Fish Out: Bubble Sort Puzzle",
         "regions": [
-            "br",
-            "gb",
-            "ph",
             "au",
+            "br",
+            "ca",
+            "gb",
             "id",
             "mx",
-            "ca",
+            "ph",
+            "tr",
+            "us"
+        ]
+    },
+    "com.abi.goodstopia": {
+        "name": "Goodstopia: Sorting Puzzle",
+        "regions": [
+            "gb",
+            "ph",
+            "id",
+            "au",
+            "br",
             "us",
-            "tr"
+            "mx",
+            "tr",
+            "ca"
+        ]
+    },
+    "com.abi.sand.spin": {
+        "name": "Sand Spin",
+        "regions": [
+            "gb",
+            "ph",
+            "id",
+            "au",
+            "br",
+            "us",
+            "mx",
+            "tr",
+            "ca"
+        ]
+    },
+    "com.ig.tidy.dream": {
+        "name": "Tidy Dream 3D",
+        "regions": [
+            "vn"
+        ]
+    },
+    "com.fc.gadget.repair.shop.simulator": {
+        "name": "Cozy Story",
+        "regions": [
+            "gb",
+            "ph",
+            "id",
+            "au",
+            "br",
+            "us",
+            "mx",
+            "tr",
+            "ca"
+        ]
+    },
+    "com.mwg.roomsort": {
+        "name": "Cozy Corner Sort - Tidy Room",
+        "regions": [
+            "us"
+        ]
+    },
+    "com.supersonic.supersize": {
+        "name": "Supersize",
+        "regions": [
+            "gb",
+            "ph",
+            "id",
+            "au",
+            "br",
+            "us",
+            "vn",
+            "mx",
+            "tr",
+            "ca"
         ]
     }
 }
