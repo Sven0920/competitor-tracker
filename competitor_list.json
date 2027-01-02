@@ -62680,29 +62680,29 @@
     "com.abi.goodstopia": {
         "name": "Goodstopia: Sorting Puzzle",
         "regions": [
-            "gb",
-            "ph",
-            "id",
             "au",
             "br",
-            "us",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "ca"
+            "us"
         ]
     },
     "com.abi.sand.spin": {
         "name": "Sand Spin",
         "regions": [
-            "gb",
-            "ph",
-            "id",
             "au",
             "br",
-            "us",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "ca"
+            "us"
         ]
     },
     "com.ig.tidy.dream": {
@@ -62714,15 +62714,15 @@
     "com.fc.gadget.repair.shop.simulator": {
         "name": "Cozy Story",
         "regions": [
-            "gb",
-            "ph",
-            "id",
             "au",
             "br",
-            "us",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "ca"
+            "us"
         ]
     },
     "com.mwg.roomsort": {
@@ -62734,16 +62734,31 @@
     "com.supersonic.supersize": {
         "name": "Supersize",
         "regions": [
-            "gb",
-            "ph",
-            "id",
             "au",
             "br",
-            "us",
-            "vn",
+            "ca",
+            "gb",
+            "id",
             "mx",
+            "ph",
             "tr",
-            "ca"
+            "us",
+            "vn"
+        ]
+    },
+    "com.actionfit.mergeempress.global": {
+        "name": "Merge Empress : Court Fantasy",
+        "regions": [
+            "br",
+            "vn",
+            "id",
+            "mx",
+            "au",
+            "tr",
+            "ph",
+            "us",
+            "ca",
+            "gb"
         ]
     }
 }
